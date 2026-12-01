@@ -1,7 +1,39 @@
 {
- "updated": "2026-11-30T02:45:28+00:00",
- "count": 129,
+ "updated": "2026-12-01T09:59:32+00:00",
+ "count": 130,
  "items": [
+  {
+   "id": "10.1094/pdis-09-26-1730-pdn",
+   "doi": "10.1094/pdis-09-26-1730-pdn",
+   "pmid": null,
+   "title": "First report of Diaporthe longicolla causing leaf spot of soybean in Iowa",
+   "title_html": "First report of <i>Diaporthe longicolla</i> causing leaf spot of soybean in Iowa",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-11-30",
+   "authors": "Nieto-López et al.",
+   "url": "https://doi.org/10.1094/pdis-09-26-1730-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": true,
+   "crops": [
+    "콩"
+   ],
+   "pathogens": [
+    "Diaporthe longicolla"
+   ],
+   "countries": [
+    "USA"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "domestic_status": null,
+   "first_seen": "2026-12-01"
+  },
   {
    "id": "10.1111/jph.70431",
    "doi": "10.1111/jph.70431",

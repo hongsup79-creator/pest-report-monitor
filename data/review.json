@@ -1,21 +1,6 @@
 {
  "missing_crop": [
   {
-   "date": "2026-11-23",
-   "journal": "Plant Disease",
-   "title": "First Report of a Novel ‘ Candidatus Phytoplasma’ Species Associated with Decline of Holm Oak ( Quercus ilex ) in Slovenia"
-  },
-  {
-   "date": "2026-11-23",
-   "journal": "Plant Disease",
-   "title": "First Report of Bidens Mottle Virus on Chenopodium formosanum causing Systemic Chlorotic Lesion in Taiwan"
-  },
-  {
-   "date": "2026-11-23",
-   "journal": "Plant Disease",
-   "title": "First Report of Geotrichum candidum Causing Postharvest Sour Rot on Loquats in China"
-  },
-  {
    "date": "2026-11-24",
    "journal": "Plant Disease",
    "title": "First Report of Leaf Spot Caused by Alternaria cantlous on Quinoa in Qinghai Province, China"
@@ -36,9 +21,64 @@
    "title": "First Report of Lethal Bronzing Disease in Scrub Palmetto Associated with ' Candidatus Phytoplasma aculeata' (16SrIV-D) in Florida, USA"
   },
   {
-   "date": "2026-11-23",
-   "journal": "Journal of Plant Pathology",
-   "title": "First report of Alternaria alternata causing leaf spot and shot hole disease on European plum (Prunus domestica L.) in Alar, Xinjiang, China"
+   "date": "2026-11-30",
+   "journal": "Plant Disease",
+   "title": "First report of Cladobotryum varium causing cobweb disease on cultivated Pleurotus eryngii sensu stricto in China"
+  },
+  {
+   "date": "2026-11-30",
+   "journal": "Plant Disease",
+   "title": "First Report of Cladosporium cladosporioides Causing Camellia sinensis var. assamica Leaf Spot Disease in Yunnan, China"
+  },
+  {
+   "date": "2026-11-30",
+   "journal": "Plant Disease",
+   "title": "First Report of Root Rot Caused by Fusarium oxysporum on Ormosia semicastrata in China"
+  },
+  {
+   "date": "2026-11-30",
+   "journal": "Plant Disease",
+   "title": "First Report of Tuber Rot Caused by Clonostachys chloroleuca on Tetrastigma hemsleyanum in China"
+  },
+  {
+   "date": "2026-11-30",
+   "journal": "Plant Disease",
+   "title": "First Report of Xanthomonas cannabis Causing Bacterial Leaf Spot of Zinnia in Oklahoma"
+  },
+  {
+   "date": "2026-11-30",
+   "journal": "Plant Disease",
+   "title": "Occurrence of Fusarium clavum Causing Root Rot on Cumin in China"
+  },
+  {
+   "date": "2026-11-30",
+   "journal": "Plant Disease",
+   "title": "First report of Gomphocarpus mosaic virus infecting Stachytarpheta jamaicensis in Taiwan"
+  },
+  {
+   "date": "2026-11-30",
+   "journal": "Plant Disease",
+   "title": "First Report of Peanut Root Rot Caused by Fusarium commune in China"
+  },
+  {
+   "date": "2026-11-30",
+   "journal": "Plant Disease",
+   "title": "Diversity, Pathogenicity, and Mycotoxin Potential of Fusarium Species Associated with Maize Ear Rot in Mexico"
+  },
+  {
+   "date": "2026-11-30",
+   "journal": "Plant Disease",
+   "title": "First Report of Tomato leaf curl New Delhi virus Infecting Monk Fruit ( Siraitia grosvenorii ) in Guangxi Province, China"
+  },
+  {
+   "date": "2026-11-30",
+   "journal": "Plant Disease",
+   "title": "First Report of Bacterial Soft Rot on Allium tuberosum Caused by Erwinia persicina in China"
+  },
+  {
+   "date": "2026-11-30",
+   "journal": "Plant Disease",
+   "title": "First Report of Fruit Rot on Guava Caused by Calonectria auriculiformis in China"
   },
   {
    "date": "2026-11-24",
@@ -76,9 +116,9 @@
    "title": "First Report of Diaporthe arecae Causing Leaf Blight on Pterocarpus indicus in The Philippines"
   },
   {
-   "date": "2026-11-23",
-   "journal": "Plant Health Progress",
-   "title": "Evaluation of the Efficacy of Selected Fungicides for Powdery Mildew Control in Carrot Seed Crops in Central Oregon, 2026"
+   "date": "2026-11-30",
+   "journal": "Journal of Phytopathology",
+   "title": "First Report of Leaf Spot on Rosa roxburghii Caused by Diaporthe sojae in China"
   }
  ],
  "missing_report_type": [
