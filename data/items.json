@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-01T09:59:32+00:00",
- "count": 130,
+ "updated": "2026-12-02T16:51:12+00:00",
+ "count": 131,
  "items": [
+  {
+   "id": "10.1094/pdis-10-26-2118-pdn",
+   "doi": "10.1094/pdis-10-26-2118-pdn",
+   "pmid": null,
+   "title": "First Report of Fusarium luffae Causing Spikelet Rot of Rice ( Oryza sativa ) in Korea",
+   "title_html": "First Report of <i>Fusarium luffae</i> Causing Spikelet Rot of Rice ( <i>Oryza sativa</i> ) in Korea",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-01",
+   "authors": "Oo et al.",
+   "url": "https://doi.org/10.1094/pdis-10-26-2118-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": true,
+   "crops": [
+    "벼"
+   ],
+   "pathogens": [
+    "Fusarium luffae"
+   ],
+   "countries": [
+    "Korea"
+   ],
+   "first_report": true,
+   "seed_borne": true,
+   "korea": true,
+   "neighbor": false,
+   "domestic_source": false,
+   "domestic_status": null,
+   "first_seen": "2026-12-02"
+  },
   {
    "id": "10.1094/pdis-09-26-1730-pdn",
    "doi": "10.1094/pdis-09-26-1730-pdn",

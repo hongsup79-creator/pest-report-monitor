@@ -1,26 +1,6 @@
 {
  "missing_crop": [
   {
-   "date": "2026-11-24",
-   "journal": "Plant Disease",
-   "title": "First Report of Leaf Spot Caused by Alternaria cantlous on Quinoa in Qinghai Province, China"
-  },
-  {
-   "date": "2026-11-24",
-   "journal": "Plant Disease",
-   "title": "First Report of Curvularia Leaf Spot ( Curvularia lunata ) on Corn ( Zea mays L.) in Michigan"
-  },
-  {
-   "date": "2026-11-24",
-   "journal": "Plant Disease",
-   "title": "Identification of the Ty -bearing resistance to tomato yellow leaf curl virus in north-central China and its breakdown by southern tomato virus infection"
-  },
-  {
-   "date": "2026-11-24",
-   "journal": "Plant Disease",
-   "title": "First Report of Lethal Bronzing Disease in Scrub Palmetto Associated with ' Candidatus Phytoplasma aculeata' (16SrIV-D) in Florida, USA"
-  },
-  {
    "date": "2026-11-30",
    "journal": "Plant Disease",
    "title": "First report of Cladobotryum varium causing cobweb disease on cultivated Pleurotus eryngii sensu stricto in China"
@@ -81,14 +61,19 @@
    "title": "First Report of Fruit Rot on Guava Caused by Calonectria auriculiformis in China"
   },
   {
-   "date": "2026-11-24",
-   "journal": "Journal of Plant Pathology",
-   "title": "First report of noni mosaic virus (NoMV; Potyvirus morindatessellati) infecting noni (Morinda citrifolia L.) in Thailand"
+   "date": "2026-12-01",
+   "journal": "Plant Disease",
+   "title": "First Report of Neocosmospora falciformis Causing Wilt on Red Pepper ( Capsicum annuum ) in Korea"
   },
   {
-   "date": "2026-11-24",
-   "journal": "Journal of Plant Pathology",
-   "title": "First report of cucumber leaf spot virus infecting cucumber (Cucumis sativus) in Iraq"
+   "date": "2026-12-01",
+   "journal": "Plant Disease",
+   "title": "First Report of Leaf Drop in Tea Tree ( Melaleuca alternifolia ) Caused by Calonectria pauciramosa in Australia"
+  },
+  {
+   "date": "2026-12-01",
+   "journal": "Plant Disease",
+   "title": "First report of beet oak leaf virus (BOLV) in sugarbeet ( Beta vulgaris L.) in Spain and in sugarbeet and sea beet ( Beta vulgaris subsp. maritima (L.) Arcang.) in France"
   },
   {
    "date": "2026-11-25",
@@ -104,6 +89,16 @@
    "date": "2026-11-27",
    "journal": "Journal of Plant Pathology",
    "title": "First report of tobacco ringspot virus in olive trees in Iran"
+  },
+  {
+   "date": "2026-12-02",
+   "journal": "Journal of Plant Pathology",
+   "title": "First report of Colletotrichum truncatum on statice (Limonium sinuatum Mill.) in Italy"
+  },
+  {
+   "date": "2026-12-02",
+   "journal": "Journal of Plant Pathology",
+   "title": "First report of cassava (Manihot esculenta Crantz) co-infection by cassava mosaic viruses and cassava brown streak virus in Ethiopia, and their association with biophysical factors"
   },
   {
    "date": "2026-11-25",
