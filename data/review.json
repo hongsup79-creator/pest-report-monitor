@@ -76,11 +76,6 @@
    "title": "First report of beet oak leaf virus (BOLV) in sugarbeet ( Beta vulgaris L.) in Spain and in sugarbeet and sea beet ( Beta vulgaris subsp. maritima (L.) Arcang.) in France"
   },
   {
-   "date": "2026-11-25",
-   "journal": "Journal of Plant Pathology",
-   "title": "First report of Phytopythium litorale causing crown and root rot of Quercus brantii seedlings in Iran"
-  },
-  {
    "date": "2026-11-26",
    "journal": "Journal of Plant Pathology",
    "title": "First report of Podosphaera xanthii causing powdery mildew on Trigonotis peduncularis in Korea"
@@ -101,11 +96,6 @@
    "title": "First report of cassava (Manihot esculenta Crantz) co-infection by cassava mosaic viruses and cassava brown streak virus in Ethiopia, and their association with biophysical factors"
   },
   {
-   "date": "2026-11-25",
-   "journal": "Journal of Phytopathology",
-   "title": "Genetic Diversity of Sclerotinia sclerotiorum From Pinto Bean Seed Lots"
-  },
-  {
    "date": "2026-11-26",
    "journal": "Journal of Phytopathology",
    "title": "First Report of Diaporthe arecae Causing Leaf Blight on Pterocarpus indicus in The Philippines"
@@ -114,6 +104,11 @@
    "date": "2026-11-30",
    "journal": "Journal of Phytopathology",
    "title": "First Report of Leaf Spot on Rosa roxburghii Caused by Diaporthe sojae in China"
+  },
+  {
+   "date": "2026-12-02",
+   "journal": "Journal of Phytopathology",
+   "title": "First Report of Cucumber Mosaic Virus Infecting Crown‐Of‐Thorns Plants"
   }
  ],
  "missing_report_type": [

@@ -2,8 +2,8 @@
  "fetched": {
   "Plant Disease": 24,
   "New Disease Reports": 0,
-  "Plant Pathology": 6,
-  "Journal of Plant Pathology": 8,
+  "Plant Pathology": 7,
+  "Journal of Plant Pathology": 10,
   "European Journal of Plant Pathology": 2,
   "Journal of Phytopathology": 8,
   "Australasian Plant Disease Notes": 0,
@@ -17,10 +17,10 @@
   "Plant Disease (0191-2917)": 24,
   "Plant Disease (1943-7692)": 24,
   "New Disease Reports (2044-0588)": 0,
-  "Plant Pathology (0032-0862)": 6,
-  "Plant Pathology (1365-3059)": 6,
-  "Journal of Plant Pathology (1125-4718)": 0,
-  "Journal of Plant Pathology (2239-7264)": 8,
+  "Plant Pathology (0032-0862)": 7,
+  "Plant Pathology (1365-3059)": 7,
+  "Journal of Plant Pathology (1125-4718)": 1,
+  "Journal of Plant Pathology (2239-7264)": 9,
   "European Journal of Plant Pathology (0929-1873)": 2,
   "European Journal of Plant Pathology (1573-8469)": 2,
   "Journal of Phytopathology (0931-1785)": 8,
@@ -35,17 +35,17 @@
   "Mycobiology (2092-9323)": 4
  },
  "errors": [],
- "updated": "2026-12-02T16:51:12+00:00",
+ "updated": "2026-12-03T21:00:59+00:00",
  "period": [
-  "2026-11-25",
-  "2026-12-02"
+  "2026-11-26",
+  "2026-12-03"
  ],
- "raw": 58,
+ "raw": 61,
  "relevant": 2,
- "added": 1,
+ "added": 0,
  "total": 131,
  "review_counts": {
-  "missing_crop": 23,
+  "missing_crop": 22,
   "missing_report_type": 2
  }
 }
