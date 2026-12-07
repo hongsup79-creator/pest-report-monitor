@@ -1,0 +1,82 @@
+"""한국식물병명목록 기반 국내 기록 정리·대조."""
+import re
+
+HYPHENS = "-‐‑‒–—"
+TYPE_MAP = {"바이러스(바이로이드)": "바이러스", "파이토플라즈마": "파이토플라스마", "유사균류": "난균"}
+RANK = r"(?:subsp\.|pv\.|f\.\s?sp\.|var\.)"
+ERADICATED = re.compile(r"제거|근절|박멸")
+
+
+def normalize_name(name):
+    """학명·바이러스명을 비교용으로 정규화한다(소문자, 저자명 제거, 아종·병원형 유지)."""
+    if not name:
+        return ""
+    s = re.sub(r"<[^>]+>", " ", name)
+    s = s.translate({ord(h): " " for h in HYPHENS})
+    s = re.sub(r"\s+", " ", s).strip()
+    if re.search(r"\b(virus|viroid)\b", s, re.I):
+        return s.lower()
+    words = s.split(" ")
+    keep = words[:2]
+    rest = " ".join(words[2:])
+    m = re.match(rf"({RANK})\s*([a-z][a-z-]+)", rest)
+    if m:
+        keep += [m.group(1).replace(" ", ""), m.group(2)]
+    return " ".join(keep).lower()
+
+
+def _species(genus, spnm, rank=None, sbsp=None):
+    if not spnm:
+        return ""
+    if genus:
+        if spnm.strip().lower() in ("sp.", "spp.", "sp", "spp"):
+            return ""
+        name = f"{genus} {spnm}"
+        if rank and sbsp:
+            name += f" {rank} {sbsp}"
+    else:
+        name = spnm   # 바이러스: 종명 칸에 전체 이름
+    n = normalize_name(name)
+    return n if len(n.split()) >= 2 else ""
+
+
+def _synonyms(row):
+    out = []
+    p = (row.get("SYNONYM_1") or "").split("|")
+    if len(p) >= 2 and p[0] and p[1]:
+        out.append(f"{p[0]} {p[1]}")
+    for m in re.finditer(r"\[=\s*(?:</?FONT>\s*)*([A-Z][a-z-]+ [a-z][a-z-]+)",
+                         (row.get("PT_SYN_GR_TXT") or "").replace("<FONT>", "").replace("</FONT>", "")):
+        out.append(m.group(1))
+    ta = row.get("SEXULGENE_ASEXULGENE")
+    if ta:
+        out.append(ta)
+    if row.get("PTHGOGAN_ABRV"):
+        out.append(row["PTHGOGAN_ABRV"])
+    return [normalize_name(x) if " " in x else x.lower() for x in out]
+
+
+def build_records(rows, edition, fetched):
+    pathogens, synonyms = {}, {}
+    for r in rows:
+        name = _species(r.get("PTHGOGAN_GEUNM"), r.get("PTHGOGAN_SPNM"),
+                        r.get("PTHGOGAN_CLSS_NM"), r.get("PTHGOGAN_SBSP_NM"))
+        if not name:
+            continue
+        knd = r.get("PATHOG_KND") or ""
+        p = pathogens.setdefault(name, {"type": TYPE_MAP.get(knd, knd or "미분류"),
+                                        "hosts": [], "abbr": [], "eradicated": False})
+        host = normalize_name(f"{r.get('HSTF_GEUNM') or ''} {r.get('HSTF_SPNM') or ''}".strip())
+        if host and host not in p["hosts"]:
+            p["hosts"].append(host)
+        if r.get("PTHGOGAN_ABRV") and r["PTHGOGAN_ABRV"] not in p["abbr"]:
+            p["abbr"].append(r["PTHGOGAN_ABRV"])
+        if ERADICATED.search(r.get("MEMO") or ""):
+            p["eradicated"] = True
+        for s in _synonyms(r):
+            if s and s != name:
+                synonyms.setdefault(s, name)
+    # 정식명으로 등록된 이름은 이명표에서 제외(다른 병원체로 잘못 연결 방지)
+    synonyms = {k: v for k, v in synonyms.items() if k not in pathogens}
+    return {"edition": edition, "fetched": fetched,
+            "pathogens": dict(sorted(pathogens.items())), "synonyms": dict(sorted(synonyms.items()))}

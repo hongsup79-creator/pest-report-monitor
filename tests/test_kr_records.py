@@ -1,0 +1,53 @@
+"""국내 기록(한국식물병명목록) 정규화·판정 시험. 실행: python -m pytest -q tests/"""
+import json
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from kr_records import normalize_name, build_records  # noqa: E402
+
+ROWS = json.loads((ROOT / "tests/fixtures/lpdk_sample.json").read_text(encoding="utf-8"))
+REC = build_records(ROWS, "6.2판(2024)", "2026-12-07")
+
+
+def test_normalize_virus_case_hyphen():
+    assert normalize_name("Tomato Leaf Curl New‑Delhi Virus") == "tomato leaf curl new delhi virus"
+
+
+def test_normalize_strips_author_keeps_pv():
+    assert normalize_name("Xanthomonas oryzae pv. oryzae (Ishiyama) Swings") == "xanthomonas oryzae pv. oryzae"
+
+
+def test_build_records_synonyms():
+    assert REC["synonyms"]["bacterium tumefaciens"] == "agrobacterium tumefaciens"
+    assert REC["synonyms"]["rhizobium radiobacter"] == "agrobacterium tumefaciens"
+    assert REC["pathogens"]["agrobacterium tumefaciens"]["type"] == "세균"
+
+
+def test_build_records_teleomorph():
+    assert REC["synonyms"]["magnaporthe oryzae"] == "pyricularia oryzae"
+    assert REC["pathogens"]["pyricularia oryzae"]["hosts"] == ["oryza sativa"]
+
+
+def test_build_records_eradicated_and_abbr():
+    v = REC["pathogens"]["passiflora latent virus"]
+    assert v["eradicated"] is True and v["type"] == "바이러스"
+    assert REC["synonyms"]["plv"] == "passiflora latent virus"
+
+
+def test_build_records_skips_genus_only():
+    assert not any(k.startswith("fusarium") for k in REC["pathogens"])
+
+
+REAL = ROOT / "data/kr_records.json"
+
+
+@pytest.mark.skipif(not REAL.exists(), reason="병명목록 미수집")
+def test_real_records_sanity():
+    r = json.loads(REAL.read_text(encoding="utf-8"))
+    assert len(r["pathogens"]) >= 2000
+    assert "pyricularia oryzae" in r["pathogens"]
+    assert "fusarium fujikuroi" in r["pathogens"]
