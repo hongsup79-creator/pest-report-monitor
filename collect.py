@@ -68,8 +68,8 @@ def lookup_taxon(name, ctx):
     if ctx.gbif_session is None or len(ctx.gbif_calls) >= GBIF_LIMIT or len(n.split()) < 2:
         return None
     ctx.gbif_calls.append(n)
-    t, found = gbif_type(name, ctx.gbif_session)
-    ctx.taxon_cache[n] = {"type": t, "found": found}
+    t, found, acc = gbif_type(name, ctx.gbif_session)
+    ctx.taxon_cache[n] = {"type": t, "found": found, "accepted": normalize_name(acc) if acc else None}
     time.sleep(0.2)
     return ctx.taxon_cache[n]
 EMAIL = os.environ.get("CONTACT_EMAIL", "")
@@ -229,6 +229,7 @@ def build_item(rec, ctx):
     tags["prohibited"] = any(normalize_name(p) in PROHIBITED for p in tags["pathogens"])
     if ctx.kr:
         ctx.kr.verified = {k for k, v in ctx.taxon_cache.items() if v.get("found")}
+        ctx.kr.accepted = {k: v["accepted"] for k, v in ctx.taxon_cache.items() if v.get("accepted")}
         tags["domestic_status"] = ctx.kr.judge(tags["pathogens"], hosts)
     else:
         tags["domestic_status"] = None
@@ -309,6 +310,7 @@ def main():
     tagger = Tagger(CFG)
     kr_raw = json.loads(KR_FILE.read_text(encoding="utf-8")) if KR_FILE.exists() else {"pathogens": {}, "synonyms": {}}
     cache = json.loads(TAXON_FILE.read_text(encoding="utf-8")) if TAXON_FILE.exists() else {}
+    cache = {n: v for n, v in cache.items() if "accepted" in v}   # 정명 정보 없는 옛 항목은 다시 조회
     ctx = Context(tagger=tagger, kr=KrIndex(kr_raw) if KR_FILE.exists() else None, kr_raw=kr_raw,
                   taxon_cache=cache, gbif_session=session)
     if not ctx.kr:
@@ -322,6 +324,7 @@ def main():
         ctx.kr.recent = {normalize_name(p) for it in prev + candidates if it.get("korea")
                          for p in it.get("pathogens", [])}
         ctx.kr.verified = {k for k, v in cache.items() if v.get("found")}
+        ctx.kr.accepted = {k: v["accepted"] for k, v in cache.items() if v.get("accepted")}
         rejudge(prev + candidates, ctx.kr)
     TAXON_FILE.write_text(json.dumps(dict(sorted(cache.items())), ensure_ascii=False, indent=0), encoding="utf-8")
     print(f"  GBIF 조회 {len(ctx.gbif_calls)}건")

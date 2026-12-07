@@ -129,3 +129,22 @@ def test_species_recorded_only_as_pathovar():
 
 def test_unrecorded_forma_specialis_of_recorded_species():
     assert KrIndex(INFRA).judge(["Fusarium oxysporum f.sp. cubense"], []) == "pathogen_unrecorded"
+
+
+AUTO = build_records([
+    {"PTHGOGAN_GEUNM": "Clavibacter", "PTHGOGAN_SPNM": "michiganensis", "PATHOG_KND": "세균"},
+    {"PTHGOGAN_GEUNM": "Colletotrichum", "PTHGOGAN_SPNM": "truncatum", "PATHOG_KND": "곰팡이"},
+], "t", "t")
+
+
+def test_autonym_subspecies_equals_recorded_species():
+    assert KrIndex(AUTO).judge(["Clavibacter michiganensis subsp. michiganensis"], []) == "recorded"
+
+
+def test_genus_only_candidatus_undetermined():
+    assert KrIndex(AUTO, recent={"candidatus phytoplasma"}).judge(["Candidatus Phytoplasma"], []) == "undetermined"
+
+
+def test_gbif_accepted_name_resolves_synonym():
+    idx = KrIndex(AUTO, accepted={"colletotrichum capsici": "colletotrichum truncatum"})
+    assert idx.judge(["Colletotrichum capsici"], []) == "recorded"

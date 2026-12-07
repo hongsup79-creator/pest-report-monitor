@@ -71,3 +71,9 @@ def test_split_mushroom_host():
     p, h = split_names("First Report of <i>Stemonitis</i> sp. Causing Rot Disease of Cultivated "
                        "<i>Phallus indusiatus</i> in China", KR, CFG)
     assert h == ["Phallus indusiatus"] and "Phallus indusiatus" not in p
+
+
+def test_split_neocosmospora_is_pathogen():
+    p, h = split_names("First Report of <i>Neocosmospora pisi</i> (syn. <i>Fusarium vanettenii</i> ) Causing Root Rot on "
+                       "<i>Astragalus membranaceus</i> in China", KR, CFG)
+    assert "Neocosmospora pisi" in p and h == ["Astragalus membranaceus"]

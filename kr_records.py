@@ -91,13 +91,14 @@ class KrIndex:
     이 집합에 없으면 '미기록(확인 필요)'으로 둔다.
     """
 
-    def __init__(self, records, verified=None, recent=None):
+    def __init__(self, records, verified=None, recent=None, accepted=None):
         self.pathogens = records["pathogens"]
         self.synonyms = records["synonyms"]
         self.edition = records.get("edition")
         self.fetched = records.get("fetched")
         self.verified = set(verified or ())
         self.recent = set(recent or ())   # 수집 문헌 중 국내 보고에 나온 병원체(목록 미반영분)
+        self.accepted = dict(accepted or {})   # GBIF 정명(정규화): 목록에 없는 이명 해결용
         self.species = {}                  # 종 → 그 종의 아종·병원형 기록(종 자체 기록이 없을 때 대표)
         for k in self.pathogens:
             w = k.split()
@@ -110,8 +111,17 @@ class KrIndex:
             return n
         if n in self.synonyms:
             return self.synonyms[n]
+        w = n.split()
+        # 기준 아종·병원형(종소명 반복, 예: michiganensis subsp. michiganensis)은 종 기록과 같음
+        if len(w) == 4 and w[1] == w[3] and " ".join(w[:2]) in self.pathogens:
+            return " ".join(w[:2])
         # 종명만 있는데 목록에는 병원형·아종으로만 있는 경우(예: Xanthomonas oryzae → pv. oryzae)
-        return self.species.get(n)
+        if n in self.species:
+            return self.species[n]
+        acc = self.accepted.get(n)
+        if acc and acc != n:
+            return self.resolve(acc)
+        return None
 
     def species_known(self, name):
         """아종·병원형 이름의 종 자체는 국내 기록이 있는지(학명 확인 용도)."""
@@ -120,7 +130,8 @@ class KrIndex:
 
     def judge(self, pathogens, hosts):
         names = [normalize_name(p) for p in pathogens]
-        species = [n for n in names if len(n.split()) >= 2 and not n.endswith((" sp.", " spp."))]
+        species = [n for n in names if len(n.split()) >= 2 and not n.endswith((" sp.", " spp."))
+                   and not (n.startswith("candidatus ") and len(n.split()) < 3)]
         if not species:
             return "undetermined"
         host_set = {normalize_name(h) for h in hosts if len(h.split()) >= 2}
