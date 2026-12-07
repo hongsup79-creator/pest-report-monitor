@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:18:30+00:00",
+ "updated": "2026-12-07T05:24:29+00:00",
  "count": 1025,
  "kr_edition": "6.2판(2024)",
  "kr_fetched": "2026-12-07",
@@ -2177,7 +2177,9 @@
    ],
    "watch": false,
    "crops": [],
-   "pathogens": [],
+   "pathogens": [
+    "Nothophoma spiraeae"
+   ],
    "countries": [
     "China"
    ],
@@ -2186,14 +2188,15 @@
    "korea": false,
    "neighbor": true,
    "domestic_source": false,
-   "pathogen_types": [],
+   "pathogen_types": [
+    "곰팡이"
+   ],
    "hosts": [
-    "Nothophoma spiraeae",
     "Prunus armeniaca"
    ],
    "crop_group": "과수",
    "prohibited": false,
-   "domestic_status": "undetermined",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -2663,7 +2666,9 @@
    ],
    "watch": false,
    "crops": [],
-   "pathogens": [],
+   "pathogens": [
+    "Neocosmospora ipomoeae"
+   ],
    "countries": [
     "China"
    ],
@@ -2672,14 +2677,15 @@
    "korea": false,
    "neighbor": true,
    "domestic_source": false,
-   "pathogen_types": [],
+   "pathogen_types": [
+    "곰팡이"
+   ],
    "hosts": [
-    "Neocosmospora ipomoeae",
     "Panax notoginseng"
    ],
    "crop_group": "특용",
    "prohibited": false,
-   "domestic_status": "undetermined",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -3154,7 +3160,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "undetermined",
    "first_seen": "2026-12-07"
   },
   {
@@ -4210,7 +4216,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "undetermined",
    "first_seen": "2026-12-07"
   },
   {
@@ -4570,7 +4576,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "undetermined",
    "first_seen": "2026-12-07"
   },
   {
@@ -7617,7 +7623,9 @@
    ],
    "watch": false,
    "crops": [],
-   "pathogens": [],
+   "pathogens": [
+    "Coniella fragariae"
+   ],
    "countries": [
     "Spain"
    ],
@@ -7626,13 +7634,13 @@
    "korea": false,
    "neighbor": false,
    "domestic_source": false,
-   "pathogen_types": [],
-   "hosts": [
-    "Coniella fragariae"
+   "pathogen_types": [
+    "곰팡이"
    ],
+   "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "undetermined",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -7690,6 +7698,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
+    "Pseudopestalotiopsis camelliae-sinensis",
     "Cunninghamia lanceolata"
    ],
    "countries": [
@@ -7701,11 +7710,10 @@
    "neighbor": true,
    "domestic_source": false,
    "pathogen_types": [
+    "곰팡이",
     "미분류"
    ],
-   "hosts": [
-    "Pseudopestalotiopsis camelliae-sinensis"
-   ],
+   "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
    "domestic_status": "pathogen_unrecorded",
@@ -9815,7 +9823,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "undetermined",
    "first_seen": "2026-12-07"
   },
   {
@@ -9872,7 +9880,9 @@
    ],
    "watch": false,
    "crops": [],
-   "pathogens": [],
+   "pathogens": [
+    "Neocosmospora parceramosa"
+   ],
    "countries": [
     "Thailand"
    ],
@@ -9881,14 +9891,15 @@
    "korea": false,
    "neighbor": false,
    "domestic_source": false,
-   "pathogen_types": [],
+   "pathogen_types": [
+    "곰팡이"
+   ],
    "hosts": [
-    "Neocosmospora parceramosa",
     "Cannabis sativa"
    ],
    "crop_group": "특용",
    "prohibited": false,
-   "domestic_status": "undetermined",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -9926,7 +9937,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "undetermined",
    "first_seen": "2026-12-07"
   },
   {
@@ -10298,7 +10309,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded",
+   "domestic_status": "host_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -10522,7 +10533,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "undetermined",
    "first_seen": "2026-12-07"
   },
   {
@@ -12770,7 +12781,9 @@
    ],
    "watch": false,
    "crops": [],
-   "pathogens": [],
+   "pathogens": [
+    "Stagonosporopsis pogostemonis"
+   ],
    "countries": [
     "China"
    ],
@@ -12779,14 +12792,15 @@
    "korea": false,
    "neighbor": true,
    "domestic_source": false,
-   "pathogen_types": [],
+   "pathogen_types": [
+    "곰팡이"
+   ],
    "hosts": [
-    "Stagonosporopsis pogostemonis",
     "Panax notoginseng"
    ],
    "crop_group": "특용",
    "prohibited": false,
-   "domestic_status": "undetermined",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -15173,7 +15187,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -16639,7 +16653,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "undetermined",
    "first_seen": "2026-12-07"
   },
   {
@@ -16695,7 +16709,9 @@
    "crops": [
     "콩"
    ],
-   "pathogens": [],
+   "pathogens": [
+    "Talaromyces pinophilus"
+   ],
    "countries": [
     "China"
    ],
@@ -16704,13 +16720,13 @@
    "korea": false,
    "neighbor": true,
    "domestic_source": false,
-   "pathogen_types": [],
-   "hosts": [
-    "Talaromyces pinophilus"
+   "pathogen_types": [
+    "곰팡이"
    ],
+   "hosts": [],
    "crop_group": "식량",
    "prohibited": false,
-   "domestic_status": "undetermined",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -19992,7 +20008,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Combating tomato brown rugose fruit virus"
+    "tomato brown rugose fruit virus"
    ],
    "countries": [],
    "first_report": false,
@@ -20743,7 +20759,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -21014,7 +21030,9 @@
    ],
    "watch": false,
    "crops": [],
-   "pathogens": [],
+   "pathogens": [
+    "Coniella quercicola"
+   ],
    "countries": [
     "Korea"
    ],
@@ -21023,14 +21041,15 @@
    "korea": true,
    "neighbor": false,
    "domestic_source": false,
-   "pathogen_types": [],
+   "pathogen_types": [
+    "곰팡이"
+   ],
    "hosts": [
-    "Coniella quercicola",
     "Acer palmatum"
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "undetermined",
+   "domestic_status": "recorded_recent",
    "first_seen": "2026-12-07"
   },
   {
@@ -22069,7 +22088,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "undetermined",
    "first_seen": "2026-12-07"
   },
   {
@@ -23000,7 +23019,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "undetermined",
    "first_seen": "2026-12-07"
   },
   {
@@ -23058,7 +23077,7 @@
     "콩"
    ],
    "pathogens": [
-    "Investigating Cowpea Mild Mottle Virus"
+    "Cowpea Mild Mottle Virus"
    ],
    "countries": [],
    "first_report": false,
@@ -23108,7 +23127,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "undetermined",
    "first_seen": "2026-12-07"
   },
   {
@@ -23127,7 +23146,9 @@
    ],
    "watch": false,
    "crops": [],
-   "pathogens": [],
+   "pathogens": [
+    "Coniella quercicola"
+   ],
    "countries": [
     "Tunisia"
    ],
@@ -23136,14 +23157,15 @@
    "korea": false,
    "neighbor": false,
    "domestic_source": false,
-   "pathogen_types": [],
+   "pathogen_types": [
+    "곰팡이"
+   ],
    "hosts": [
-    "Coniella quercicola",
     "Quercus suber"
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "undetermined",
+   "domestic_status": "recorded_recent",
    "first_seen": "2026-12-07"
   },
   {
@@ -24735,7 +24757,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded",
+   "domestic_status": "host_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -25091,7 +25113,9 @@
    ],
    "watch": false,
    "crops": [],
-   "pathogens": [],
+   "pathogens": [
+    "Ilyonectria ilicicola"
+   ],
    "countries": [
     "China"
    ],
@@ -25100,14 +25124,15 @@
    "korea": false,
    "neighbor": true,
    "domestic_source": false,
-   "pathogen_types": [],
+   "pathogen_types": [
+    "곰팡이"
+   ],
    "hosts": [
-    "Ilyonectria ilicicola",
     "Panax notoginseng"
    ],
    "crop_group": "특용",
    "prohibited": false,
-   "domestic_status": "undetermined",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -25554,7 +25579,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "undetermined",
    "first_seen": "2026-12-07"
   },
   {
@@ -26429,6 +26454,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
+    "Neocosmospora pisi",
     "Fusarium vanettenii"
    ],
    "countries": [
@@ -26443,7 +26469,6 @@
     "곰팡이"
    ],
    "hosts": [
-    "Neocosmospora pisi",
     "Astragalus membranaceus"
    ],
    "crop_group": "특용",
@@ -26597,7 +26622,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "undetermined",
    "first_seen": "2026-12-07"
   },
   {
@@ -27550,7 +27575,9 @@
    ],
    "watch": false,
    "crops": [],
-   "pathogens": [],
+   "pathogens": [
+    "Talaromyces wortmannii"
+   ],
    "countries": [
     "China"
    ],
@@ -27559,13 +27586,13 @@
    "korea": false,
    "neighbor": true,
    "domestic_source": false,
-   "pathogen_types": [],
-   "hosts": [
-    "Talaromyces wortmannii"
+   "pathogen_types": [
+    "곰팡이"
    ],
+   "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "undetermined",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -28169,7 +28196,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "undetermined",
    "first_seen": "2026-12-07"
   },
   {
@@ -28417,7 +28444,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "undetermined",
    "first_seen": "2026-12-07"
   },
   {
@@ -28437,6 +28464,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
+    "Neocosmospora keratoplastica",
     "Adenium obesum"
    ],
    "countries": [
@@ -28448,11 +28476,10 @@
    "neighbor": false,
    "domestic_source": false,
    "pathogen_types": [
+    "곰팡이",
     "미분류"
    ],
-   "hosts": [
-    "Neocosmospora keratoplastica"
-   ],
+   "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
    "domestic_status": "pathogen_unrecorded",
@@ -30305,7 +30332,7 @@
    ],
    "crop_group": "특용",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -31298,7 +31325,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "undetermined",
    "first_seen": "2026-12-07"
   },
   {

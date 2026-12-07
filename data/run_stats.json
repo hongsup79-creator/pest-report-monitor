@@ -35,7 +35,7 @@
   "Mycobiology (2092-9323)": 57
  },
  "errors": [],
- "updated": "2026-12-07T05:18:30+00:00",
+ "updated": "2026-12-07T05:24:29+00:00",
  "period": [
   "2025-12-07",
   "2026-12-07"
@@ -47,7 +47,7 @@
  "review_counts": {
   "missing_crop": 6,
   "missing_report_type": 128,
-  "undetermined": 177,
+  "undetermined": 182,
   "unverified": 121
  }
 }
