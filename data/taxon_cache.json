@@ -1,0 +1,894 @@
+{
+"adenium obesum": {
+"type": null,
+"found": true
+},
+"aeonium arboreum": {
+"type": null,
+"found": true
+},
+"albonectria rigidiuscula": {
+"type": "곰팡이",
+"found": true
+},
+"alternaria alstroemeriae": {
+"type": "곰팡이",
+"found": true
+},
+"alternaria angustiovoidea": {
+"type": "곰팡이",
+"found": true
+},
+"alternaria burnsii": {
+"type": "곰팡이",
+"found": true
+},
+"alternaria cantlous": {
+"type": "곰팡이",
+"found": true
+},
+"alternaria sp.": {
+"type": "곰팡이",
+"found": false
+},
+"ammi majus": {
+"type": null,
+"found": true
+},
+"anguina funesta": {
+"type": null,
+"found": false
+},
+"argemone mexicana": {
+"type": null,
+"found": true
+},
+"aspergillus aculeatus": {
+"type": "곰팡이",
+"found": true
+},
+"aspergillus westerdijkiae": {
+"type": "곰팡이",
+"found": true
+},
+"auricularia cornea": {
+"type": "곰팡이",
+"found": true
+},
+"auricularia fibrillifera": {
+"type": "곰팡이",
+"found": true
+},
+"bacillus altitudinis": {
+"type": "세균",
+"found": true
+},
+"bacillus pumilus": {
+"type": "세균",
+"found": true
+},
+"bipolaris gigantea": {
+"type": "곰팡이",
+"found": true
+},
+"boeremia lycopersici": {
+"type": "곰팡이",
+"found": true
+},
+"bouea macrophylla": {
+"type": null,
+"found": true
+},
+"calonectria auriculiformis": {
+"type": "곰팡이",
+"found": true
+},
+"calonectria canadiana": {
+"type": "곰팡이",
+"found": true
+},
+"calonectria pacifica": {
+"type": "곰팡이",
+"found": true
+},
+"calonectria pauciramosa": {
+"type": "곰팡이",
+"found": true
+},
+"calonectria pseudopteridis": {
+"type": "곰팡이",
+"found": true
+},
+"cathaya argyrophylla": {
+"type": null,
+"found": true
+},
+"ceratocystis manginecans": {
+"type": "곰팡이",
+"found": true
+},
+"cibotium chamissoi": {
+"type": null,
+"found": true
+},
+"cibotium menziesii": {
+"type": null,
+"found": true
+},
+"cladosporium anthropophilum": {
+"type": "곰팡이",
+"found": true
+},
+"cladosporium magnoliigena": {
+"type": "곰팡이",
+"found": true
+},
+"cladosporium pruni": {
+"type": "곰팡이",
+"found": false
+},
+"clarireedia monteithiana": {
+"type": "곰팡이",
+"found": true
+},
+"clonostachys chloroleuca": {
+"type": "곰팡이",
+"found": true
+},
+"clonostachys rhizophaga": {
+"type": "곰팡이",
+"found": true
+},
+"coccinia grandis": {
+"type": null,
+"found": true
+},
+"colletotrichum chlorophyti": {
+"type": "곰팡이",
+"found": true
+},
+"colletotrichum chrysophilum": {
+"type": "곰팡이",
+"found": true
+},
+"colletotrichum endophyticum": {
+"type": "곰팡이",
+"found": true
+},
+"colletotrichum godetiae": {
+"type": "곰팡이",
+"found": true
+},
+"colletotrichum incanum": {
+"type": "곰팡이",
+"found": true
+},
+"colletotrichum jiangxiense": {
+"type": "곰팡이",
+"found": true
+},
+"colletotrichum kakivorum": {
+"type": "곰팡이",
+"found": true
+},
+"colletotrichum karstii": {
+"type": "곰팡이",
+"found": true
+},
+"colletotrichum magnum": {
+"type": "곰팡이",
+"found": true
+},
+"colletotrichum plurivorum": {
+"type": "곰팡이",
+"found": true
+},
+"colletotrichum queenslandicum": {
+"type": "곰팡이",
+"found": true
+},
+"colletotrichum reniforme": {
+"type": "곰팡이",
+"found": true
+},
+"colletotrichum spp.": {
+"type": "곰팡이",
+"found": false
+},
+"colletotrichum tropicale": {
+"type": "곰팡이",
+"found": true
+},
+"corallomycetella elegans": {
+"type": "곰팡이",
+"found": true
+},
+"corynespora torulosa": {
+"type": "곰팡이",
+"found": true
+},
+"cotyledon tomentos": {
+"type": null,
+"found": true
+},
+"ctenitis latifrons": {
+"type": null,
+"found": true
+},
+"cunninghamia lanceolata": {
+"type": null,
+"found": true
+},
+"curcuma caesia": {
+"type": null,
+"found": true
+},
+"curtobacterium flaccumfaciens": {
+"type": "세균",
+"found": true
+},
+"curvularia asiatica": {
+"type": "곰팡이",
+"found": true
+},
+"curvularia eragrostidis": {
+"type": "곰팡이",
+"found": true
+},
+"curvularia hominis": {
+"type": "곰팡이",
+"found": true
+},
+"curvularia rouhanii": {
+"type": "곰팡이",
+"found": true
+},
+"curvularia trifolii": {
+"type": "곰팡이",
+"found": true
+},
+"cytospora sorbicola": {
+"type": "곰팡이",
+"found": true
+},
+"darkera parca": {
+"type": "곰팡이",
+"found": true
+},
+"diaporthe arecae": {
+"type": "곰팡이",
+"found": true
+},
+"diaporthe aspalathi": {
+"type": "곰팡이",
+"found": true
+},
+"diaporthe betae": {
+"type": "곰팡이",
+"found": false
+},
+"diaporthe citriasiana": {
+"type": "곰팡이",
+"found": true
+},
+"diaporthe eucommiae": {
+"type": "곰팡이",
+"found": true
+},
+"diaporthe garethjonesii": {
+"type": "곰팡이",
+"found": true
+},
+"diaporthe hubeiensis": {
+"type": "곰팡이",
+"found": true
+},
+"diaporthe longicolla": {
+"type": "곰팡이",
+"found": true
+},
+"diaporthe manihotia": {
+"type": "곰팡이",
+"found": true
+},
+"diaporthe melonis": {
+"type": "곰팡이",
+"found": true
+},
+"diaporthe pseudomangiferae": {
+"type": "곰팡이",
+"found": true
+},
+"diaporthe pseudooculi": {
+"type": "곰팡이",
+"found": true
+},
+"diaporthe tulliensis": {
+"type": "곰팡이",
+"found": true
+},
+"diaporthe ueckerae": {
+"type": "곰팡이",
+"found": true
+},
+"diaporthe unshiuensis": {
+"type": "곰팡이",
+"found": true
+},
+"diaporthe vaccinii": {
+"type": "곰팡이",
+"found": true
+},
+"didymella americana": {
+"type": "곰팡이",
+"found": true
+},
+"didymella coffeae": {
+"type": "곰팡이",
+"found": true
+},
+"didymella glomerata": {
+"type": "곰팡이",
+"found": true
+},
+"diplodia mutila": {
+"type": "곰팡이",
+"found": true
+},
+"enhalus acoroides": {
+"type": null,
+"found": true
+},
+"enterobacter dissolvens": {
+"type": "세균",
+"found": true
+},
+"enterobacter ludwigii": {
+"type": "세균",
+"found": true
+},
+"enterobacter mori": {
+"type": "세균",
+"found": true
+},
+"epicoccum italicum": {
+"type": "곰팡이",
+"found": true
+},
+"epicoccum latusicollum": {
+"type": "곰팡이",
+"found": true
+},
+"erwinia persicina": {
+"type": "세균",
+"found": true
+},
+"erysiphe vignae": {
+"type": "곰팡이",
+"found": true
+},
+"erythrina crista": {
+"type": null,
+"found": true
+},
+"exserohilum rostratum": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium ananatum": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium annulatum": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium boothii": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium brachygibbosum": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium bubalinum": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium buharicum": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium clavum": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium concentricum": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium crassum": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium culmorum": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium curvatum": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium cymbidii": {
+"type": "곰팡이",
+"found": false
+},
+"fusarium elaeidis": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium lacertarum": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium liaoningense": {
+"type": "곰팡이",
+"found": false
+},
+"fusarium luffae": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium neocosmosporiellum": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium nirenbergiae": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium nisikadoi": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium odoratissimum": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium pernambucanum": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium pseudensiforme": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium redolens": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium spp.": {
+"type": "곰팡이",
+"found": false
+},
+"fusarium sudanense": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium sulawesiense": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium suttoniana": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium suttonianum": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium temperatum": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium vanettenii": {
+"type": "곰팡이",
+"found": true
+},
+"globisporangium mastophorum": {
+"type": "난균",
+"found": true
+},
+"globisporangium spp.": {
+"type": "난균",
+"found": false
+},
+"globisporangium sylvaticum": {
+"type": "난균",
+"found": true
+},
+"globodera rostochiensis": {
+"type": "선충",
+"found": true
+},
+"golovinomyces monardae": {
+"type": "곰팡이",
+"found": true
+},
+"halophila beccarii": {
+"type": null,
+"found": true
+},
+"halophila decipiens": {
+"type": null,
+"found": true
+},
+"heterodera spp.": {
+"type": "선충",
+"found": false
+},
+"klebsiella variicola": {
+"type": "세균",
+"found": true
+},
+"lasiodiplodia brasiliensis": {
+"type": "곰팡이",
+"found": true
+},
+"lasiodiplodia mahajangana": {
+"type": "곰팡이",
+"found": true
+},
+"litylenchus crenatae": {
+"type": "선충",
+"found": true
+},
+"macrophomina euphorbiicola": {
+"type": "곰팡이",
+"found": true
+},
+"macrophomina tecta": {
+"type": "곰팡이",
+"found": true
+},
+"macrophominia phaseolina": {
+"type": "곰팡이",
+"found": true
+},
+"marasmiellus palmivorus": {
+"type": "곰팡이",
+"found": false
+},
+"melampsora laricis": {
+"type": "곰팡이",
+"found": true
+},
+"meloidogyne enterolobii": {
+"type": "선충",
+"found": true
+},
+"meloidogyne fallax": {
+"type": "선충",
+"found": true
+},
+"meloidogyne graminicola": {
+"type": "선충",
+"found": true
+},
+"mucor fragilis": {
+"type": "곰팡이",
+"found": true
+},
+"nanidorus renifer": {
+"type": "선충",
+"found": true
+},
+"nectria pseudotrichia": {
+"type": "곰팡이",
+"found": true
+},
+"neltuma juliflora": {
+"type": null,
+"found": true
+},
+"neopestalotiopsis chiangmaiensis": {
+"type": "곰팡이",
+"found": true
+},
+"neopestalotiopsis cubana": {
+"type": "곰팡이",
+"found": true
+},
+"neopestalotiopsis rosae": {
+"type": "곰팡이",
+"found": true
+},
+"neopestalotiopsis sp.": {
+"type": "곰팡이",
+"found": false
+},
+"neopestalotiopsis vacciniicola": {
+"type": "곰팡이",
+"found": true
+},
+"neopestalotiopsis zimbabwana": {
+"type": "곰팡이",
+"found": true
+},
+"neoscytalidium dimidiatum": {
+"type": "곰팡이",
+"found": true
+},
+"nigrospora aurantiaca": {
+"type": "곰팡이",
+"found": true
+},
+"nigrospora coryli": {
+"type": "곰팡이",
+"found": false
+},
+"nigrospora sphaerica": {
+"type": "곰팡이",
+"found": true
+},
+"nigrospora vesicularifera": {
+"type": "곰팡이",
+"found": true
+},
+"pantoea alfalfae": {
+"type": "세균",
+"found": false
+},
+"pantoea anthophila": {
+"type": "세균",
+"found": true
+},
+"pantoea deleyi": {
+"type": "세균",
+"found": true
+},
+"pantoea eucalypti": {
+"type": "세균",
+"found": true
+},
+"pantoea vagans": {
+"type": "세균",
+"found": true
+},
+"paramyrothecium nigrum": {
+"type": "곰팡이",
+"found": true
+},
+"pectobacterium parvum": {
+"type": "세균",
+"found": true
+},
+"pectobacterium spp.": {
+"type": "세균",
+"found": false
+},
+"penicillium koreense": {
+"type": "곰팡이",
+"found": true
+},
+"penicillium olsonii": {
+"type": "곰팡이",
+"found": true
+},
+"penicillium sumatraense": {
+"type": "곰팡이",
+"found": true
+},
+"pestalotiopsis adusta": {
+"type": "곰팡이",
+"found": true
+},
+"pestalotiopsis biciliata": {
+"type": "곰팡이",
+"found": true
+},
+"pestalotiopsis kenyana": {
+"type": "곰팡이",
+"found": true
+},
+"pestalotiopsis trachycarpicola": {
+"type": "곰팡이",
+"found": true
+},
+"phakopsora neocherimoliae": {
+"type": "곰팡이",
+"found": true
+},
+"phallus indusiatus": {
+"type": "곰팡이",
+"found": true
+},
+"phoebe bournei": {
+"type": null,
+"found": true
+},
+"phyllosticta capitalensis": {
+"type": "곰팡이",
+"found": true
+},
+"phytophthora elongata": {
+"type": "난균",
+"found": true
+},
+"phytophthora heterospora": {
+"type": "난균",
+"found": true
+},
+"phytophthora messapica": {
+"type": "난균",
+"found": false
+},
+"phytophthora pseudocitrophthora": {
+"type": "난균",
+"found": false
+},
+"phytophthora ramorum": {
+"type": "난균",
+"found": true
+},
+"phytophthora sansomeana": {
+"type": "난균",
+"found": true
+},
+"phytophthora siskiyouensis": {
+"type": "난균",
+"found": true
+},
+"pistacia vera": {
+"type": null,
+"found": true
+},
+"pithecellobium dulce": {
+"type": null,
+"found": true
+},
+"pseudocercospora kakiicola": {
+"type": "곰팡이",
+"found": true
+},
+"pseudocercospora punicae": {
+"type": "곰팡이",
+"found": true
+},
+"pseudomonas cannabina": {
+"type": "세균",
+"found": true
+},
+"pseudomonas fulva": {
+"type": "세균",
+"found": true
+},
+"pseudomonas oryzihabitans": {
+"type": "세균",
+"found": true
+},
+"pseudomonas serbiensis": {
+"type": "세균",
+"found": false
+},
+"pseudomonas sp.": {
+"type": "세균",
+"found": false
+},
+"puccinia digitaticoronata": {
+"type": "곰팡이",
+"found": true
+},
+"puccinia duthiei": {
+"type": "곰팡이",
+"found": true
+},
+"pythium mastophorum": {
+"type": "난균",
+"found": true
+},
+"ramulariopsis pseudoglycines": {
+"type": "곰팡이",
+"found": true
+},
+"reholttumia hudsoniana": {
+"type": null,
+"found": true
+},
+"septoria anthrisci": {
+"type": "곰팡이",
+"found": true
+},
+"serratia marcescens": {
+"type": "세균",
+"found": true
+},
+"serratia ureilytica": {
+"type": "세균",
+"found": true
+},
+"sphaerulina cornicola": {
+"type": "곰팡이",
+"found": true
+},
+"sphingomonas yabuuchiae": {
+"type": "세균",
+"found": true
+},
+"spiroplasma citri": {
+"type": "세균",
+"found": true
+},
+"strobilanthes sarcorrhiza": {
+"type": null,
+"found": true
+},
+"tatumella citrea": {
+"type": "세균",
+"found": true
+},
+"teratosphaeria gauchensis": {
+"type": "곰팡이",
+"found": true
+},
+"tetradium ruticarpum": {
+"type": null,
+"found": true
+},
+"thyronectria pinicola": {
+"type": "곰팡이",
+"found": true
+},
+"tilletia horrida": {
+"type": "곰팡이",
+"found": true
+},
+"trichoderma citrinoviride": {
+"type": "곰팡이",
+"found": true
+},
+"trichoderma hamatum": {
+"type": "곰팡이",
+"found": true
+},
+"trichoderma longibrachiatum": {
+"type": "곰팡이",
+"found": true
+},
+"trichoderma polysporum": {
+"type": "곰팡이",
+"found": true
+},
+"veltheimia bracteata": {
+"type": null,
+"found": true
+},
+"venturia effusa": {
+"type": "곰팡이",
+"found": true
+},
+"verticillium longisporum": {
+"type": "곰팡이",
+"found": true
+},
+"virola officinalis": {
+"type": null,
+"found": true
+},
+"xanthomonas cannabis": {
+"type": "세균",
+"found": true
+},
+"xanthomonas citri": {
+"type": "세균",
+"found": true
+},
+"xanthomonas hortorum": {
+"type": null,
+"found": false
+},
+"xylella fastidiosa": {
+"type": "세균",
+"found": true
+}
+}
