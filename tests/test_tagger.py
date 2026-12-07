@@ -33,10 +33,10 @@ CASES = [
     ("<i>Pseudomonas fluorescens</i> as a biocontrol agent against rice blast", "",
      dict(relevant=False)),
     ("First report of <i>Colletotrichum siamense</i> causing anthracnose on mango in India", "",
-     dict(relevant=False)),          # 대상 작물 아님
+     dict(relevant=True)),           # 전 작물 수집(2026-12 유입 감시 확장)
     ("Effects of commodity price shocks on wheat trade", "", dict(relevant=False)),
     ("First report of tomato brown rugose fruit virus in Indiana greenhouses", "",
-     dict(relevant=False, countries=["USA"])),   # Indiana는 미국 주(인도 아님)
+     dict(relevant=True, countries=["USA"])),    # Indiana는 미국 주(인도 아님)
     # 1년치 실수집에서 발견된 오탐 유형
     ("First Report of <i>Fusarium fujikuroi</i> Causing Wilt of Norway spruce Seedlings in Korea",
      "F. fujikuroi is the causal agent of bakanae disease of rice.",
@@ -45,7 +45,7 @@ CASES = [
      "Fusarium ipomoeicola sp. nov.", "", dict(relevant=True, watch=True, first_report=True)),
     ("Pyrenophora Species Associated with Barley and Wheat in Japan", "",
      dict(relevant=True, first_report=True, neighbor=True)),
-    ("First Report of <i>Colletotrichum fructicola</i> on Persimmon in Korea", "", dict(relevant=False)),
+    ("First Report of <i>Colletotrichum fructicola</i> on Persimmon in Korea", "", dict(relevant=True, korea=True)),
     ("Renal Trichodinosis in the Japanese Rice Fish, Oryzias latipes: First Report", "",
      dict(relevant=False)),
     ("Corrigendum to \"Seed-borne transmission of Pantoea in rice\"", "",
@@ -81,8 +81,8 @@ CASES = [
     ("보리 종자에서 분리한 세균의 동정", "", dict(relevant=True, crops=["보리"], seed_borne=True)),
     ("맥류 줄기녹병 국내 발생 보고 / First Report of Stem Rust on Barley in Korea", "",
      dict(relevant=True, crops=["밀", "보리"], countries=["Korea"])),
-    ("배추벼룩잎벌레의 신규 발생", "", dict(relevant=False)),          # 벼룩 ≠ 벼
-    ("보리수나무 탄저병의 국내 첫 보고", "", dict(relevant=False)),      # 보리수 ≠ 보리
+    ("배추벼룩잎벌레의 신규 발생", "", dict(relevant=False, crops=[])),  # 해충 제외, 벼룩 ≠ 벼
+    ("보리수나무 탄저병의 국내 첫 보고", "", dict(relevant=True, crops=[])),  # 보리수 ≠ 보리
     ("밀도 의존적 해충 발생 모델", "", dict(relevant=False)),            # 밀도 ≠ 밀
     ("중국산 벼 종자의 세균 오염 실태", "", dict(relevant=True, countries=["Korea"])),
     # 콩
@@ -102,10 +102,17 @@ CASES = [
      dict(relevant=True, first_report=True)),
     ("Evaluation of Early-Maturity Soybean Lines for Resistance to <i>Sclerotinia sclerotiorum</i>", "",
      dict(relevant=False)),          # 저항성 평가 ≠ 발생보고
-    ("땅콩 흰비단병의 국내 첫 보고", "", dict(relevant=False)),          # 땅콩 ≠ 콩
-    ("강낭콩 탄저병 신규 발생", "", dict(relevant=False)),              # 강낭콩 ≠ 콩
+    ("땅콩 흰비단병의 국내 첫 보고", "", dict(relevant=True, crops=[])),  # 땅콩 ≠ 콩
+    ("강낭콩 탄저병 신규 발생", "", dict(relevant=True, crops=[])),      # 강낭콩 ≠ 콩
     ("콩나물 부패 세균의 동정", "", dict(relevant=False)),              # 콩나물 제외
-    ("First Report of Leaf Spot on Peanut in China", "", dict(relevant=False)),
+    ("First Report of Leaf Spot on Peanut in China", "", dict(relevant=True, crops=[])),
+    ("First Report of <i>Erwinia persicina</i> causing soft rot on <i>Allium tuberosum</i> in China", "",
+     dict(relevant=True, crops=[])),
+    # 해충은 제외, 매개충이 언급된 바이러스 보고는 유지
+    ("First report of the whitefly <i>Bemisia tabaci</i> MED in Kenya", "", dict(relevant=False)),
+    ("First Report of Fall Armyworm on Maize in Korea", "", dict(relevant=False)),
+    ("First report of tomato yellow leaf curl virus transmitted by whitefly in Kenya", "",
+     dict(relevant=True)),
     ("First Report of <i>Calonectria</i> Causing Damping-off of Soybean Seedlings in Korea", "",
      dict(relevant=True, crops=["콩"], seed_borne=False)),   # seedling ≠ seed (콩은 대상 작물)
 ]

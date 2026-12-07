@@ -46,6 +46,8 @@ class Tagger:
                              cfg["first_report_patterns"] + cfg.get("first_report_patterns_ko", [])]
         self.seed = [re.compile(p, re.I) for p in cfg["seed_patterns"]]
         self.exclude = [re.compile(p, re.I) for p in cfg.get("exclude_patterns", [])]
+        self.pest = [re.compile(p, re.I) for p in cfg.get("pest_patterns", [])]
+        self.pest_keep = [re.compile(p, re.I) for p in cfg.get("pest_keep_patterns", [])]
         self.occ_start = [re.compile(p, re.I) for p in cfg.get("occurrence_start_patterns", [])]
         self.seed_title = [re.compile(p, re.I) for p in
                            cfg.get("seed_title_patterns", []) + cfg.get("seed_patterns_ko", [])]
@@ -138,7 +140,8 @@ class Tagger:
             any(p.search(t) for p in self.seed_title)
             and (bool(pathogens) or any(p.search(t) for p in self.seed_ctx)))
         return {
-            "excluded": any(p.search(t) for p in self.exclude),
+            "excluded": any(p.search(t) for p in self.exclude) or (
+                any(p.search(t) for p in self.pest) and not any(p.search(t) for p in self.pest_keep)),
             "watch": watch,
             "crops": self.tag_crops(t),
             "pathogens": pathogens,
@@ -151,7 +154,5 @@ class Tagger:
 
     @staticmethod
     def is_relevant(tags):
-        """수집 기준: 대상 작물이면서 (신규보고 또는 종자전염)."""
-        """수집 기준: (대상 작물 또는 관심 병원체) + (신규·발생보고 또는 종자 관련)."""
-        return (not tags["excluded"]) and (bool(tags["crops"]) or tags["watch"]) and (
-            tags["first_report"] or tags["seed_borne"])
+        """수집 기준: 전 작물 대상, (신규·발생보고 또는 종자 관련). 해충·정정공고 등 제외."""
+        return (not tags["excluded"]) and (tags["first_report"] or tags["seed_borne"])

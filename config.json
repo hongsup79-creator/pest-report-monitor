@@ -764,5 +764,14 @@
     "Pinus",
     "Quercus",
     "Juglans"
+  ],
+  "_note_pest": "해충(곤충·응애) 보고 제외. 단 제목에 바이러스·매개 문맥이 있으면 유지",
+  "pest_patterns": [
+    "\\b(?:insects?|mites?|aphids?|thrips|whitefl(?:y|ies)|moths?|beetles?|weevils?|armyworms?|planthoppers?|leafhoppers?|psyllids?|mealybugs?|scale insects?|fruit fl(?:y|ies)|borers?|caterpillars?|lepidoptera|coleoptera|hemiptera)\\b",
+    "해충|벌레|나방|진딧물|총채|응애|노린재|깍지|멸구|매미충"
+  ],
+  "pest_keep_patterns": [
+    "\\b(?:virus|viroid|phytoplasma|liberibacter|vectors?|transmitted|transmission)\\b",
+    "바이러스|매개"
   ]
 }
