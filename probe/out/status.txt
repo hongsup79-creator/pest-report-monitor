@@ -1,9 +1,0 @@
-kplantdisease.do 200 12120
-plntDissInfoMain.do 200 448926
-english/plntDissInfoMain.do 200 132541
-/anyid/js/app.js 200 272546
-/anyid/js/manifest.js 000 0
-/anyid/js/vendor.js 200 995324
-/pm_z/css/common.js 200 1450
-/pm_z/css/magnifier.js 000 0
-/pm_ze/css/common.js 000 0

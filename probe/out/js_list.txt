@@ -1,6 +1,0 @@
-/anyid/js/app.js
-/anyid/js/manifest.js
-/anyid/js/vendor.js
-/pm_z/css/common.js
-/pm_z/css/magnifier.js
-/pm_ze/css/common.js
