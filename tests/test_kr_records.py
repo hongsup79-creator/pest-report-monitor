@@ -97,3 +97,8 @@ def test_virus_case_insensitive():
 def test_real_judgements():
     idx = KrIndex(json.loads(REAL.read_text(encoding="utf-8")))
     assert idx.judge(["Fusarium fujikuroi"], ["Oryza sativa"]) == "recorded"
+
+
+def test_recent_domestic_report_counts_as_recorded():
+    idx = KrIndex(REC, recent={"tomato brown rugose fruit virus"})
+    assert idx.judge(["Tomato Brown Rugose Fruit Virus"], ["Solanum lycopersicum"]) == "recorded_recent"

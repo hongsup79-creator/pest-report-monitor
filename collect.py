@@ -305,12 +305,19 @@ def main():
         print("  ! data/kr_records.json 없음 — 국내 기록 판정 생략", file=sys.stderr)
     # 같은 DOI가 두 소스에 있으면 하나로 합침 (merge 단계에서 처리)
     candidates = [it for it in (build_item(r, ctx) for r in raw) if it]
+    # 병명목록 이후의 국내 보고: 수집 문헌 중 국내 보고에 나온 병원체는 '국내 보고(목록 미반영)'으로 재판정
+    prev = [] if args.rebuild or not DATA_FILE.exists() else \
+        json.loads(DATA_FILE.read_text(encoding="utf-8")).get("items", [])
+    if ctx.kr:
+        ctx.kr.recent = {normalize_name(p) for it in prev + candidates if it.get("korea")
+                         for p in it.get("pathogens", [])}
+        for it in prev + candidates:
+            if it.get("domestic_status") in ("pathogen_unrecorded", "pathogen_unrecorded_unverified"):
+                it["domestic_status"] = ctx.kr.judge(it["pathogens"], it.get("hosts", []))
     TAXON_FILE.write_text(json.dumps(dict(sorted(cache.items())), ensure_ascii=False, indent=0), encoding="utf-8")
     print(f"  GBIF 조회 {len(ctx.gbif_calls)}건")
 
-    existing = []
-    if DATA_FILE.exists() and not args.rebuild:
-        existing = json.loads(DATA_FILE.read_text(encoding="utf-8")).get("items", [])
+    existing = prev
     items, added = merge(existing, candidates, today.isoformat())
 
     now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")

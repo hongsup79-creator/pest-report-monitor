@@ -89,12 +89,13 @@ class KrIndex:
     이 집합에 없으면 '미기록(확인 필요)'으로 둔다.
     """
 
-    def __init__(self, records, verified=None):
+    def __init__(self, records, verified=None, recent=None):
         self.pathogens = records["pathogens"]
         self.synonyms = records["synonyms"]
         self.edition = records.get("edition")
         self.fetched = records.get("fetched")
         self.verified = set(verified or ())
+        self.recent = set(recent or ())   # 수집 문헌 중 국내 보고에 나온 병원체(목록 미반영분)
 
     def resolve(self, name):
         n = normalize_name(name)
@@ -116,6 +117,8 @@ class KrIndex:
             if all(self.pathogens[f]["eradicated"] for f in recorded):
                 return "recorded_eradicated"
             return "recorded"
+        if any(n in self.recent for n in species):
+            return "recorded_recent"
         if any(n in self.verified for n in species):
             return "pathogen_unrecorded"
         return "pathogen_unrecorded_unverified"
