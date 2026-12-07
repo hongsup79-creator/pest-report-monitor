@@ -146,6 +146,6 @@ class KrIndex:
         if any(n in self.recent for n in species):
             return "recorded_recent"
         if any(n in self.verified or self.species_known(n)
-               or (re.search(r"\b(virus|viroid)$", n) and len(n.split()) >= 3) for n in species):
+               or (re.search(r"\b(virus|viroid)\b", n) and len(n.split()) >= 3) for n in species):
             return "pathogen_unrecorded"
         return "pathogen_unrecorded_unverified"

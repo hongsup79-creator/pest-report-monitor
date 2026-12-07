@@ -153,3 +153,7 @@ def test_gbif_accepted_name_resolves_synonym():
 def test_full_virus_name_counts_as_verified():
     # 바이러스는 GBIF 확인 대상이 아니므로 완전한 바이러스명(3단어 이상)이면 학명 확인으로 본다
     assert KrIndex(AUTO).judge(["Tobacco Ringspot Virus"], []) == "pathogen_unrecorded"
+
+
+def test_virus_with_letter_suffix_counts_as_verified():
+    assert KrIndex(AUTO).judge(["Zygocactus Virus Y"], []) == "pathogen_unrecorded"
