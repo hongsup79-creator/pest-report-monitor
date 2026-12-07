@@ -15,5 +15,5 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add probe/out
+          git add probe/out probe/out2
           git commit -m "조사 결과" && git push || echo "변경 없음"
