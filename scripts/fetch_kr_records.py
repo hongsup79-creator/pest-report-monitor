@@ -7,7 +7,6 @@ GitHub Actions에서 연 1회 수동 실행. 요청 사이 3초 이상 간격.
 import argparse
 import datetime as dt
 import json
-import string
 import sys
 import time
 from pathlib import Path
@@ -25,13 +24,32 @@ FORM = {"sb1": "01", "plntSel": "01", "dissSel": "01", "plntText01": "", "plntTe
         "plntText03": "", "plntText04": "", "dissText": "", "patchogText02": ""}
 
 
-def query(s, sel, genus="", timeout=300):
-    time.sleep(3)
-    r = s.post(f"{BASE}/getplntDissInfoList.do", data={**FORM, "patchogSel": sel, "patchogText01": genus},
-               headers={"X-Requested-With": "XMLHttpRequest", "Referer": f"{BASE}/plntDissInfoMain.do"},
-               timeout=timeout)
-    r.raise_for_status()
-    return r.json().get("list", [])
+def post(s, path, data, timeout=300, tries=3):
+    for k in range(tries):
+        time.sleep(3 + 5 * k)
+        try:
+            r = s.post(f"{BASE}/{path}", data=data, timeout=timeout,
+                       headers={"X-Requested-With": "XMLHttpRequest", "Referer": f"{BASE}/plntDissInfoMain.do"})
+            r.raise_for_status()
+            return r.json().get("list", [])
+        except (requests.RequestException, ValueError):
+            if k == tries - 1:
+                raise
+
+
+def query(s, sel, genus=""):
+    return post(s, "getplntDissInfoList.do", {**FORM, "patchogSel": sel, "patchogText01": genus})
+
+
+def genera(s, sel):
+    """해당 유형 병원체의 속명 목록(가벼운 목록 요청)."""
+    lst = post(s, "getGeunmSpnmInfoList.do", {"rqGeunm": "", "rqSel": sel}, tries=2)
+    out = set()
+    for it in lst:
+        g = it.get("PTHGOGAN_GEUNM") or it.get("GEUNM")
+        if g and g[0].isupper():
+            out.add(g.strip())
+    return sorted(out)
 
 
 def fetch_all():
@@ -41,20 +59,26 @@ def fetch_all():
     rows, seen = [], set()
     for sel, label in TYPES.items():
         try:
-            got = query(s, sel)
-            parts = [("", got)]
+            parts = [query(s, sel)]
         except requests.RequestException as e:
-            print(f"  {label}: 한 번에 받기 실패({e}) → 속명 첫 글자로 나눠 받음")
-            parts = [(c, query(s, sel, c)) for c in string.ascii_uppercase]
+            gs = genera(s, sel)
+            print(f"  {label}: 한 번에 받기 실패({type(e).__name__}) → 속명 {len(gs)}개로 나눠 받음", flush=True)
+            if not gs:
+                raise
+            parts = []
+            for i, g in enumerate(gs):
+                parts.append(query(s, sel, g))
+                if i % 50 == 0:
+                    print(f"    {i}/{len(gs)} {g}", flush=True)
         n = 0
-        for _, lst in parts:
+        for lst in parts:
             for it in lst:
                 key = (it.get("PTHGOGAN_NO"), it.get("PLNT_NO"), it.get("DSNM_NO"))
                 if key not in seen:
                     seen.add(key)
                     rows.append(it)
                     n += 1
-        print(f"  {label}: {n}건")
+        print(f"  {label}: {n}건", flush=True)
     return rows
 
 

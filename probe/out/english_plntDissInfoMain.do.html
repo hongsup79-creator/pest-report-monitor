@@ -1,0 +1,2664 @@
+
+
+
+
+
+
+
+
+
+
+
+<!doctype html>
+<html lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Search</title>
+<script type="text/javascript" src="/pm_ze/css/jquery-1.6.2.min.js"></script>
+<link href="/pm_ze/css/common.css" rel="stylesheet" type="text/css" />
+<script type="text/javascript" src="/common/js/jquery.blockUI.js"></script>
+<script type="text/javascript" src="/pm_ze/css/common.js"></script>
+
+<!-- AceCounter Log Gathering Script V.8.0.2019080601 -->
+<script language='javascript'>
+	var _AceGID=(function(){var Inf=['gtp10.acecounter.com','8080','AH3A45531189969','AW','0','NaPm,Ncisy','ALL','0']; var _CI=(!_AceGID)?[]:_AceGID.val;var _N=0;var _T=new Image(0,0);if(_CI.join('.').indexOf(Inf[3])<0){ _T.src ="https://"+Inf[0]+'/?cookie'; _CI.push(Inf);  _N=_CI.length; } return {o: _N,val:_CI}; })();
+	var _AceCounter=(function(){var G=_AceGID;var _sc=document.createElement('script');var _sm=document.getElementsByTagName('script')[0];if(G.o!=0){var _A=G.val[G.o-1];var _G=(_A[0]).substr(0,_A[0].indexOf('.'));var _C=(_A[7]!='0')?(_A[2]):_A[3];var _U=(_A[5]).replace(/\,/g,'_');_sc.src='https:'+'//cr.acecounter.com/Web/AceCounter_'+_C+'.js?gc='+_A[2]+'&py='+_A[4]+'&gd='+_G+'&gp='+_A[1]+'&up='+_U+'&rd='+(new Date().getTime());_sm.parentNode.insertBefore(_sc,_sm);return _sc.src;}})();
+</script>
+<!-- AceCounter Log Gathering Script End -->
+
+ <script type="text/javascript">
+	//2021.03.22 KIC 뒤로가기 기능 추가
+	 $(window).bind('popstate',function(event){
+		 
+		 var data2 = document.location.href;
+		 var bFlag = 'Y';
+		 
+		 var data3 = data2.split("?");
+		 
+		 var data4 = QueryStringToJSON(data3[1]);
+		 
+		 $("#sb1").val(data4.sb1).prop("selected", true)
+		 $("#plntSel").val(data4.plntSel).prop("selected", true)
+		 $("#patchogSel").val(data4.patchogSel).prop("selected", true)
+		 $("#straindivSel").val(data4.straindivSel).prop("selected", true)
+		 $("#ncpmsSel").val(data4.ncpmsSel).prop("selected", true)
+		 sbChg(); //검색대상을 기준으로 검색박스 변환
+		 $("#plntText01").val(data4.plntText01);
+		 $("#plntText02").val(data4.plntText02);
+		 $("#plntText03").val(data4.plntText03);
+		 $("#plntText04").val(data4.plntText04);
+		 $("#plntText05").val(data4.plntText05);
+		 $("#plntText06").val(data4.plntText06);
+		 $("#dissText").val(data4.dissText);
+		 $("#patchogText01").val(data4.patchogText01);
+		 $("#patchogText02").val(data4.patchogText02);
+		 $("#patchogText03").val(data4.patchogText03);
+		 $("#schTxt").val(data4.schTxt);
+		 
+		 if(fnNvl(data4.plntText01 || data4.plntText02 || data4.plntText03 || data4.plntText04 || data4.plntText05 || data4.plntText06 || data4.dissText || data4.patchogText01 || data4.patchogText02 || data4.patchogText03 || data4.schTxt) !=""){
+			if(data4.hiddenPlntNo != ""){
+				searCh01_7(data4.hiddenPlntNo,"P",bFlag);
+			}else if(data4.hiddenDsnmNo != ""){
+				searCh01_7(data4.hiddenDsnmNo,"D",bFlag);
+			}else if(data4.hiddenSesrNo != ""){
+				searCh01_7(data4.hiddenSesrNo,"PT",bFlag);
+			}else{
+				fncSearch(bFlag);
+			}
+			$("#tblBox").show();
+		 }else{
+			$("#plantSch1").show();
+			$("#plantSch2").show();
+			$("#plantSch3").show();
+			$("#plantSch4").show();
+			$("#tblBox").hide();
+		 }
+	 });
+	 
+	function fnNvl(str){
+		if(str == null || str == undefined) return "";
+		else return str;
+	}
+	
+	//쿼리스트링 json형태로 변환
+ 	function QueryStringToJSON(ps){
+		 
+		 var tmpData = null;
+		 
+		 if(ps != null && ps != undefined){
+			 tmpData = ps.split("&");
+		 }
+		 
+		 var result = {};
+		 if(tmpData != null){
+			 tmpData.forEach(function(tmpData){
+				 tmpData = tmpData.split("=");
+				 result[tmpData[0]] = decodeURIComponent(tmpData[1] || "");
+			 });
+		 }
+		 
+		 return JSON.parse(JSON.stringify(result));
+	 }
+	//현재 메뉴세팅
+	$(document).ready(function(){
+		
+	    //병명검색 비활성 처리
+		$("#sb1").change(function(){
+			sbChg();
+			var sb1 = $("#sb1 option:selected").val();
+			fncSelChg(sb1);
+		});
+        
+        //학명은 2칸생성
+        $("#plntSel").change(function(){
+        	plntSelCh();
+        });
+
+        //학명은 2칸생성
+        $("#patchogSel").change(function(){
+        	var varPatchogSel = $("#patchogSel option:selected").val();
+        	if(varPatchogSel=="05"){
+        		$("#patchogText01").attr('placeholder', ' ');
+        		$("#patchogText02").attr('placeholder', 'acronym');
+        	}else{
+        		$("#patchogText01").attr('placeholder', 'patchogText01');
+        		$("#patchogText02").attr('placeholder', 'patchogText02');
+        	}
+        	
+        	if(varPatchogSel=="04" || varPatchogSel=="07"){
+        		$("#patchogText01").hide();
+        		$("#patchogText01").val('');
+        		$("#patchogText02").hide();
+        		$("#patchogText02").val('');
+        		$("#patchogText03").show();
+        		//$("#patchogText03").attr('placeholder', '종');
+        	}else{
+        		$("#patchogText01").show();
+        		$("#patchogText02").show();
+        		$("#patchogText03").hide();
+        		$("#patchogText03").val('');
+        		$("#patchogText03").attr('placeholder', '');
+        	}
+        });
+        
+        /* window.onkeydown = function(){
+	      	 var oCode = event.keyCode;
+		       	 if(oCode == 116){
+		       		flag = "N";
+		       	 }
+        }        */
+        //var referrer = document.referrer;
+        //if(referrer.indexOf("recentPlntDissInfoList") != -1){
+	        if('S' == "null"){
+	        	$('#plntText01').val("null");
+	        	$('#patchogText01').val("null");
+	        	$('#patchogText02').val("null");
+	        	searCh01_5();
+	        	fncEtcTxtHdn();
+	        }
+        //}
+        
+	});
+
+	
+	
+	function fncReset(){
+		
+		$('form').each(function(){
+			this.reset();
+		})
+		$('html').scrollTop(0);
+		fncEtcTxtHdn();//안내문구 안보이게 처리
+		var tblBox   = $('#tblBox');
+    	tblBox.children().remove();
+		$("#sb1").val('01').prop("selected", true);//한국식물병명목록
+					$("#plantSch1").show();
+		
+		sbChg();
+
+		
+
+	}
+
+	//엑셀다운로드
+	function excelDown(){
+/* 		if("" == "0"){
+			alert("There is no data to be downloaded.");//다운로드 할 데이터가 없습니다.
+		} else { */
+			startDownBlock("다운로드중입니다.");
+			var f = document.form1;
+			f.action = "/english/plntSearchListExcel.do";
+			f.target = "exceldown";
+			f.submit();
+		/* } */
+	}
+
+
+	function sbChg(){
+		var scrGbn = $("#sb1 option:selected").val();
+        if(scrGbn == '03' || scrGbn == '04'){
+           // $("#dissSel").attr("disabled", true);
+            $("#dissText").attr("disabled", true);
+            $("#dissText").val("");
+        }else{
+        	//$("#dissSel").attr("disabled", false);
+            $("#dissText").attr("disabled", false);
+        }
+        
+        //병원체 속종 처리
+        if(scrGbn == '01' || scrGbn == '03' ){
+        	$("#patchogText01").show();
+        	$("#patchogText02").show();
+        	$("#patchogText03").hide();
+        }else{
+        	$("#patchogText01").hide();
+        	$("#patchogText02").hide();
+        	$("#patchogText03").show();
+        }
+        
+        //병해충관리시스템
+        if(scrGbn == '02'){
+        	$("#dissText").hide();
+            $("#dissText2").show();
+            $("#dissSel").show();
+        }else{
+        	$("#dissText").show();
+            $("#dissText2").hide();
+            $("#dissSel").hide();
+        }
+
+        //국가생물종 검색창 변경
+        if(scrGbn == '04'){
+        	$("#divSchBox1").hide();
+            $("#divSchBox2").show();
+        }else{
+        	$("#divSchBox1").show();
+            $("#divSchBox2").hide();
+        }
+        
+    	//병충해 관리 시스템일경우 기주 조회는 한글/영문명으로 고정
+    	//병명 한글로 고정
+    	if( scrGbn == "02"){
+    		//기주 콤보
+    		$("#plntSel").attr("disabled", true);
+    		$("#plntSel").val('01').prop("selected", true);
+    		//$("#plntSel option:selected").text("한글명");
+    		$("#plntSel option:eq(0)").text("국명");
+    		plntSelCh();
+    		//병명 콤보
+    		//$("#dissSel").attr("disabled", true);
+    		//$("#dissSel").val('01').prop("selected", true);
+    		$("#ncpmsSel").attr("disabled", true);
+    	}else{
+    		$("#plntSel").attr("disabled", false);
+    		//$("#dissSel").attr("disabled", false);
+    		$("#plntSel option:eq(0)").text("common name");
+    	}
+    	
+		if( scrGbn == "01"){
+			var varPatchogSel = $("#patchogSel option:selected").val();
+        	if(varPatchogSel=="05"){
+        		$("#patchogText01").attr('placeholder', 'species');
+        		$("#patchogText02").attr('placeholder', '약어명');
+        	}else{
+        		$("#patchogText01").attr('placeholder', 'genus');
+        		$("#patchogText02").attr('placeholder', 'species');
+        	}
+		}else{
+			$("#patchogText01").attr('placeholder', '');
+			$("#patchogText02").attr('placeholder', '');
+		}
+    	//병원체 콤보 제어
+        patchogSel(scrGbn);
+        plntSelCh();
+	}
+	
+	
+	//기주 콤보 변경시 처리
+	function plntSelCh(){
+    	var varPlntSel = $("#plntSel option:selected").val();
+    	var scrGbn01 = $("#sb1 option:selected").val();
+    	
+    	//if( varPlntSel == "03" && scrGbn01 != '03'){//Kacc 일경우
+    	if( varPlntSel == "03" && scrGbn01  != '03'){
+            $("#plntText01").hide();
+            $("#plntText02").show();
+            $("#plntText03").show();
+            $("#plntText04").show();
+            $("#plntText01").val("");
+    	}else{
+            $("#plntText01").show();
+            $("#plntText02").hide();
+            $("#plntText03").hide();
+            $("#plntText04").hide();
+            $("#plntText02").val("");
+            $("#plntText03").val("");
+            $("#plntText04").val("");
+    	}
+	}
+	
+	//병원체 콤보 제어
+	function patchogSel(str){
+		//Kacc
+        if(str == '03'){
+            $("#patchogSel").hide();
+            $("#straindivSel").show();
+            $("#straindivSel").attr("disabled", true);
+            $("#ncpmsSel").hide();
+            $("#schTit1_1").hide();
+            $("#schTit1_2").hide();
+            $("#schTit1_3").show();
+            $("#schTit1_9").show();
+            $("#schTit1_7").hide();
+		//NCPMS
+        }else if(str == '02'){
+            $("#patchogSel").hide();
+            $("#straindivSel").hide();
+            $("#ncpmsSel").show();
+            $("#schTit1_2").show();
+            $("#schTit1_1").hide();
+            $("#schTit1_3").hide();
+            $("#schTit1_7").show();
+            $("#schTit1_9").hide();
+        }else{
+        	$("#patchogSel").show();
+            $("#straindivSel").hide();
+            $("#ncpmsSel").hide();
+            $("#schTit1_1").show();
+            $("#schTit1_2").hide();
+            $("#schTit1_3").hide();
+            $("#schTit1_7").show();
+            $("#schTit1_9").hide();
+        }
+	}
+ 	
+    //게시판 내용보기
+    function fncSearch(bFlag){
+    	
+    	var varGbn = $("#sb1 option:selected").val();
+    	//검증
+    	if(!fnValidChk(varGbn)) return;
+        if(varGbn == "01")  searCh01(bFlag);//01 :  한국식물 병명 목록
+        if(varGbn == "02")  searCh02(bFlag);//02 : 국가농작물병해충 관리시스템
+        if(varGbn == "03")  searCh03(bFlag);//03 : 농업미생물은행(KACC)
+        if(varGbn == "04")  searCh04(bFlag);//04 : 국가생물종 목록
+        $("#tblBox").show();
+        fncEtcTxtHdn();//안내문구 숨김처리
+    }
+    
+  	//검증
+    function fnValidChk(varGbn){
+    	var gbn = varGbn;
+    	var pattern_eng	=	/[a-zA-z]/;
+    	var pattern_kor	=	/[ㄱ-ㅎ|ㅏ-ㅣ|가-힣]/;
+    	var pattern_chi = /[\u2e80-\u2eff\u31c0-\u31ef\u3200-\u32ff\u400-\u4dbf\u4e00-\u9fbf\uf900-\ufaff]/;
+		
+    	//식물병명 조회
+    	if(gbn =='01'){//식물병명
+	   		var varPlntSel		=	$("#plntSel option:selected").val();
+	   		var varPaSel			=	$("#patchogSel option:selected").val();
+	   		var varPlntTxt1	=	$("#plntText01").val().trim();//기주명
+	   		var varPlntTxt4	=	$("#plntText04").val().trim();//기주명_과
+	   		var varPlntTxt2	=	$("#plntText02").val().trim();//기주명_속
+	    	var varPlntTxt3	=	$("#plntText03").val().trim();//기주명_종
+	   		var varDissTxt		=	$("#dissText").val().trim();//병명
+	    	var varPatcTxt1	=	$("#patchogText01").val().trim();//병원체 속
+	    	var varPatcTxt2	=	$("#patchogText02").val().trim();//병원체 속
+	    	var varPatcTxt3	=	$("#patchogText03").val().trim();//병원체
+	    	
+    		if(				varDissTxt == "" 
+    				&&(( (varPaSel=="04" || varPaSel=="07") && varPatcTxt3 =="") || ( !(varPaSel=="04" || varPaSel=="07") && varPatcTxt1== "" && varPatcTxt2 ==""))
+    				&& ((varPlntSel =="01" && varPlntTxt1 =="" ) || (varPlntSel =="03" && varPlntTxt4 =="" && varPlntTxt2 =="" && varPlntTxt3 ==""))
+    			)
+    		{
+    			alert("Please enter a search term");
+    	        return;
+    		}
+    		
+    		if(varPlntSel == '01'){//국명/영명 : 영명일경우 3자이상
+    			if(pattern_eng.test(varPlntTxt1) && varPlntTxt1.length < 3){
+    				//기주명(영문)
+    				alert("Plant(ENGLISH) : Please enter at least three characters");
+        	        return;	
+    			}
+    		}
+    		if(varPlntSel == '03'){//학명 : 한글 두자, 영어 다섯자
+    			if(pattern_eng.test(varPlntTxt4) && varPlntTxt4.length < 5){
+    				//기주 학명(영문)
+    				alert("Plant family(ENGLISH) : Please enter at least five characters");
+        	        return;	
+    			}
+    			if(pattern_kor.test(varPlntTxt4) && varPlntTxt4.length < 2){
+    				//기주 학명(한글)
+    				alert("Plant family(KOREAN) : Please enter at least two characters");
+        	        return;	
+    			}
+    			if(varPlntTxt2!="" && varPlntTxt2.length < 3){
+    				//기주 속명
+    				alert("Plant genus : Please enter at least five characters");
+        	        return;	
+    			}
+    			if(varPlntTxt3 !="" && varPlntTxt3.length < 3){
+    				//기주 종명
+    				alert("Plant species : Please enter at least five characters");
+        	        return;	
+    			}
+    		}
+    		
+    		if(pattern_eng.test(varDissTxt) && varDissTxt.length<3){
+    			//병명(영문)
+    			alert("Disease(ENGLISH) : Please enter at least five characters");
+    	        return;
+    		}
+    		if(pattern_kor.test(varDissTxt) && varDissTxt.length<2){
+    			//병명(국문)
+    			alert("Disease(KOREAN) : Please enter at least two characters");
+    	        return;
+    		}
+    		if(pattern_chi.test(varDissTxt) && varDissTxt.length<2){
+    			//병명(한자)
+    			alert("Disease(CHNISES CHARACTER) : Please enter at least two characters");
+    	        return;
+    		}
+    		if(varPatcTxt1!="" && varPatcTxt1.length < 3){
+    			//병원체
+    			alert("Pathogen : Please enter at least three characters");
+    			return;
+    		}
+    		if(varPatcTxt2!="" && varPatcTxt2.length < 3){
+    			//병원체
+    			alert("Pathogen : Please enter at least three characters");
+    			return;
+    		}
+
+
+    	//식물병명 조회
+    	}else if(gbn =='02'){
+    		var varPatchogText03		=	$("#patchogText03").val();
+    		if(pattern_eng.test(varPatchogText03) && varPatchogText03.length < 3){
+				alert("Pathogen(ENGLISH) : Please enter at least three characters");
+    	        return;	
+			}
+
+    	//KACC
+    	}else if(gbn =='03'){
+    		var varPatchogText01		=	$("#patchogText01").val();
+    		var varPatchogText02		=	$("#patchogText02").val();
+    		if(pattern_eng.test(varPatchogText01) && varPatchogText01.length < 3 || pattern_eng.test(varPatchogText02) && varPatchogText02.length < 3){
+				alert("Pathogen(ENGLISH) : Please enter at least three characters");
+    	        return;	
+			}
+
+    	//한반도의 생물다양성
+    	}else if(gbn =='04'){
+    		var varSchTxt		=	$("#schTxt").val();
+    		if(pattern_eng.test(varSchTxt) && varSchTxt.length < 3 ){
+				alert("English search : Please enter at least three characters");
+    	        return;	
+			}
+    	}
+    	return true;
+    }
+    
+	//한국식물 병명 목록 조회
+	function searCh01(bFlag){
+		//병원체 목록 조회 정보 초기화
+		$("#geunmTxt").val("");
+		$("#spnmTxt").val("");
+		$("#hiddenSesrTxt").val('');
+		$("#hiddenSpSesrTxt").val('');
+		$("#hiddenSesrNo").val('');
+		$("#hiddenPlntNo").val('');
+		$("#hiddenPlntNm").val('');
+		$("#hiddenDsnmNo").val('');
+		$("#hiddenDissNm").val('');
+		$("#hiddenFmnmNo").val('');
+		$("#hiddenFmnmNm").val('');
+		$("#hiddenGeuNm").val('');
+		$("#hiddenSpNm").val('');
+		$("#hiddenRltCnt").val('');
+		
+   		var varSb1			=	$("#sb1 option:selected").val();
+		var varPlntSel		=	$("#plntSel option:selected").val();
+		var varPatchogSel = $("#patchogSel option:selected").val();
+   		//기주 학명 조회시 과속 목록정보
+		if(varSb1 == '01' && varPlntSel == '03' && ($("#plntText04").val() !="" || $("#plntText02").val() !="" || $("#plntText03").val() !="") && $("#dissText").val() =="" && $("#patchogText01").val() =="" && $("#patchogText02").val() =="")
+		{
+			$("#hiddenFmnmNm").val($("#plntText04").val());
+			$("#hiddenGeuNm").val($("#plntText02").val());
+			$("#hiddenSpNm").val($("#plntText03").val());
+			searCh01_9(bFlag);
+		//병원체 속명만 조회 할 경우 목록 페이지 호출
+		}else if(	$("#plntText01").val() =="" && $("#plntText04").val() =="" && $("#plntText02").val() =="" && $("#plntText03").val() =="" && $("#dissText").val() =="" && $("#patchogText01").val() !="" && $("#patchogText02").val() =="" || $("#patchogText03").val() !="")
+		{
+			$("#hiddenSesrTxt").val($("#patchogText01").val());
+			if($("#patchogText03").val() !=""){
+				$("#hiddenSesrTxt").val($("#patchogText03").val());				
+			}
+			searCh01_2(bFlag);
+		//병원체 바이러스의 약어명만 조회 할 경우 목록 페이지 호출
+		}else if( $("#plntText01").val() =="" && $("#plntText04").val() =="" && $("#plntText02").val() =="" && $("#plntText03").val() =="" && $("#dissText").val() =="" && $("#patchogText01").val() =="" && $("#patchogText02").val() !="")
+		{
+			$("#hiddenSpSesrTxt").val($("#patchogText02").val());
+			searCh01_10(bFlag); 
+		//기주만 조회 할 경우 목록 페이지 호출
+		}else if($("#plntText01").val() !="" && $("#plntText04").val() =="" && $("#plntText02").val() =="" && $("#plntText03").val() =="" && $("#dissText").val() =="" && $("#patchogText01").val() =="" && $("#patchogText02").val() =="")
+		{
+			$("#hiddenPlntNm").val($("#plntText01").val());
+			searCh01_6(bFlag);              
+		//병만 조회 할 경우 목록 페이지 호출
+		}else if($("#plntText01").val() =="" && $("#plntText04").val() =="" && $("#plntText02").val() =="" && $("#plntText03").val() =="" && $("#dissText").val() !="" && $("#patchogText01").val() =="" && $("#patchogText02").val() =="")
+		{
+			$("#hiddenDissNm").val($("#dissText").val());
+			searCh01_8(bFlag);
+			// 파이토플라즈마
+		}else{
+		
+			searCh01_5(bFlag);
+		}
+	}
+	
+	
+
+
+	//한국식물 병명 목록 조회 : 병원체를 타이틀로 처리
+	/* function searCh01_1(){
+    	 $.ajax({
+             url: "getplntDissInfoList.do",
+             type: "POST",
+             dataType: "json",
+             data: $("#form1").serialize(),
+             beforeSend : function(){ $('html').css("cursor", "wait");},
+ 			complete : function(){ $('html').css("cursor", "auto");},
+             success:function(data) {
+                 if(data.list.length > 0) {
+            		var tblBox   = $('#tblBox');
+                	tblBox.children().remove();
+					$.each(data.list, function(index, items){
+					var innerTxt = "";
+						if(items.SORT_01 =="Y"){
+							innerTxt += innerTxt  + "<h2>"+	items.PATHOG_KND	+"</h2>";
+						}
+						innerTxt += "<table width='100%' border='0' cellpadding='0' cellspacing='0' class='tblList2'>";
+						if(items.SORT_02 =="Y"){
+							innerTxt	 +=  "<tr><th scope='col'><a href=\"JavaScript:searSpc ('"+ items.HSTF_KR_NM+"')\">";
+							
+							if(items.HSTF_KR_NM != "" && items.HSTF_KR_NM != null) innerTxt	 +=	items.HSTF_KR_NM;
+							//if(items.HSTF_ENG_NM != "" && items.HSTF_ENG_NM != null) innerTxt	 +=	" " +items.HSTF_ENG_NM;
+							if(items.HSTF_GEUNM_SPNM != "" && items.HSTF_GEUNM_SPNM != null)	innerTxt		+=	" " +items.HSTF_GEUNM_SPNM;//학명
+							if(items.HSTF_CLSS != "" && items.HSTF_CLSS != null)											innerTxt		+=	" " +items.HSTF_CLSS;//계급명
+							if(items.HSTF_SBSP_NM != "" && items.HSTF_SBSP_NM != null)						innerTxt		+=	" " +items.HSTF_SBSP_NM;//아종명
+							if(items.HSTF_CHRI != "" && items.HSTF_CHRI != null)											innerTxt		+=	" " +items.HSTF_CHRI;//명명자
+							innerTxt	 +=	"</a></th></tr>";
+						}
+						
+						innerTxt	 +=	"<tr><th scope='col'><a href=\"JavaScript:searNcpms ('"+ items.HSTF_KR_NM  +"','"+ items.DSNM_KR_NM+"')\">";
+						if(items.DSNM_KR_NM != "" && items.DSNM_KR_NM != null)			innerTxt	 +=	items.DSNM_KR_NM;
+						if(items.DSNM_CHCRT != "" && items.DSNM_CHCRT != null)				innerTxt	 +=	" " +items.DSNM_CHCRT
+						if(items.DSNM_ENG_NM != "" && items.DSNM_ENG_NM != null)	innerTxt	 +=	" " +items.DSNM_ENG_NM;
+						innerTxt	 +=	"</a></th></tr>"
+						var pthgoganGeunm = "";
+						var pthgoganSpnm = "";
+						if(items.PTHGOGAN_GEUNM !=null && items.PTHGOGAN_GEUNM !="")	pthgoganGeunm = items.PTHGOGAN_GEUNM;
+						if(items.PTHGOGAN_SPNM !=null && items.PTHGOGAN_SPNM !="")	pthgoganSpnm = items.PTHGOGAN_SPNM;
+						
+						innerTxt	 +="<tr><td><a href=\"JavaScript:searChKacc('"+ pthgoganGeunm+"','" +pthgoganSpnm +"')\"  class='txtLink' '><strong>" + pthgoganGeunm+" "+pthgoganSpnm + "</strong></a>";
+						if(items.THESIS_INOF!= null && items.THESIS_INOF !="" ){
+							var strArray1 =  items.THESIS_INOF.split('|');
+		         			var strArray2 =  items.URL_DOI.split('|');
+		         			for(var i=0; i < strArray1.length; i++){
+		         				innerTxt	 +=	"<div class='reportTit'>"
+		         						+					"<p>"+ strArray1[i] +"</p>"
+	         							+					"<a href='"+ strArray2[i] + "'  target='blank' class='btnBlack'>논문바로가기</a>"
+	         							+				"</div>";
+		         			}
+						}
+           				var rltJson = data.imgList[index].xmldStr;
+           				var sobj =  JSON.parse(rltJson);
+           				//console.log(sobj);
+           				if(typeof sobj.service.list.item != "undefined"){
+							if(typeof sobj.service.list.item.length  !=  "undefined" && sobj.service.list.item.length > 0){
+	           					innerTxt		+=				"<div class='reportImg'>"	;
+	           					$.each(sobj.service.list.item, function(index, items){
+		           					innerTxt		+=					"<a href=\"JavaScript:searChOrgImg('"+  items.detailUrl +"')\">";
+		           					innerTxt		+=						"<img src='"+ items.thumbImg +"'/>";
+		           					innerTxt		+=					"</a>";
+		           				});
+	           					innerTxt		+=				"</div>";
+		           			}else{
+		           				innerTxt		+=				"<div class='reportImg'>"	;
+		           				innerTxt		+=					"<a href=\"JavaScript:searChOrgImg('"+  sobj.service.list.item.detailUrl +"')\">";
+	           					innerTxt		+=						"<img src='"+ sobj.service.list.item.thumbImg +"'/>";
+	           					innerTxt		+=					"</a>";
+	           					innerTxt		+=				"</div>";
+		           			}
+           				}
+           				innerTxt		+=			"</td></tr></table>";
+    				tblBox.append(innerTxt);
+                	});
+             	}else{alert('조회 된 데이터가 없습니다.');}
+             }
+         });
+    } */
+	
+	//한국식물 병명 목록 조회 : 식물을 타이틀로 처리
+	function searCh01_5(bFlag){
+		startDownBlock("Searching in");
+		$.ajax({
+             url: "/english/getplntDissInfoList.do",
+             type: "POST",
+             dataType: "json",
+             data: $("#form1").serialize(),
+             beforeSend : function(){ $('html').css("cursor", "wait");},
+ 			complete : function(){ $('html').css("cursor", "auto");},
+             success:function(data) {
+                 if(data.list.length > 0) {
+            		var tblBox   = $('#tblBox');
+                	tblBox.children().remove();
+						var innerTxt = "";
+						var v_hiddenSesrTxt = $("#hiddenSesrTxt").val();//기주 병원체 속명
+						var v_hiddenSpSesrTxt = $("#hiddenSpSesrTxt").val();//기주 병원체 속명
+						var v_hiddenPlntNm = $("#hiddenPlntNm").val();//기주 명조회
+						var v_hiddenDissNm = $("#hiddenDissNm").val();//병 명조회
+						var v_hiddenFmnmNm = $("#hiddenFmnmNm").val();//기주 과조회
+						var v_hiddenGeuNm = $("#hiddenGeuNm").val();//기주 속조회
+						var v_hiddenSpNm = $("#hiddenSpNm").val();//기주 종조회
+						var v_hiddenRltCnt = $("#hiddenRltCnt").val();//결과 개수
+						var varPlntSel = $("#plntSel option:selected").val();
+						
+						innerTxt +="<div class='btnBox ma0'>"; 
+						if(v_hiddenSesrTxt !=null && v_hiddenSesrTxt != "" && v_hiddenRltCnt != "1")	innerTxt +=" <a href='JavaScript:searCh01_2()' class='btnBlack'>List</a>";
+						if(v_hiddenSpSesrTxt !=null && v_hiddenSpSesrTxt != "" && v_hiddenRltCnt != "1")	innerTxt +=" <a href='JavaScript:searCh01_10()' class='btnBlack'>List</a>";
+						if(v_hiddenPlntNm !=null && v_hiddenPlntNm != ""&& v_hiddenRltCnt != "1")	innerTxt +="<a href='JavaScript:searCh01_6()' class='btnBlack'>List</a>";
+						if(v_hiddenDissNm !=null && v_hiddenDissNm != ""&& v_hiddenRltCnt != "1")	innerTxt +="<a href='JavaScript:searCh01_8()' class='btnBlack'>List</a>";
+						if(v_hiddenRltCnt != "1" && v_hiddenFmnmNm !=null && v_hiddenFmnmNm != "" || v_hiddenGeuNm !=null && v_hiddenGeuNm != "" || v_hiddenSpNm !=null && v_hiddenSpNm != "")	innerTxt +="<a href='JavaScript:searCh01_9()' class='btnBlack'>List</a>";
+						innerTxt +="<a href='JavaScript:excelDown()' class='btnExcel'>excel</a></div>";
+						
+					$.each(data.list, function(index, items){
+						var v_Hstf_Kr_Nm				=	(items.HSTF_KR_NM != null)?  items.HSTF_KR_NM : "";
+						var v_Hstf_Kr_Nm2			=	(items.HSTF_KR_NM2 != null)?  items.HSTF_KR_NM2 : "";
+						var v_Hstf_Eng_Nm			=	(items.HSTF_ENG_NM != null)?  items.HSTF_ENG_NM : "";
+						var v_Syn_Ent_Txt				=	(items.PLNT_SYN_ENT_TXT != null)?  items.PLNT_SYN_ENT_TXT : "";
+						var v_Plnt_Syn_Gr_Txt		=	(items.PLNT_SYN_GR_TXT != null)?  items.PLNT_SYN_GR_TXT : "";
+						var v_Hstf_Geunm				=	(items.HSTF_GEUNM != null)?  items.HSTF_GEUNM : "";
+						var v_Hstf_Spnm				=	(items.HSTF_SPNM != null)?  items.HSTF_SPNM : "";
+						var v_Hstf_Clss					=	(items.HSTF_CLSS != null)?  items.HSTF_CLSS : "";
+						var v_Hstf_Sbsp_Nm			=	(items.HSTF_SBSP_NM != null)?  items.HSTF_SBSP_NM : "";
+						var v_Hstf_Chri					=	(items.HSTF_CHRI != null)?  items.HSTF_CHRI : "";
+						
+						var v_plnt_diss_img		= (items.PLNT_DISS_IMG != null)?  items.PLNT_DISS_IMG : "";
+						var imgDetilSeq_arr		= (items.IMG_DETIL_SEQ != null)?  items.IMG_DETIL_SEQ : "";
+						
+						var v_plnt_diss_img_arr = "";
+						if(v_plnt_diss_img != ""){
+							v_plnt_diss_img_arr = v_plnt_diss_img.split(",");
+						}
+						
+						if(items.SORT_01 =="Y"){
+							if(v_hiddenPlntNm!="" || varPlntSel =='03' ){
+								innerTxt		+="<div class='gTit'>";
+								//innerTxt		+=	"<a href=\"JavaScript:searSpc ('"+ items.HSTF_KR_NM+"')\">";
+								innerTxt		+=		"<p>식물명 : <font color='#FF3F00'>"+ v_Hstf_Kr_Nm +"</font>";
+								if(v_Hstf_Kr_Nm2!="")		innerTxt		+=" / "+ v_Hstf_Kr_Nm2+"<br/>";
+								if(v_Hstf_Kr_Nm2=="")		innerTxt		+="<br/>";
+								if(v_Hstf_Eng_Nm!="")     innerTxt	    	+=		"<p>영명 : "+ v_Hstf_Eng_Nm + v_Syn_Ent_Txt + "<br/>";
+								innerTxt		+=		"학명 : <span class='fName'>"+ v_Hstf_Geunm+" "+v_Hstf_Spnm+" "+"<font>"+v_Hstf_Clss+" "+v_Hstf_Sbsp_Nm+" "+v_Hstf_Chri+"</font>";
+								if(v_Plnt_Syn_Gr_Txt!="")	innerTxt		+=	"<font>(=</font>" + v_Plnt_Syn_Gr_Txt + "<font>)</font>"; 
+								innerTxt		+=		"</span></p>";
+								//innerTxt		+=	"</a>";
+								innerTxt		+="</div>";
+							}else{
+								innerTxt		+="<div class='gTit'>";
+								//innerTxt		+=	"<a href=\"JavaScript:searSpc ('"+ items.HSTF_KR_NM+"')\">";
+								innerTxt		+=		"<p>식물명 : <font color='#FF3F00'>"+ v_Hstf_Kr_Nm +"</font>";
+								if(v_Hstf_Kr_Nm2!="")		innerTxt		+=		" ( "+ v_Hstf_Kr_Nm2 +" ) "; 
+								innerTxt		+=		" "+"<em>"+ v_Hstf_Geunm+" "+v_Hstf_Spnm+"</em>"+" "+"<font>"+v_Hstf_Clss+" "+v_Hstf_Sbsp_Nm+" "+v_Hstf_Chri+"</font>";
+								innerTxt		+=	"</p>";
+								//innerTxt		+=	"</a>";
+								innerTxt		+="</div>";
+							}
+						}
+						if(items.SORT_02 =="Y" && v_hiddenPlntNm !=""){
+							innerTxt		+="<div class='gBox'>";	
+						}
+						var v_Pathog_Knd
+						/* var v_Pathog_Knd =  (items.PATHOG_KND != null)?  items.PATHOG_KND : ""; */
+						switch(items.PATHOG_KND){
+						case "곰팡이":
+							v_Pathog_Knd = "Fungi";
+						break;
+						case "세균":
+							v_Pathog_Knd = "Bacteria";
+						break;
+						case "파이토플라스마":
+							v_Pathog_Knd = "Phytoplasma";
+						break;
+						case "바이러스(바이로이드)":
+							v_Pathog_Knd = "Virus (viroid)";
+						break;
+						case "선충":
+							v_Pathog_Knd = "Nematodes";
+						break;
+						case "기타":
+							v_Pathog_Knd = "The others";
+						break;						
+						}
+						
+						if(items.SORT_02 =="Y" && v_hiddenPlntNm != ''){
+							innerTxt		+=	"<h2 style='font-weight: bold; color:##f3420d;'> " + v_Pathog_Knd + "</h2>";
+						}
+						var v_Dsnm_Kr_Nm			=  (items.DSNM_KR_NM != null)?  items.DSNM_KR_NM : "";
+						var v_Dsnm_Eng_Nm		=  (items.DSNM_ENG_NM != null)?  items.DSNM_ENG_NM : "";
+						var v_Dsnm_Chcrt				=  (items.DSNM_CHCRT != null)?  items.DSNM_CHCRT : "";
+						var v_Dsnm_Kr_Nm2		=  (items.DSNM_KR_NM2 != null)?  items.DSNM_KR_NM2 : "";
+						var v_Dsnm_Eng_Nm2		=  (items.DSNM_ENG_NM2 != null)?  items.DSNM_ENG_NM2 : "";
+						var v_Dsnm_Chcrt2			=  (items.DSNM_CHCRT2 != null)?  items.DSNM_CHCRT2 : "";
+						
+						//if(items.SORT_03 =="Y"){
+							//innerTxt		+=	"<a href=\"JavaScript:searNcpms ('"+ v_Hstf_Kr_Nm  +"','"+ v_Dsnm_Kr_Nm+"')\" class='gTxt1'>"+ v_Dsnm_Kr_Nm+" "+ v_Dsnm_Eng_Nm+"</a>";
+							innerTxt		+=	"<div class='gTxt1'>";
+							innerTxt		+=	v_Dsnm_Kr_Nm;
+							if(v_Dsnm_Kr_Nm2 != "")		innerTxt		+=	"/" + v_Dsnm_Kr_Nm2;
+							if(v_Dsnm_Chcrt != "")		innerTxt		+=	" (" + v_Dsnm_Chcrt;
+							if(v_Dsnm_Chcrt2 != "")		innerTxt		+=	"/" + v_Dsnm_Chcrt2;
+							if(v_Dsnm_Chcrt != "")		innerTxt		+=	") ";
+							if(v_Dsnm_Chcrt == "")	innerTxt		+=	" ";
+							innerTxt		+=	v_Dsnm_Eng_Nm;
+							if(v_Dsnm_Eng_Nm2 != "")		innerTxt		+=	"/" + v_Dsnm_Eng_Nm2;
+							innerTxt		+=	"</div>";
+
+							//이미지 관련
+							if(v_plnt_diss_img_arr.length != 0){
+								innerTxt +=	"<div class='rImg_new'>";
+								var imgDetilInfo = imgDetilSeq_arr.split(",");
+								
+								for(var img=0; img < v_plnt_diss_img_arr.length; img++){
+										var imgSeq = imgDetilInfo[img].split("|");		
+										innerTxt += "<span><a href=\"javascript:void(0)\" onclick=\"javascript:fnImgView('" + items.PLNT_NO + "', '" + items.DSNM_NO + "', '" + items.PTHGOGAN_NO + "', '" + imgSeq[0] + "', '" + imgSeq[1]  + "\'); return false;\"><img src='/attachfile/online/genebank/"+ v_plnt_diss_img_arr[img] +"' style='width:70px;height:50px;'/></a></span>";
+								}
+								//innerTxt +=	"</div>";
+							}
+							
+							if(typeof data.imgList[index] != "undefined"){
+								var rltJson = data.imgList[index].xmldStr;
+								var sobj =  JSON.parse(rltJson);
+								if(typeof sobj != "undefined"){
+									if(typeof sobj.service != "undefined"){
+										if(typeof sobj.service.list != "undefined"){
+							   				if(typeof sobj.service.list.item != "undefined"){
+												
+							   					if(v_plnt_diss_img_arr.length == 0){
+								   					innerTxt +=	"<div class='rImg_new'>";
+							   					} else {
+							   					}
+												
+												if(typeof sobj.service.list.item.length  !=  "undefined" && sobj.service.list.item.length > 0){
+							       					$.each(sobj.service.list.item, function(index, items){
+							       						if("http://ncpms.rda.go.kr/images/common/noImg.gif" != items.thumbImg){//ncpms 빈 이미지 처리
+								           					innerTxt += "<a href=\"JavaScript:searNcpms2('"+  items.cropName + "','" + items.divCode + "','" + items.korName +"')\">";
+								           					innerTxt += "<img src='"+ items.thumbImg +"'/>";
+								           					innerTxt += "</a>";
+							       						}
+							           				});
+							           			}else{
+							           				if("http://ncpms.rda.go.kr/images/common/noImg.gif" != sobj.service.list.item.thumbImg){
+								           				innerTxt += "<a href=\"JavaScript:searNcpms2('"+  sobj.service.list.item.cropName + "','" + sobj.service.list.item.divCode + "','" + sobj.service.list.item.korName +"')\">";
+							           					innerTxt += "<img src='"+ sobj.service.list.item.thumbImg +"'/>";
+							           					innerTxt += "</a>";
+							           				}
+							           			}
+												innerTxt +=	"</div>";
+												
+							   				} else {
+							   					if(v_plnt_diss_img_arr.length != 0){
+													innerTxt +=	"</div>";
+												}
+							   				}
+										} else {
+											if(v_plnt_diss_img_arr.length != 0){
+												innerTxt +=	"</div>";
+											}
+										}
+									} else {
+										if(v_plnt_diss_img_arr.length != 0){
+											innerTxt +=	"</div>";
+										}
+									}
+								} else {
+									if(v_plnt_diss_img_arr.length != 0){
+										innerTxt +=	"</div>";
+									}
+								}
+							} else {
+								if(v_plnt_diss_img_arr.length != 0){
+									innerTxt +=	"</div>";
+								}
+							}
+						//}
+						var v_Pthgogan_Geunm		=  (items.PTHGOGAN_GEUNM != null)?  items.PTHGOGAN_GEUNM : "";
+						var v_Pthgogan_Spnm			=  (items.PTHGOGAN_SPNM != null)?  items.PTHGOGAN_SPNM : "";
+						var v_Pthgogan_Clss_Nm		=  (items.PTHGOGAN_CLSS_NM != null)?  items.PTHGOGAN_CLSS_NM : "";
+						var v_Pthgogan_Sbsp_Nm	=  (items.PTHGOGAN_SBSP_NM != null)?  items.PTHGOGAN_SBSP_NM : "";
+						var v_Pthgogan_Chri				=  (items.PTHGOGAN_CHRI != null)?  items.PTHGOGAN_CHRI : "";
+						var v_Pthgogan_Cl					=  (items.PTHGOGAN_CL != null)?  items.PTHGOGAN_CL : "";
+						var v_Pthgogan_Abrv			=  (items.PTHGOGAN_ABRV != null)?  items.PTHGOGAN_ABRV : "";
+						
+						//이명 1
+						var k_geunm1           		=  (items.GEUNM1 != null)?  items.GEUNM1 : "";
+						var k_spnm1           			=  (items.SPNM1 != null)?  items.SPNM1 : "";
+						var k_clss1             		=  (items.CLSS1 != null)?  items.CLSS1 : "";
+						var k_sbsp_nm1				=  (items.SBSP_NM1 != null)?  items.SBSP_NM1 : "";
+						var k_chri1								=  (items.CHRI1 != null)?  items.CHRI1 : "";
+						var k_pthgogan_abrv2										=  (items.PTHGOGAN_ABRV2 != null)?  items.PTHGOGAN_ABRV2 : "";
+						var k_sexulgene_asexulgene 								=  (items.SEXULGENE_ASEXULGENE != null)?  items.SEXULGENE_ASEXULGENE : "";
+						//이명 2
+						var k_geunm2           		=  (items.GEUNM2 != null)?  items.GEUNM2 : "";
+						var k_spnm2          			=  (items.SPNM2 != null)?  items.SPNM2 : "";
+						var k_clss2             		=  (items.CLSS2 != null)?  items.CLSS2 : "";
+						var k_sbsp_nm2				=  (items.SBSP_NM2 != null)?  items.SBSP_NM2 : "";
+						var k_chri2								=  (items.CHRI2 != null)?  items.CHRI2 : "";
+						//이명 3
+						var k_geunm3           		=  (items.GEUNM3 != null)?  items.GEUNM3 : "";
+						var k_spnm3           			=  (items.SPNM3 != null)?  items.SPNM3 : "";
+						var k_clss3             		=  (items.CLSS3 != null)?  items.CLSS3 : "";
+						var k_sbsp_nm3				=  (items.SBSP_NM3 != null)?  items.SBSP_NM3 : "";
+						var k_chri3								=  (items.CHRI3 != null)?  items.CHRI3 : "";
+						
+						
+						/* if(v_Pthgogan_Cl != "05"){
+							innerTxt		+=	"<a href=\"JavaScript:searChKacc('"+ v_Pthgogan_Geunm+"','" +v_Pthgogan_Spnm +"')\" class='gTxt2'>";
+							innerTxt		+=	v_Pthgogan_Geunm + " "+ v_Pthgogan_Spnm+ " "+ "<font>"+v_Pthgogan_Clss_Nm+"</font>"+ " "+ v_Pthgogan_Sbsp_Nm+ " "+"<font>"+ v_Pthgogan_Chri+"</font></a>";
+						} else {//바이러스일경우
+							innerTxt		+=	"<a href=\"JavaScript:searChKacc('"+ v_Pthgogan_Geunm+"','" +v_Pthgogan_Spnm +"')\" class='gTxt2'>";
+							innerTxt		+=	v_Pthgogan_Geunm + " "+ v_Pthgogan_Spnm+ " ";
+							if("" != v_Pthgogan_Abrv && v_Pthgogan_Abrv != null){
+								innerTxt		+=    "<font>" + "(" + v_Pthgogan_Abrv+")" + "</font>"; 
+							}
+							innerTxt += "</a>";
+						} */
+						
+						if(v_Pthgogan_Cl != "05"){
+							innerTxt +=	"<a href=\"JavaScript:searChKacc('"+ v_Pthgogan_Geunm+"','" +v_Pthgogan_Spnm +"')\" class='gTxt2'>";
+							//innerTxt +=	"<div class='gTxt2'><span class='fName' style='color:#38b521;'>";
+							innerTxt +=	v_Pthgogan_Geunm + " "+ v_Pthgogan_Spnm+ " "+ "<font>"+v_Pthgogan_Clss_Nm+"</font>"+ " "+ v_Pthgogan_Sbsp_Nm+ " "+"<font>"+ v_Pthgogan_Chri+"</font></a>";
+							//innerTxt += "</span></div>";
+							//이명 1 스타트
+							if("" != k_geunm1+k_spnm1 && k_geunm1+k_spnm1 !=null){
+								innerTxt +=	"<div class='gTxt2'><span class='fName' style=''>";
+								innerTxt +=	"<font>[=</font>";
+								if("" != k_sexulgene_asexulgene && k_sexulgene_asexulgene !=null){
+									innerTxt += "<font>("+	k_sexulgene_asexulgene+")</font>";
+								}
+								innerTxt +=	" "+k_geunm1 + " "+ k_spnm1+ " "+ "<font>"+k_clss1+"</font>"+ " "+ k_sbsp_nm1+ " "+"<font>"+ k_chri1+"]</font>";
+								innerTxt += "</span></div>";
+								//이명 1 종료
+								//이명 2 스타트
+								if("" != k_geunm2+k_spnm2 && k_geunm2+k_spnm2 !=null){
+									innerTxt		+=	"<div class='gTxt2'><span class='fName' style=''>";
+									innerTxt		+=	"<font>[=</font>";
+									innerTxt		+=    " "+k_geunm2 + " "+ k_spnm2+ " "+ "<font>"+k_clss2+"</font>"+ " "+ k_sbsp_nm2+ " "+"<font>"+ k_chri2+"]</font>";
+									innerTxt += "</span></div>";
+									//이명 2 종료
+									//이명 3 스타트
+									if("" != k_geunm3+k_spnm3 && k_geunm3+k_spnm3 !=null){
+										innerTxt		+=	"<div class='gTxt2'><span class='fName' style=''>";
+										innerTxt		+=	"<font>[=</font>";
+										innerTxt		+=	" "+k_geunm3 + " "+ k_spnm3+ " "+ "<font>"+k_clss3+"</font>"+ " "+ k_sbsp_nm3+ " "+"<font>"+ k_chri3+"]</font>";
+										innerTxt += "</span></div>";
+									//이명 3 종료
+									}
+								}
+							}
+						} else {//바이러스일경우
+							innerTxt		+=	"<a href=\"JavaScript:searChKacc('"+ v_Pthgogan_Geunm+"','" +v_Pthgogan_Spnm +"')\" class='gTxt2'>";
+							//innerTxt		+=	"<div class='gTxt2'><span class='fName' style='color:#38b521;'>";
+							innerTxt		+=	v_Pthgogan_Geunm + " "+ v_Pthgogan_Spnm+ " ";
+							if("" != v_Pthgogan_Abrv && v_Pthgogan_Abrv != null){
+								innerTxt		+=    "<font>" + "(" + v_Pthgogan_Abrv+")" + "</font>";
+							}
+							innerTxt += "</a>";
+							//innerTxt += "</span></div>";
+							
+							//바이러스 이명 1 스타트 
+							if("" != k_geunm1+k_spnm1 && k_geunm1+k_spnm1 !=null){
+								innerTxt		+=	"<div class='gTxt2'><span class='fName' style=''>";
+								innerTxt		+=	"[=";
+								if("" != k_sexulgene_asexulgene && k_sexulgene_asexulgene !=null){
+									innerTxt		+= "("+	k_sexulgene_asexulgene+")";
+								}
+								innerTxt		+=	 k_geunm1 + " "+ k_spnm1+ " ";
+								if("" != k_pthgogan_abrv2 && k_pthgogan_abrv2 != null){
+									innerTxt		+=    "<font>" + "(" + k_pthgogan_abrv2+")" + "</font>";
+								}
+								innerTxt		+=	" ]";
+								innerTxt += "</span></div>";
+							//바이러스 이명 1 종료	
+								//바이러스 이명 2 스타트
+								if("" != k_geunm2+k_spnm2 && k_geunm2+k_spnm2 !=null){
+									innerTxt		+=	"<div class='gTxt2'><span class='fName' style=''>";
+									innerTxt		+=	"[="+ k_geunm2 + " "+ k_spnm2+ "]";
+									innerTxt += "</span></div>";	
+									//바이러스 이명 2 종료
+									//바이러스 이명 3 스타트
+									if("" != k_geunm3+k_spnm3 && k_geunm3+k_spnm3 !=null){
+										innerTxt		+=	"<div class='gTxt2'><span class='fName' style=''>";
+										innerTxt		+=	"[="+ k_geunm3 + " "+ k_spnm3+ "]";
+										innerTxt += "</span></div>";	
+										//바이러스 이명 3 종료
+									}
+								}
+							}
+						}
+						
+						//병원체 이명 그룹처리
+						/* var v_Pt_Syn_Gr_Txt =  (items.PT_SYN_GR_TXT != null)?  items.PT_SYN_GR_TXT : "";
+						if(v_Pt_Syn_Gr_Txt !="" && v_Pt_Syn_Gr_Txt !=null){
+							var ptSynGrTxtAtt = v_Pt_Syn_Gr_Txt.split('@');
+							for(var i=0; i < ptSynGrTxtAtt.length; i++){
+								innerTxt		+=	"<div class='gTxt2'>"+ptSynGrTxtAtt[i]+"</div>";		
+							}
+						}
+						if(items.PTHGOGAN_RM!= null &&items.PTHGOGAN_RM != "" ){
+							innerTxt		+=		"<div class='gTxt2'>"+"<font>"+"("+ items.PTHGOGAN_RM +")"+"<font>"+"</div>";
+						} */
+						
+						
+						if(items.THESIS_INOF!= null &&items.THESIS_INOF != "" ){
+							var strArray1 =  items.THESIS_INOF.split('|');
+		         			var strArray2 =  items.URL_DOI.split('|');
+		         			for(var i=0; i < strArray1.length; i++){
+								innerTxt		+=	"<div class='rTxt'>";
+		         				innerTxt		+=		"<p>"+ strArray1[i] +"</p>";
+		         				if(strArray2[i] != "mig_gen_2020"){
+			         				innerTxt		+=		"<a href='"+ strArray2[i] + "'  target='blank' class='btnBlack'>논문바로가기</a>";
+		         				}
+								innerTxt		+=	"</div>";
+		         			}
+						}
+						if(items.MEMO!= null &&items.MEMO != "" ){
+							innerTxt		+=		"<div class='rTxt'>"+"<비고>"+ items.MEMO +"</div>";
+						}
+						if(items.MAX_YN =="Y" && v_hiddenPlntNm !=""){
+							innerTxt		+="</div>";
+						}
+                	});
+					if(v_hiddenSesrTxt !=null && v_hiddenSesrTxt != "" && v_hiddenRltCnt != "1")	innerTxt +="<div class='btnBox'> <a href='JavaScript:searCh01_2()' class='btnBlack fl'>List</a></div>";
+					if(v_hiddenSpSesrTxt !=null && v_hiddenSpSesrTxt != "" && v_hiddenRltCnt != "1")	innerTxt +=" <a href='JavaScript:searCh01_10()' class='btnBlack'>List</a>";
+					if(v_hiddenPlntNm !=null && v_hiddenPlntNm != "" && v_hiddenRltCnt != "1")	innerTxt +="<div class='btnBox'> <a href='JavaScript:searCh01_6()' class='btnBlack fl'>List</a></div>";
+					if(v_hiddenDissNm !=null && v_hiddenDissNm != "" && v_hiddenRltCnt != "1")	innerTxt +="<div class='btnBox'> <a href='JavaScript:searCh01_8()' class='btnBlack fl'>List</a></div>";
+					if(v_hiddenRltCnt != "1" && v_hiddenFmnmNm !=null && v_hiddenFmnmNm != "" || v_hiddenGeuNm !=null && v_hiddenGeuNm != "" || v_hiddenSpNm !=null && v_hiddenSpNm != "")	innerTxt +="<div class='btnBox'> <a href='JavaScript:searCh01_9()' class='btnBlack fl'>List</a></div>";
+					
+					
+    				tblBox.append(innerTxt);
+    				parent.$.unblockUI();
+    				
+             	}else{
+    				parent.$.unblockUI();
+             		alert('No data has been inquired');
+             	}
+             }		
+         });
+		if(bFlag != "Y"){
+		history.pushState(null,null,"/english/getplntDissInfoList.do"+ "?" + $("#form1").serialize()+"&sb1=" + $("#sb1").val());
+		}
+		
+    }
+
+	//기주 목록조회
+	function searCh01_6(bFlag){
+		var plntText = $("#hiddenPlntNm").val();
+		var vdata = {		 "plntText"	:	plntText		};
+		$.ajax({
+	         url: "/english/getplntfoList.do",
+	         type: "POST",
+	         dataType: "json",
+	         data: vdata,
+	         beforeSend : function(){ $('html').css("cursor", "wait");},
+				complete : function(){ $('html').css("cursor", "auto");},
+	         success:function(data) {
+	        	 var tblBox   = $('#tblBox');
+	             tblBox.children().remove();
+	             if(data.list.length > 0) {
+	            	 if(data.list.length < 2){//1건은 바로 상세화면처리
+	            		 $("#hiddenRltCnt").val(data.list.length);
+	            		 searCh01_7( data.list[0].PLNT_NO, 'P');
+	            	 }else{
+						var innerTxt = "";
+						//innerTxt	 +="<h2>국가농작물 병해충관리시스템</h2>";
+						innerTxt	 +="<table width='100%' border='0' cellpadding='0' cellspacing='0' class='tblList'>";
+						innerTxt	 +=	"<colgroup><col style='width:auto'/></colgroup>";
+						innerTxt	 +="<tr><th scope='col'>Choosing a scientific name</th></tr>";
+					
+						$.each(data.list, function(index, items){
+							var v_Kr_Nm			=	(items.KR_NM != null)?  items.KR_NM : "";
+							var v_Engl_Nm		=	(items.ENGL_NM != null)?  items.ENGL_NM : "";
+							var v_Geunm			=	(items.GEUNM != null)?  items.GEUNM : "";
+							var v_Spnm				=	(items.SPNM != null)?  items.SPNM : "";
+							var v_Clss					=	(items.CLSS != null)?  items.CLSS : "";
+							var v_Sbsp_Nm		=	(items.SBSP_NM != null)?  items.SBSP_NM : "";
+							var v_Chri					=	(items.CHRI != null)?  items.CHRI : "";
+							var v_Kr_Nm2			=	(items.KR_NM2 != null)?  items.KR_NM2 : "";
+							var v_Engl_Nm2		=	(items.ENG_NM2 != null)?  items.ENG_NM2 : "";
+							var v_Geunm2			=	(items.GEUNM2 != null)?  items.GEUNM2 : "";
+							var v_Spnm2			=	(items.SPNM2 != null)?  items.SPNM2 : "";
+							var v_Clss2				=	(items.CLSS2 != null)?  items.CLSS2 : "";
+							var v_Sbsp_Nm2		=	(items.SBSP_NM2 != null)?  items.SBSP_NM2 : "";
+							var v_Chri2				=	(items.CHRI2 != null)?  items.CHRI2 : "";
+							innerTxt	 +=	"<tr><td class='tal'><a href=\"JavaScript:searCh01_7('"+ items.PLNT_NO+"','"+'P' +"')\">";
+							innerTxt	 +=	  v_Kr_Nm;
+							if(v_Kr_Nm2 != "")	innerTxt	 +=	" / " + v_Kr_Nm2;
+							if(v_Engl_Nm != "")	innerTxt	 +=	 " ( " + v_Engl_Nm;
+							if(v_Engl_Nm2 != "")	innerTxt	 +=	" / " + v_Engl_Nm2;
+							if(v_Engl_Nm != "")	innerTxt	 +=	 " )" ;
+							innerTxt	 +=	" "+"<em>" + v_Geunm + " " + v_Spnm + "</em> "+" " +  v_Clss + " " + v_Sbsp_Nm + " " + v_Chri ;
+							if(v_Geunm2!="" || v_Spnm2!="" || v_Clss2!="" || v_Sbsp_Nm2!="" || v_Chri2 != "")	innerTxt	 +=	" / " +"<em>" + v_Geunm2 + " " + v_Spnm2  + "</em> "+ " " +  v_Clss2 + " " + v_Sbsp_Nm2 + " " + v_Chri2;
+							innerTxt	 +=	"</a></td></tr>";
+						});
+						innerTxt	 +="</table>";
+						innerTxt	 +="<div class='page'></div>";
+
+						tblBox.append(innerTxt);
+						if(bFlag != 'Y'){
+							history.pushState(null,null,"/english/getplntfoList.do"+ "?" + $("#form1").serialize()+"&sb1=" + $("#sb1").val());
+						}
+	            	 }
+	             }else{alert('No data has been inquired');}
+	         }
+	     });
+		
+	}
+	
+	//병 목록조회
+	function searCh01_8(bFlag){
+		var dissText = $("#hiddenDissNm").val();
+		var vdata = {		 "dissText"	:	dissText		};
+		$("#hiddenDsnmNo").val("");
+		$("#hiddenSesrNo").val("");
+		
+		$.ajax({
+	         url: "/english/getDissInfoList.do",
+	         type: "POST",
+	         dataType: "json",
+	         data: vdata,
+	         beforeSend : function(){ $('html').css("cursor", "wait");},
+				complete : function(){ $('html').css("cursor", "auto");},
+	         success:function(data) {
+	        	 var tblBox   = $('#tblBox');
+	             tblBox.children().remove();
+	             if(data.list.length > 0) {
+	            	 if(data.list.length < 2){//1건은 바로 상세화면처리
+	            		 $("#hiddenRltCnt").val(data.list.length);
+	            		 searCh01_7( data.list[0].DSNM_NO, 'D');
+	            	 }else{
+						var innerTxt = "";
+						//innerTxt	 +="<h2>국가농작물 병해충관리시스템</h2>";
+						innerTxt	 +="<table width='100%' border='0' cellpadding='0' cellspacing='0' class='tblList'>";
+						innerTxt	 +=	"<colgroup><col style='width:auto'/></colgroup>";
+						innerTxt	 +="<tr><th scope='col'>Choosing a scientific name</th></tr>";
+						innerTxt     +="<div class='btnBox ma0'>"; 
+						innerTxt     +="<a href='JavaScript:excelDown()' class='btnExcel'>excel</a></div>";
+						$.each(data.list, function(index, items){
+							var v_Dsnm_No		=	(items.DSNM_NO != null)?  items.DSNM_NO : "";
+							var v_Kr_Nm			=	(items.KR_NM != null)?  items.KR_NM : "";
+							var v_Engl_Nm		=	(items.ENGL_NM != null)?  items.ENGL_NM : "";
+							var v_Rm					=	(items.RM != null)?  items.RM : "";
+							var v_Chcrt1				=	(items.CHCRT1 != null)?  items.CHCRT1 : "";
+							var v_Kr_Nm2			=	(items.KR_NM2 != null)?  items.KR_NM2 : "";
+							var v_Engl_Nm2		=	(items.ENGL_NM2 != null)?  items.ENGL_NM2 : "";
+							var v_Chcrt2				=	(items.CHCRT2 != null)?  items.CHCRT2 : "";
+							innerTxt	 +=	"<tr><td class='tal'><a href=\"JavaScript:searCh01_7('"+ v_Dsnm_No + "','"+ "D" +"')\">";
+							innerTxt	 +=	  v_Kr_Nm;
+							if(v_Kr_Nm2 != "")	innerTxt	 +=	" / " + v_Kr_Nm2;
+							if(v_Chcrt1 != "")	innerTxt	 +=	 " ( " + v_Chcrt1;
+							if(v_Chcrt2 != "")	innerTxt	 +=	" / " + v_Chcrt2;
+							if(v_Chcrt1 != "")	innerTxt	 +=	 " ) " ;
+							innerTxt	 +=	  " " +v_Engl_Nm;
+							if(v_Engl_Nm != "" && v_Engl_Nm2)	innerTxt	 +=	" /";
+							innerTxt	 +=	  " " +v_Engl_Nm2;
+							innerTxt	 +=	"</a></td></tr>";
+						});
+						innerTxt	 +="</table>";
+						innerTxt	 +="<div class='page'></div>";
+
+						tblBox.append(innerTxt);
+	            	 }
+	             }else{alert('No data has been inquired');}
+	             if(bFlag != 'Y'){
+	     			history.pushState(null,null,"/english/getDissInfoList.do"+ "?" + $("#form1").serialize()+"&sb1=" + $("#sb1").val());
+	     		 }
+	         }
+	     });
+		
+	}
+	
+	
+	//기주 학명 목록 과속 조회
+	function searCh01_9(bFlag){
+		var fmnmText = $("#hiddenFmnmNm").val();
+		var geuNm = $("#hiddenGeuNm").val();
+		var spNm = $("#hiddenSpNm").val();
+		var vdata = {		 "fmnmText"	:	fmnmText	, "geuNm"	: geuNm,	"spNm" : spNm	};
+		$.ajax({
+	         url: "/english/getplntFmnmfoList.do",
+	         type: "POST",
+	         dataType: "json",
+	         data: vdata,
+	         beforeSend : function(){ $('html').css("cursor", "wait");},
+				complete : function(){ $('html').css("cursor", "auto");},
+	         success:function(data) {
+	        	 var tblBox   = $('#tblBox');
+	             tblBox.children().remove();
+	             if(data.list.length > 0) {
+	            	 if(data.list.length < 2){//1건은 바로 상세화면처리
+	            		 $("#hiddenRltCnt").val(data.list.length);
+	            		 searCh01_7( data.list[0].PLNT_NO, 'P');
+	            	 }else{
+						var innerTxt = "";
+						//innerTxt	 +="<h2>국가농작물 병해충관리시스템</h2>";
+						innerTxt	 +="<table width='100%' border='0' cellpadding='0' cellspacing='0' class='tblList'>";
+						innerTxt	 +=	"<colgroup><col style='width:auto'/></colgroup>";
+						innerTxt	 +="<tr><th scope='col'>Choosing a scientific name</th></tr>";
+					
+						$.each(data.list, function(index, items){
+							var v_Kr_Nm			=	(items.KR_NM != null)?  items.KR_NM : "";
+							var v_Engl_Nm		=	(items.ENGL_NM != null)?  items.ENGL_NM : "";
+							var v_Geunm			=	(items.GEUNM != null)?  items.GEUNM : "";
+							var v_Spnm				=	(items.SPNM != null)?  items.SPNM : "";
+							var v_Clss					=	(items.CLSS != null)?  items.CLSS : "";
+							var v_Sbsp_Nm		=	(items.SBSP_NM != null)?  items.SBSP_NM : "";
+							var v_Chri					=	(items.CHRI != null)?  items.CHRI : "";
+							var v_Kr_Nm2			=	(items.KR_NM2 != null)?  items.KR_NM2 : "";
+							var v_Engl_Nm2		=	(items.ENG_NM2 != null)?  items.ENG_NM2 : "";
+							var v_Geunm2			=	(items.GEUNM2 != null)?  items.GEUNM2 : "";
+							var v_Spnm2			=	(items.SPNM2 != null)?  items.SPNM2 : "";
+							var v_Clss2				=	(items.CLSS2 != null)?  items.CLSS2 : "";
+							var v_Sbsp_Nm2		=	(items.SBSP_NM2 != null)?  items.SBSP_NM2 : "";
+							var v_Chri2				=	(items.CHRI2 != null)?  items.CHRI2 : "";
+							
+							innerTxt	 +=	"<tr><td class='tal'><a href=\"JavaScript:searCh01_7('"+ items.PLNT_NO+"','"+'P' +"')\">";
+							innerTxt	 +=	"<em>"+v_Geunm + " " + v_Spnm + "</em>" + " " +  v_Clss + " " + v_Sbsp_Nm + " " + v_Chri ;
+							if(v_Geunm2!="" || v_Spnm2!="" || v_Clss2!="" || v_Sbsp_Nm2!="" || v_Chri2 != "")	innerTxt	 +=	" / " +"<em>"+ v_Geunm2 +"</em>"+ " " + v_Spnm2 + " " +  v_Clss2 + " " + v_Sbsp_Nm2 + " " + v_Chri2;
+							innerTxt	 +=	 " " + v_Kr_Nm;
+							if(v_Kr_Nm2 != "")	innerTxt	 +=	" / " + v_Kr_Nm2;
+							if(v_Engl_Nm != "")	innerTxt	 +=	 " ( " + v_Engl_Nm;
+							if(v_Engl_Nm2 != "")	innerTxt	 +=	" / " + v_Engl_Nm2;
+							if(v_Engl_Nm != "")	innerTxt	 +=	 " ) " ;
+							innerTxt	 +=	"</a></td></tr>";
+						});
+						innerTxt	 +="</table>";
+						innerTxt	 +="<div class='page'></div>";
+
+						tblBox.append(innerTxt);
+	            	 }
+	             }else{alert('No data has been inquired');}
+	             if(bFlag != 'Y'){
+	         		history.pushState(null,null,"/english/getplntFmnmfoList.do"+ "?" + $("#form1").serialize()+"&sb1=" + $("#sb1").val());
+         		}
+	         }
+	     });
+		
+	}
+	
+	function searCh01_7(str1, str2,bFlag){
+		if(str2 =='P')		$("#hiddenPlntNo").val(str1);
+		if(str2 =='D')		$("#hiddenDsnmNo").val(str1);
+		if(str2 =='PT')	$("#hiddenSesrNo").val(str1);
+		
+		searCh01_5(bFlag);
+	}
+
+	
+	//병원체 목록조회
+	function searCh01_2(bFlag){
+		var rqGeunm	=	$("#hiddenSesrTxt").val();
+		var rqSel			=	$("#patchogSel option:selected").val();
+		var vdata = {		 "rqGeunm"	:	rqGeunm,  "rqSel"	:	rqSel		};
+		$("#hiddenDsnmNo").val("");
+		$("#hiddenSesrNo").val("");
+		
+		$.ajax({
+	         url: "/english/getGeunmSpnmInfoList.do",
+	         type: "POST",
+	         dataType: "json",
+	         data: vdata,
+	         beforeSend : function(){ $('html').css("cursor", "wait");},
+				complete : function(){ $('html').css("cursor", "auto");},
+	         success:function(data) {
+	        	 var tblBox   = $('#tblBox');
+	             tblBox.children().remove();
+	             if(data.list.length > 0) {
+	            	 if(data.list.length < 2){//1건은 바로 상세화면처리
+	            		 $("#hiddenRltCnt").val(data.list.length);
+	            		 searCh01_7( data.list[0].PTHGOGAN_NO,   "PT");
+	            	 }else{
+						var innerTxt = "";
+						//innerTxt	 +="<h2>국가농작물 병해충관리시스템</h2>";
+						innerTxt	 +="<table width='100%' border='0' cellpadding='0' cellspacing='0' class='tblList'>";
+						innerTxt	 +=	"<colgroup><col style='width:auto'/></colgroup>";
+						innerTxt	 +="<tr><th scope='col'>Choosing a scientific name</th></tr>";
+						innerTxt     +="<div class='btnBox ma0'>"; 
+						innerTxt     +="<a href='JavaScript:excelDown()' class='btnExcel'>excel</a></div>";
+
+						$.each(data.list, function(index, items){
+							var	v_Pthgogan_No				=  (items.PTHGOGAN_NO	 != null)?  items.PTHGOGAN_NO	 : "";															//	과명
+							var	v_Pthgogan_Cl				=  (items.PTHGOGAN_CL	 != null)?  items.PTHGOGAN_CL	 : "";															//	과명
+							var	v_Pthgogan_Fmnm		=  (items.PTHGOGAN_FMNM	 != null)?  items.PTHGOGAN_FMNM	 : "";										//	과명			
+							var	v_Pthgogan_Geunm		=  (items.PTHGOGAN_GEUNM	 != null)?  items.PTHGOGAN_GEUNM	 : "";									//	속명				
+							var	v_Pthgogan_Spnm			=  (items.PTHGOGAN_SPNM	 != null)?  items.PTHGOGAN_SPNM	 : "";											//	종명			
+							var	v_Pthgogan_Clss_Nm	=  (items.PTHGOGAN_CLSS_NM	 != null)?  items.PTHGOGAN_CLSS_NM	 : "";								//	계급명				
+							var	v_Pthgogan_Sbsp_Nm	=  (items.PTHGOGAN_SBSP_NM	 != null)?  items.PTHGOGAN_SBSP_NM	 : "";							//	아종명				
+							var	v_Pthgogan_Chri			=  (items.PTHGOGAN_CHRI	 != null)?  items.PTHGOGAN_CHRI	 : "";												//	명명자		
+							var	v_Pthgogankr_Nm			=  (items.PTHGOGANKR_NM	 != null)?  items.PTHGOGANKR_NM	 : "";											//국명				
+							var	v_Pthgogan_Abrv				=  (items.PTHGOGAN_ABRV	 != null)?  items.PTHGOGAN_ABRV	 : "";										//약어명			
+							var	v_Sexulgene_Asexulgene	=  (items.SEXULGENE_ASEXULGENE	 != null)?  items.SEXULGENE_ASEXULGENE	 : "";			//유성/무성세대							
+							var	v_Pthgogan_Cl_Nm	=  (items.PTHGOGAN_CL_NM	 != null)?  items.PTHGOGAN_CL_NM	 : "";											//분류명				
+							var	v_Pthgogan_Geunm2	=  (items.PTHGOGAN_GEUNM2	 != null)?  items.PTHGOGAN_GEUNM2	 : "";								//	속명(이명)				
+							var	v_Pthgogan_Spnm2	=  (items.PTHGOGAN_SPNM2	 != null)?  items.PTHGOGAN_SPNM2	 : "";											//	종명(이명)			
+							var	v_Pthgogan_Clss_Nm2	=  (items.PTHGOGAN_CLSS_NM2	 != null)?  items.PTHGOGAN_CLSS_NM2	 : "";							//	계급명(이명)					
+							var	v_Pthgogan_Sbsp_Nm2	=  (items.PTHGOGAN_SBSP_NM2	 != null)?  items.PTHGOGAN_SBSP_NM2	 : "";						//	아종명(이명)					
+							var	v_Pthgogan_Chri2	=  (items.PTHGOGAN_CHRI2	 != null)?  items.PTHGOGAN_CHRI2	 : "";													//	명명자(이명)			
+							var	v_Pthgogan_Abrv2	=  (items.PTHGOGAN_ABRV2	 != null)?  items.PTHGOGAN_ABRV2	 : "";												//	약어명(이명)			
+							var	v_Sexulgene_Asexulgene2	=  (items.SEXULGENE_ASEXULGENE2	 != null)?  items.SEXULGENE_ASEXULGENE2	 : "";	//	유성/무성세대(이명)							
+
+							//innerTxt	 +="<tr><td class='tal'><a href=\"JavaScript:searCh01_3('"+ v_Pthgogan_Geunm+"','"+ v_Pthgogan_Spnm +"')\">";
+							innerTxt	 +="<tr><td class='tal'><a href=\"JavaScript:searCh01_7('"+ v_Pthgogan_No+"','"+ "PT" +"')\">";
+							innerTxt	 +="<font> "+ v_Pthgogan_Cl_Nm +  "</font>" + " " + v_Pthgogan_Geunm + " " +v_Pthgogan_Spnm ;
+							innerTxt	 +="<font> "+  v_Pthgogan_Clss_Nm + " " + v_Pthgogan_Sbsp_Nm +  " " + v_Pthgogan_Chri + " " + v_Sexulgene_Asexulgene + "</font>";
+							if (v_Pthgogan_Abrv != "" && v_Pthgogan_Cl == "05")	innerTxt	 +="<font> "+ "(" + v_Pthgogan_Abrv +")" + "</font>";
+							if(v_Sexulgene_Asexulgene2!="" || v_Pthgogan_Geunm2 !="" || v_Pthgogan_Spnm2 !="" || v_Pthgogan_Clss_Nm2 !=""
+								|| v_Pthgogan_Sbsp_Nm2 !="" || v_Pthgogan_Chri2 !="" || v_Sexulgene_Asexulgene2 !="")
+							{
+								innerTxt	 +="<font> [=";
+								if (v_Sexulgene_Asexulgene2 != "" && v_Pthgogan_Cl != "05")	innerTxt	 += " ( "+ v_Sexulgene_Asexulgene2 + " ) ";
+								innerTxt	 +="</font>";
+								innerTxt	 +=" " +v_Pthgogan_Geunm2 + " " +v_Pthgogan_Spnm2;
+								innerTxt	 +="<font>"+  " " +v_Pthgogan_Clss_Nm2 + " " + v_Pthgogan_Sbsp_Nm2 +  " " + v_Pthgogan_Chri2 ;
+								if (v_Pthgogan_Abrv2 != "" && v_Pthgogan_Cl == "05")		innerTxt	 +=  " (" +v_Pthgogan_Abrv2 +")" ;
+								innerTxt	 += " " +"]</font>";
+							}
+							innerTxt	 +="</a></td></tr>";
+						});	
+						innerTxt	 +="</table>";
+						innerTxt	 +="<div class='page'></div>";
+						tblBox.append(innerTxt);
+	            	 }
+	             }else{alert('No data has been inquired');}
+	     		if(bFlag != 'Y'){
+	    			history.pushState(null,null,"/english/getGeunmSpnmInfoList.do"+ "?" + $("#form1").serialize()+"&sb1=" + $("#sb1").val());
+	    		}
+	         }
+	     });
+		
+
+
+
+	}
+	
+	//병원체 목록조회
+	function searCh01_10(bFlag){
+		var rqAbrv	=	$("#hiddenSpSesrTxt").val();
+		var rqSel			=	$("#patchogSel option:selected").val();
+		var vdata = {		 "rqAbrv"	:	rqAbrv,  "rqSel"	:	rqSel		};
+		$("#hiddenDsnmNo").val("");
+		$("#hiddenSesrNo").val("");
+		
+		$.ajax({
+	         url: "/english/getGeunmAbrvInfoList.do",
+	         type: "POST",
+	         dataType: "json",
+	         data: vdata,
+	         beforeSend : function(){ $('html').css("cursor", "wait");},
+				complete : function(){ $('html').css("cursor", "auto");},
+	         success:function(data) {
+	        	 var tblBox   = $('#tblBox');
+	             tblBox.children().remove();
+	             if(data.list.length > 0) {
+	            	 if(data.list.length < 2){//1건은 바로 상세화면처리
+	            		 $("#hiddenRltCnt").val(data.list.length);
+	            		 searCh01_7( data.list[0].PTHGOGAN_NO,   "PT");
+	            	 }else{
+						var innerTxt = "";
+						//innerTxt	 +="<h2>국가농작물 병해충관리시스템</h2>";
+						innerTxt	 +="<table width='100%' border='0' cellpadding='0' cellspacing='0' class='tblList'>";
+						innerTxt	 +=	"<colgroup><col style='width:auto'/></colgroup>";
+						innerTxt	 +="<tr><th scope='col'>Choosing a scientific name</th></tr>";
+						innerTxt     +="<div class='btnBox ma0'>"; 
+						innerTxt     +="<a href='JavaScript:excelDown()' class='btnExcel'>excel</a></div>";
+
+						$.each(data.list, function(index, items){
+							var	v_Pthgogan_No				=  (items.PTHGOGAN_NO	 != null)?  items.PTHGOGAN_NO	 : "";															//	과명
+							var	v_Pthgogan_Cl				=  (items.PTHGOGAN_CL	 != null)?  items.PTHGOGAN_CL	 : "";															//	과명
+							var	v_Pthgogan_Fmnm		=  (items.PTHGOGAN_FMNM	 != null)?  items.PTHGOGAN_FMNM	 : "";										//	과명			
+							var	v_Pthgogan_Geunm		=  (items.PTHGOGAN_GEUNM	 != null)?  items.PTHGOGAN_GEUNM	 : "";									//	속명				
+							var	v_Pthgogan_Spnm			=  (items.PTHGOGAN_SPNM	 != null)?  items.PTHGOGAN_SPNM	 : "";											//	종명			
+							var	v_Pthgogan_Clss_Nm	=  (items.PTHGOGAN_CLSS_NM	 != null)?  items.PTHGOGAN_CLSS_NM	 : "";								//	계급명				
+							var	v_Pthgogan_Sbsp_Nm	=  (items.PTHGOGAN_SBSP_NM	 != null)?  items.PTHGOGAN_SBSP_NM	 : "";							//	아종명				
+							var	v_Pthgogan_Chri			=  (items.PTHGOGAN_CHRI	 != null)?  items.PTHGOGAN_CHRI	 : "";												//	명명자		
+							var	v_Pthgogankr_Nm			=  (items.PTHGOGANKR_NM	 != null)?  items.PTHGOGANKR_NM	 : "";											//국명				
+							var	v_Pthgogan_Abrv				=  (items.PTHGOGAN_ABRV	 != null)?  items.PTHGOGAN_ABRV	 : "";										//약어명			
+							var	v_Sexulgene_Asexulgene	=  (items.SEXULGENE_ASEXULGENE	 != null)?  items.SEXULGENE_ASEXULGENE	 : "";			//유성/무성세대							
+							var	v_Pthgogan_Cl_Nm	=  (items.PTHGOGAN_CL_NM	 != null)?  items.PTHGOGAN_CL_NM	 : "";											//분류명				
+							var	v_Pthgogan_Geunm2	=  (items.PTHGOGAN_GEUNM2	 != null)?  items.PTHGOGAN_GEUNM2	 : "";								//	속명(이명)				
+							var	v_Pthgogan_Spnm2	=  (items.PTHGOGAN_SPNM2	 != null)?  items.PTHGOGAN_SPNM2	 : "";											//	종명(이명)			
+							var	v_Pthgogan_Clss_Nm2	=  (items.PTHGOGAN_CLSS_NM2	 != null)?  items.PTHGOGAN_CLSS_NM2	 : "";							//	계급명(이명)					
+							var	v_Pthgogan_Sbsp_Nm2	=  (items.PTHGOGAN_SBSP_NM2	 != null)?  items.PTHGOGAN_SBSP_NM2	 : "";						//	아종명(이명)					
+							var	v_Pthgogan_Chri2	=  (items.PTHGOGAN_CHRI2	 != null)?  items.PTHGOGAN_CHRI2	 : "";													//	명명자(이명)			
+							var	v_Pthgogan_Abrv2	=  (items.PTHGOGAN_ABRV2	 != null)?  items.PTHGOGAN_ABRV2	 : "";												//	약어명(이명)			
+							var	v_Sexulgene_Asexulgene2	=  (items.SEXULGENE_ASEXULGENE2	 != null)?  items.SEXULGENE_ASEXULGENE2	 : "";	//	유성/무성세대(이명)							
+
+							//innerTxt	 +="<tr><td class='tal'><a href=\"JavaScript:searCh01_3('"+ v_Pthgogan_Geunm+"','"+ v_Pthgogan_Spnm +"')\">";
+							innerTxt	 +="<tr><td class='tal'><a href=\"JavaScript:searCh01_7('"+ v_Pthgogan_No+"','"+ "PT" +"')\">";
+							innerTxt	 +="<font> "+ v_Pthgogan_Cl_Nm +  "</font>" + " " + v_Pthgogan_Geunm + " " +v_Pthgogan_Spnm ;
+							innerTxt	 +="<font> "+  v_Pthgogan_Clss_Nm + " " + v_Pthgogan_Sbsp_Nm +  " " + v_Pthgogan_Chri + " " + v_Sexulgene_Asexulgene + "</font>";
+							if (v_Pthgogan_Abrv != "" && v_Pthgogan_Cl == "05")	innerTxt	 +="<font> "+ "(" + v_Pthgogan_Abrv +")" + "</font>";
+							if(v_Sexulgene_Asexulgene2!="" || v_Pthgogan_Geunm2 !="" || v_Pthgogan_Spnm2 !="" || v_Pthgogan_Clss_Nm2 !=""
+								|| v_Pthgogan_Sbsp_Nm2 !="" || v_Pthgogan_Chri2 !="" || v_Sexulgene_Asexulgene2 !="")
+							{
+								innerTxt	 +="<font> [=";
+								if (v_Sexulgene_Asexulgene2 != "" && v_Pthgogan_Cl != "05")	innerTxt	 += " ( "+ v_Sexulgene_Asexulgene2 + " ) ";
+								innerTxt	 +="</font>";
+								innerTxt	 +=" " +v_Pthgogan_Geunm2 + " " +v_Pthgogan_Spnm2;
+								innerTxt	 +="<font>"+  " " +v_Pthgogan_Clss_Nm2 + " " + v_Pthgogan_Sbsp_Nm2 +  " " + v_Pthgogan_Chri2 ;
+								if (v_Pthgogan_Abrv2 != "" && v_Pthgogan_Cl == "05")		innerTxt	 +=  " (" +v_Pthgogan_Abrv2 +")" ;
+								innerTxt	 += " " +"]</font>";
+							}
+							innerTxt	 +="</a></td></tr>";
+						});	
+						innerTxt	 +="</table>";
+						innerTxt	 +="<div class='page'></div>";
+						tblBox.append(innerTxt);
+	            	 }
+	             }else{alert('No data has been inquired');}
+	             if(bFlag != 'Y'){
+	     			history.pushState(null,null,"/english/getGeunmAbrvInfoList.do"+ "?" + $("#form1").serialize()+"&sb1=" + $("#sb1").val());
+	     		 }
+	         }
+	     });
+		
+	}
+	//병명목록에서 병원체목록에서 단건 선택시
+	function searCh01_3(str1, str2){
+		$("#plntText01").val("");
+		$("#plntText04").val("");
+		$("#plntText02").val("");
+		$("#plntText03").val("");
+		$("#dissText").val("");
+		$("#patchogText01").val("");
+		$("#patchogText02").val("");
+		
+		$("#geunmTxt").val(str1);
+		$("#spnmTxt").val(str2);
+		
+		//값초기화 후 병명 목록조회
+		//searCh01_1();
+		searCh01_5();
+	}
+
+	//국가농작물병해충관리시스템	API
+	function searCh02(){
+		//기주명 만으로 조회시
+		/**
+		if(			  ($("#plntText01").val() !="" || $("#plntText04").val() !="" || $("#plntText02").val() !="" || $("#plntText03").val() !="" ) 
+				&& $("#dissText").val() =="" && $("#patchogText03").val() ==""
+		){
+			searCh02_1();
+		}else{
+			searCh02_2();
+		}
+		**/
+		searCh02_2();
+	}
+	
+	//국가농작물병해충관리시스템	API (화면1 : 이미지 화면)
+    function searCh02_1(){
+    	var tblBox   = $('#tblBox');
+        tblBox.children().remove();
+        var displayCount	= 10;
+        var startPoint		= 1;
+        var cropName		= "";//식물 - 한글
+        var korName		= "";//병명 - 한글
+        var oprName		= "";//병원체명
+        var varPlntSel = $("#plntSel option:selected").val();
+        cropName = $("#plntText01").val();
+        var vdata = {		 "displayCount"	:	displayCount
+									,"startPoint"		:	startPoint
+									,"cropName"		:	cropName
+									,"sickNameKor"	:	korName
+									,"virusName"		:	oprName
+									//,"serviceCode"		:  "SVC16"
+									,"serviceCode"		:  "SVC02"
+							};
+        $.ajax({
+            url: "/english/getNpmsAPI.do",
+            type: "GET",
+            //dataType: "json",
+            data: vdata,
+			beforeSend : function(){ $('html').css("cursor", "wait");},
+			complete : function(){ $('html').css("cursor", "auto");},
+            success:function(data) {
+   					var rltJson = data.xmldStr;
+   					var sobj = JSON.parse(rltJson);
+					var innerTxt = "";
+					//console.log();
+					if(typeof sobj.service.list.item !="undefined"){
+						if(sobj.service.list.item.length > 0){
+							//innerTxt += "<h2>국가농작물 병해충관리시스템</h2>";
+							innerTxt += "<table width='100%' border='0' cellpadding='0' cellspacing='0' class='tblList2'>";
+							innerTxt += "<colgroup>";
+							innerTxt += 	"<col style='width:auto'/>";
+							innerTxt += "</colgroup>";
+							innerTxt += 	"<tr>";
+							innerTxt += 		"<td>";
+							$.each(sobj.service.list.item, function(index, items){
+								innerTxt += 			"<div class='thumb'>";
+								innerTxt += 				"<div class='thumbImg'>";
+								//innerTxt += 					"<a href=\"JavaScript:searChNcpmsDtl('"+  items.detailUrl + "','" + items.divCode + "','" + "1"+"')\"><img src='"+ items.thumbImg +"'/></a>";
+								innerTxt += 					"<a href=\"JavaScript:searChNcpmsDtl2('"+  items.virusKey +"','" +"1"+"')\"><img src='"+ items.thumbImg +"'/></a>";
+								innerTxt += 				"</div>";
+								innerTxt += 			"<p class='thumbTxt'>"+  items.sickNameKor +"</p>";
+								innerTxt += 		"</div>";
+							});
+							innerTxt += 	"</td>";
+							innerTxt += "</tr>";
+							innerTxt += "</table>";
+							innerTxt += "<div class='page'></div>";
+							tblBox.append(innerTxt);
+						}
+					}else{
+						alert('No data has been inquired');
+					}
+            	}
+        });
+    }
+	
+	
+	//국가농작물병해충관리시스템	API (화면2 목록형태)
+    function searCh02_2(){
+    	var tblBox   = $('#tblBox');
+        tblBox.children().remove();
+        var displayCount	= 10;
+        var startPoint		= 1;
+        var cropName		= "";//식물 - 한글
+        var korName		= "";//병명 - 한글
+        var oprName		= "";//병원체명
+        
+        cropName = $("#plntText01").val();
+        korName = $("#dissText2").val();
+        oprName	=	$("#patchogText03").val();
+        
+        var sortSn = "";
+         if(cropName=="" && korName !="" &&  oprName == "")	sortSn = "02";		//병명만 
+        else if(cropName =="" && korName=="" &&  oprName != "")	sortSn = "03";	//병원체만 
+        else	sortSn = "01";		//기주만 
+        
+        var vdata = {		 "displayCount"	:	displayCount
+									,"startPoint"		:	startPoint
+									,"cropName"		:	cropName
+									,"sickNameKor"	:	korName
+									,"virusName"		:	oprName
+									//,"serviceCode"		:  "SVC16"
+									,"serviceCode"		:  "SVC02"
+							};
+       //console.log(vdata);
+        $.ajax({
+            url: "/english/getNpmsAPI.do",
+            type: "GET",
+            //dataType: "json",
+            data: vdata,
+			beforeSend : function(){ $('html').css("cursor", "wait");},
+			complete : function(){ $('html').css("cursor", "auto");},
+            success:function(data) {
+   					var rltJson = data.xmldStr;
+   					var sobj = JSON.parse(rltJson);
+					var innerTxt = "";
+					//console.log(sobj);
+					totalCnt = sobj.service.totalCount;				
+					startPoint = sobj.service.startPoint;					
+					if(typeof sobj.service.list.item != "undefined"){
+//					innerTxt += "<h2>국가농작물 병해충관리시스템</h2>";
+					innerTxt += "<table id='npmsTable' width='100%' border='0' cellpadding='0' cellspacing='0' class='tblList'>";
+					if(typeof sobj.service.list.item.length != "undefined"){
+						if(sobj.service.list.item.length > 0){
+								innerTxt += 		"<colgroup><col span='4' style='width:auto'/><col style='width:100px'/></colgroup>";
+								if(sortSn == "01")	innerTxt += 		"<tr><th scope='col'>작물</th><th scope='col'>병원체분류</th><th scope='col'>병원체명</th><th scope='col'>병명</th><th scope='col'>대표사진</th></tr>";
+								if(sortSn == "02")	innerTxt += 		"<tr><th scope='col'>병명</th><th scope='col'>병원체분류</th><th scope='col'>병원체명</th><th scope='col'>작물</th><th scope='col'>대표사진</th></tr>";
+								if(sortSn == "03")	innerTxt += 		"<tr><th scope='col'>병원체분류</th><th scope='col'>병원체명</th><th scope='col'>작물</th><th scope='col'>병명</th><th scope='col'>대표사진</th></tr>";
+								
+							
+							$.each(sobj.service.list.item, function(index, items){
+								//innerTxt += items.korName;
+								innerTxt += 		"<tr>";
+								var v_cropName			= (items.cropName != null)?  items.cropName : "";
+								var v_sickNameKor	= (items.sickNameKor != null)?  items.sickNameKor : "";
+								var v_virusName			= (items.virusName != null)?  items.virusName : "";
+								var v_virusGroup		= (items.virusGroup != null)?  items.virusGroup : "";
+								if(sortSn == "01"){
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">"  + v_cropName +"</a></td>"; /* 작물 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">"  + v_virusGroup + "</a></td>";	/* 병원체분류 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">"  + v_virusName +"</a></td>"; /* 병원체명 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">" + v_sickNameKor +"</a></td>"; 	/* 병명 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\"><img src='" + items.thumbImg + "'/></a></td>"; /* 대표사진 */
+								}
+								if(sortSn == "02"){
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">" + v_sickNameKor +"</a></td>"; 	/* 병명 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">"  + v_virusGroup + "</a></td>";	/* 병원체분류 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">"  + v_virusName +"</a></td>"; /* 병원체명 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">"  + v_cropName +"</a></td>"; /* 작물 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\"><img src='" + items.thumbImg + "'/></a></td>"; /* 대표사진 */
+								}
+								if(sortSn == "03"){
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">"  + v_virusGroup + "</a></td>";	/* 병원체분류 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">"  + v_virusName +"</a></td>"; /* 병원체명 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">"  + v_cropName +"</a></td>"; /* 작물 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">" + v_sickNameKor +"</a></td>"; 	/* 병명 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\"><img src='" + items.thumbImg + "'/></a></td>"; /* 대표사진 */
+								}
+								innerTxt += 		"</tr>";
+							});
+						}
+					}else{
+						innerTxt += 		"<colgroup><col span='4' style='width:auto'/><col style='width:100px'/></colgroup>";
+						if(sortSn == "01")	innerTxt += 		"<tr><th scope='col'>작물</th><th scope='col'>병원체분류</th><th scope='col'>병원체명</th><th scope='col'>병명</th><th scope='col'>대표사진</th></tr>";
+						if(sortSn == "02")	innerTxt += 		"<tr><th scope='col'>병명</th><th scope='col'></th>병원체분류<th scope='col'>병원체명</th><th scope='col'>작물</th><th scope='col'>대표사진</th></tr>";
+						if(sortSn == "03")	innerTxt += 		"<tr><th scope='col'>병원체분류</th><th scope='col'>병원체명</th><th scope='col'>작물</th><th scope='col'>병명</th><th scope='col'>대표사진</th></tr>";
+						innerTxt += 		"<tr>";
+						var v__cropName			= (sobj.service.list.item.cropName != null)?  sobj.service.list.item.cropName : "";
+						var v__sickNameKor		= (sobj.service.list.item.sickNameKor != null)?  sobj.service.list.item.sickNameKor : "";
+						var v__virusName			= (sobj.service.list.item.virusName != null)?  sobj.service.list.item.virusName : "";
+						var v__virusGroup			= (sobj.service.list.item.virusGroup != null)?  sobj.service.list.item.virusGroup : "";
+						if(sortSn == "01"){
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">" + v__cropName +"</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">" + v__virusGroup + "</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">"  + v__virusName +"</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">" + v__sickNameKor +"</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\"><img src='" + sobj.service.list.item.thumbImg + "'/></a></td>";
+						}
+						if(sortSn == "02"){
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">" + v__sickNameKor +"</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">" + v__virusGroup + "</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">"  + v__virusName +"</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">" + v__cropName +"</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\"><img src='" + sobj.service.list.item.thumbImg + "'/></a></td>";
+						}
+						if(sortSn == "03"){
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">" + v__virusGroup + "</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">"  + v__virusName +"</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">" + v__cropName +"</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">" + v__sickNameKor +"</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\"><img src='" + sobj.service.list.item.thumbImg + "'/></a></td>";
+						}
+						innerTxt += 		"</tr>";
+					}
+					if(totalCnt > 10){
+						startPoint = startPoint + 10;
+						innerTxt += "<tr id ='addBt'><td colspan ='5' style ='background-color : turquoise'><a href=\"JavaScript:addCh02_2('"+ startPoint +"')\"> + 더보기</a></td></tr>";
+					}
+					innerTxt += "</table>";
+					tblBox.append(innerTxt);
+					}else{alert('No data has been inquired');}
+            	}
+        	});
+    	}
+    
+	
+	//국가농작물병해충관리시스템	API (화면2 더보기 버튼 누를 시 )
+    function addCh02_2(sPoint){
+    	var tblBox   = $('#tblBox');
+        var displayCount	= 10;
+        var startPoint		= sPoint;
+        var cropName		= "";//식물 - 한글
+        var korName		= "";//병명 - 한글
+        var oprName		= "";//병원체명
+        
+        cropName = $("#plntText01").val();
+        korName = $("#dissText2").val();
+        oprName	=	$("#patchogText03").val();
+        
+        var sortSn = "";
+         if(cropName=="" && korName !="" &&  oprName == "")	sortSn = "02";		//병명만 
+        else if(cropName =="" && korName=="" &&  oprName != "")	sortSn = "03";	//병원체만 
+        else	sortSn = "01";		//기주만 
+        
+        var vdata = {		 "displayCount"	:	displayCount
+									,"startPoint"		:	startPoint
+									,"cropName"		:	cropName
+									,"sickNameKor"	:	korName
+									,"virusName"		:	oprName
+									//,"serviceCode"		:  "SVC16"
+									,"serviceCode"		:  "SVC02"
+							};
+       //console.log(vdata);
+        $.ajax({
+            url: "/english/getNpmsAPI.do",
+            type: "GET",
+            //dataType: "json",
+            data: vdata,
+			beforeSend : function(){ $('html').css("cursor", "wait");},
+			complete : function(){ $('html').css("cursor", "auto");},
+            success:function(data) {
+   					var rltJson = data.xmldStr;
+   					var sobj = JSON.parse(rltJson);
+					var innerTxt = "";
+					//console.log(sobj);
+					totalCnt = sobj.service.totalCount;				
+					startPoint = sobj.service.startPoint;					
+					//if(typeof sobj.service.list.item != "undefined"){
+//					innerTxt += "<h2>국가농작물 병해충관리시스템</h2>";
+					if(typeof sobj.service.list.item.length != "undefined"){
+						if(sobj.service.list.item.length > 0){
+							$.each(sobj.service.list.item, function(index, items){
+								//innerTxt += items.korName;
+								var v_cropName			= (items.cropName != null)?  items.cropName : "";
+								var v_sickNameKor	= (items.sickNameKor != null)?  items.sickNameKor : "";
+								var v_virusName			= (items.virusName != null)?  items.virusName : "";
+								var v_virusGroup		= (items.virusGroup != null)?  items.virusGroup : "";
+								innerTxt += 		"<tr>";
+								if(sortSn == "01"){
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">"  + v_cropName +"</a></td>"; /* 작물 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">"  + v_virusGroup + "</a></td>";	/* 병원체분류 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">"  + v_virusName +"</a></td>"; /* 병원체명 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">" + v_sickNameKor +"</a></td>"; 	/* 병명 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\"><img src='" + items.thumbImg + "'/></a></td>"; /* 대표사진 */
+								}
+								if(sortSn == "02"){
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">" + v_sickNameKor +"</a></td>"; 	/* 병명 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">"  + v_virusGroup + "</a></td>";	/* 병원체분류 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">"  + v_virusName +"</a></td>"; /* 병원체명 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">"  + v_cropName +"</a></td>"; /* 작물 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\"><img src='" + items.thumbImg + "'/></a></td>"; /* 대표사진 */
+								}
+								if(sortSn == "03"){
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">"  + v_virusGroup + "</a></td>";	/* 병원체분류 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">"  + v_virusName +"</a></td>"; /* 병원체명 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">"  + v_cropName +"</a></td>"; /* 작물 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\">" + v_sickNameKor +"</a></td>"; 	/* 병명 */
+									innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v_cropName + "','" + v_virusName + "','" + v_sickNameKor +"')\"><img src='" + items.thumbImg + "'/></a></td>"; /* 대표사진 */
+								}
+								innerTxt += 		"</tr>";
+							});
+						}
+					}else{
+						var v__cropName			= (sobj.service.list.item.cropName != null)?  sobj.service.list.item.cropName : "";
+						var v__sickNameKor		= (sobj.service.list.item.sickNameKor != null)?  sobj.service.list.item.sickNameKor : "";
+						var v__virusName			= (sobj.service.list.item.virusName != null)?  sobj.service.list.item.virusName : "";
+						var v__virusGroup			= (sobj.service.list.item.virusGroup != null)?  sobj.service.list.item.virusGroup : "";
+						innerTxt += 		"<tr>";
+						if(sortSn == "01"){
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">" + v__cropName +"</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">" + v__virusGroup + "</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">"  + v__virusName +"</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">" + v__sickNameKor +"</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\"><img src='" + sobj.service.list.item.thumbImg + "'/></a></td>";
+						}
+						if(sortSn == "02"){
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">" + v__sickNameKor +"</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">" + v__virusGroup + "</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">"  + v__virusName +"</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">" + v__cropName +"</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\"><img src='" + sobj.service.list.item.thumbImg + "'/></a></td>";
+						}
+						if(sortSn == "03"){
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">" + v__virusGroup + "</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">"  + v__virusName +"</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">" + v__cropName +"</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\">" + v__sickNameKor +"</a></td>";
+							innerTxt += 			"<td><a href=\"JavaScript:searChNcpmsDtl3('"+  v__cropName + "','" + v__virusName + "','" + v__sickNameKor +"')\"><img src='" + sobj.service.list.item.thumbImg + "'/></a></td>";
+						}
+						innerTxt += 		"</tr>";
+					}
+					startPoint = startPoint + 10; 
+					var addViewTxt = "";
+					$('#addBt').remove();
+					$("#npmsTable tr:last").after(innerTxt);
+					if(totalCnt > 10 && startPoint - totalCnt  < 0 )
+						addViewTxt += "<tr id ='addBt'><td colspan ='5' style ='background-color : turquoise'><a href=\"JavaScript:addCh02_2('"+ startPoint +"')\"> + 더보기</a></td></tr>";					
+						$("#npmsTable tr:last").after(addViewTxt);
+					//}else{alert('조회 된 데이터가 없습니다.');}
+            	}
+        	});
+    	}
+	
+	
+	//ncpms 상세 조회
+    function	searChNcpmsDtl(str1, str2, str3){
+    	var tblBox   = $('#tblBox');
+        tblBox.children().remove();
+		var urlStr = str1.replace(/&/g,"%26");
+		var vdata = {		 "infoUrl"	:	urlStr		};
+		$.ajax({
+			url: "/english/getNcpmsDtlInfo.do",
+			type: "POST",
+			dataType: "json",
+			data: vdata,
+			beforeSend : function(){ $('html').css("cursor", "wait");},
+			complete : function(){ $('html').css("cursor", "auto");},
+			success:function(data) {
+				var rltJson = data.xmldStr;
+   				var sobj = JSON.parse(rltJson);
+				var innerTxt = "";
+					/**
+					NP01	병			SVC05
+					NP02	병원체	SVC06
+					NP03	해충		SVC07
+					NP04	곤충		SVC08
+					NP05	천적곤충	SVC15
+					NP06	잡초		SVC10
+					**/
+					//console.log(sobj);
+					
+					var	dtl01	=	"";//작물
+					var	dtl02	=	"";//병명
+					var	dtl03	=	"";//병원체분류
+					var	dtl04	=	"";//병원체명
+					var	dtl05	=	"";//병원체 명명
+					var	dtl06	=	"";//특징
+					if(str2 == "NP01"){
+						dtl01	=	sobj.service.cropName;
+						dtl02	=	sobj.service.sickNameKor;
+						dtl03	=	"병";
+						dtl04 = (typeof sobj.service.virusList.item =="undefined")?  "" : sobj.service.virusList.item.virusName;
+						dtl05	=	"";
+						dtl06 = (typeof sobj.service.virusList.item =="undefined")?  "" : sobj.service.virusList.item.sfeNm;
+					}else if(str2 == "NP02"){
+						dtl01	=	sobj.service.cropName;
+						dtl02	=	sobj.service.sickNameKor;
+						dtl03	=	"병원체";
+						dtl04	=	sobj.service.virusAuthor;
+						dtl05	=	"";
+						dtl06	=	sobj.service.virusCharacteristic;
+					}else if(str2 == "NP03"){
+						dtl01	=	sobj.service.cropName;
+						dtl02	=	sobj.service.insectSpeciesKor;
+						dtl03	=	"해충";
+						dtl04	=	"";
+						dtl05	=	sobj.service.insectAuthor;
+						dtl06	=	sobj.service.stleInfo;//형태정보
+					}else if(str2 == "NP04"){
+						dtl01	=	sobj.service.cropName;
+						dtl02	=	sobj.service.insectSpeciesKor;
+						dtl03	=	"곤충";
+						dtl04	=	"";
+						dtl05	=	sobj.service.insectAuthor;
+						dtl06	=	sobj.service.shapeInfo;//형태정보
+					}else if(str2 == "NP05"){
+						dtl01	=	sobj.service.cropName;
+						dtl02	=	sobj.service.insectSpeciesKor;
+						dtl03	=	"천적곤충";
+						dtl04	=	"";
+						dtl05	=	"";
+						dtl06	=	feature;//특징
+					}else if(str2 == "NP06"){
+						dtl01	=	sobj.service.weedsKorName;
+						dtl02	=	sobj.service.weedsKorName;
+						dtl03	=	"잡초";
+						dtl04	=	"";
+						dtl05	=	"";
+						dtl06	=	sobj.service.weedsShape;//잡초형태
+					}
+					
+					//innerTxt +="<h2>국가농작물 병해충관리시스템</h2>";
+					innerTxt +="<table width='100%' border='0' cellpadding='0' cellspacing='0' class='tblList2'>";
+					innerTxt +=	"<colgroup>";
+					innerTxt +=		"<col style='width:150px'/>";
+					innerTxt +=		"<col style='width:auto'/>";
+					innerTxt +=		"<col style='width:150px'/>";
+					innerTxt +=		"<col style='width:auto'/>";
+					innerTxt +=	"</colgroup>";
+					innerTxt +=	"<tr>";
+					innerTxt +=		"<th>작물</th>";
+					innerTxt +=		"<td>"+ dtl01 +"</td>";
+					innerTxt +=		"<th>병명</th>";
+					innerTxt +=		"<td>"+ dtl02 +"</td>";
+					innerTxt +=	"</tr>";
+					innerTxt +=	"<tr>";
+					innerTxt +=		"<th>병원체분류</th>";
+					innerTxt +=		"<td>"+ dtl03 +"</td>";
+					innerTxt +=		"<th>병원체명</th>";
+					innerTxt +=		"<td>"+ dtl04 +"</td>";
+					innerTxt +=	"</tr>";
+					innerTxt +=	"<tr>";
+					innerTxt +=		"<th>병원체 명명자</th>";
+					innerTxt +=		"<td colspan='3'>"+ dtl05 +"</td>";
+					innerTxt +=	"</tr>";
+					innerTxt +=	"<tr>";
+					innerTxt +=		"<th>병원체 명명</th>";
+					innerTxt +=		"<td colspan='3'>"+ dtl06 +"</td>";
+					innerTxt +=	"</tr>";
+					innerTxt +="</table>";
+					if(str3 == '1')	innerTxt +="<div class='btnBox'> <a href='JavaScript:searCh02_1()' class='btnBlack fl'>목록</a></div>";
+					if(str3 == '2')	innerTxt +="<div class='btnBox'> <a href='JavaScript:searCh02_2()' class='btnBlack fl'>목록</a></div>";
+					tblBox.append(innerTxt);
+			}
+		});
+    }
+	
+	//ncpms 상세 조회
+    function	searChNcpmsDtl2(str, str3){
+    	var tblBox   = $('#tblBox');
+        tblBox.children().remove();
+		var vdata = {		 "virusKey"	:	str, 		"serviceCode" : "SVC06"};
+		$.ajax({
+			url: "/english/getNcpmsDtlInfoDtl.do",
+			type: "POST",
+			dataType: "json",
+			data: vdata,
+			beforeSend : function(){ $('html').css("cursor", "wait");},
+			complete : function(){ $('html').css("cursor", "auto");},
+			success:function(data) {
+				var rltJson = data.xmldStr;
+   				var sobj = JSON.parse(rltJson);
+   				//console.log(sobj);
+				var innerTxt = "";
+				
+				var v_cropName						=  (sobj.service.cropName != null)?  sobj.service.cropName : "";
+				var v_sickNameKor				=  (sobj.service.sickNameKor != null)?  sobj.service.sickNameKor : "";
+				var v_virusGroup					=  (sobj.service.virusGroup != null)?  sobj.service.virusGroup : "";
+				var v_virusName						=  (sobj.service.virusName != null)?  sobj.service.virusName : "";
+				var v_virusAuthor					=  (sobj.service.virusAuthor != null)?  sobj.service.virusAuthor : "";
+				var v_virusCharacteristic		=  (sobj.service.virusCharacteristic != null)?  sobj.service.virusCharacteristic : "";
+				
+					//innerTxt +="<h2>국가농작물 병해충관리시스템</h2>";
+					innerTxt +="<table width='100%' border='0' cellpadding='0' cellspacing='0' class='tblList2'>";
+					innerTxt +=	"<colgroup>";
+					innerTxt +=		"<col style='width:150px'/>";
+					innerTxt +=		"<col style='width:auto'/>";
+					innerTxt +=		"<col style='width:150px'/>";
+					innerTxt +=		"<col style='width:auto'/>";
+					innerTxt +=	"</colgroup>";
+					innerTxt +=	"<tr>";
+					innerTxt +=		"<th>작물</th>";
+					innerTxt +=		"<td>"+ v_cropName +"</td>";
+					innerTxt +=		"<th>병명</th>";
+					innerTxt +=		"<td>"+ v_sickNameKor +"</td>";
+					innerTxt +=	"</tr>";
+					innerTxt +=	"<tr>";
+					innerTxt +=		"<th>병원체분류</th>";
+					innerTxt +=		"<td>"+ v_virusGroup +"</td>";
+					innerTxt +=		"<th>병원체명</th>";
+					innerTxt +=		"<td>"+ v_virusName +"</td>";
+					innerTxt +=	"</tr>";
+					innerTxt +=	"<tr>";
+					innerTxt +=		"<th>병원체 명명자</th>";
+					innerTxt +=		"<td colspan='3'>"+ v_virusAuthor +"</td>";
+					innerTxt +=	"</tr>";
+					innerTxt +=	"<tr>";
+					innerTxt +=		"<th>특징</th>";
+					innerTxt +=		"<td colspan='3'>"+ v_virusCharacteristic +"</td>";
+					innerTxt +=	"</tr>";
+					innerTxt +="</table>";
+					if(str3 == '1')	innerTxt +="<div class='btnBox'> <a href='JavaScript:searCh02_1()' class='btnBlack fl'>목록</a></div>";
+					if(str3 == '2')	innerTxt +="<div class='btnBox'> <a href='JavaScript:searCh02_2()' class='btnBlack fl'>목록</a></div>";
+					tblBox.append(innerTxt);
+			}
+		});
+    }
+	
+	
+	//ncpms 상세 조회 - url 호출
+    function searChNcpmsDtl3(str1, str2, str3){
+    	var arrstr2	= "";
+    	var arrstr3	= "";
+		if(str2 != "" && str2!=null){
+	    	var strArray1 =  str2.split(' ');
+			arrstr2 = strArray1[0];
+			arrstr3 =	strArray1[1];
+		}
+    	var gsWin = window.open("about:blank", "newWin09");
+    	var frm = document.form2;
+    	var urlTxt = "https://ncpms.rda.go.kr/npms/PathogenInfoListR.np?sSearchWord=" + str1 + "&sKncrCode01=&sKncrCode02=&sKncrCode=&sch1="+ str3 + "&sch2="+ arrstr2 + "&sch3="+ arrstr3 + "&sSearchOpt=2&pageIndex=1"
+    	urlTxt = encodeURI(urlTxt);
+    	frm.action = urlTxt;
+    	frm.target = "newWin09";
+    	frm.submit();
+    }
+	
+	
+	
+  //농업미생물은행(KACC) : 새창으로 검색하는것으로 변경
+    function searCh03(bFlag){
+    	//searCh03_1();
+    	searCh03_2(bFlag);//목록처리
+	}
+  
+  	//농업미생물은행(KACC) 약식 목록검색
+	function searCh03_2(bFlag){
+		$("#geunmTxt").val("");
+		$("#spnmTxt").val("");
+		$("#hiddenSesrTxt").val('');
+		$("#hiddenSpSesrTxt").val('');
+		$("#hiddenSesrNo").val('');
+		$("#hiddenPlntNo").val('');
+		$("#hiddenPlntNm").val('');
+		$("#hiddenDsnmNo").val('');
+		$("#hiddenDissNm").val('');
+		$("#hiddenFmnmNo").val('');
+		$("#hiddenFmnmNm").val('');
+		$("#hiddenGeuNm").val('');
+		$("#hiddenSpNm").val('');
+		$("#hiddenRltCnt").val('');
+		
+  		var varPlntSel = $("#plntSel option:selected").val();
+		var plntText01 = $("#plntText01").val();
+		var patchogText01 = $("#patchogText01").val();
+		var patchogText02 = $("#patchogText02").val();
+		
+		$.ajax({
+	         url: "/english/getKaccInfoOnformalList.do",
+	         type: "POST",
+	         dataType: "json",
+	         data: $("#form1").serialize(),
+	         beforeSend : function(){ $('html').css("cursor", "wait");},
+				complete : function(){ $('html').css("cursor", "auto");},
+	         success:function(data) {
+	        	 var tblBox   = $('#tblBox');
+	             tblBox.children().remove();
+	             if(data.rltList.length > 0) {
+						var innerTxt = "";
+						innerTxt	 +="<table width='100%' border='0' cellpadding='0' cellspacing='0' class='tblList'>";
+						innerTxt	 +=	"<colgroup><col style='width:auto'/></colgroup>";
+						innerTxt	 +="<tr><th scope='col'>sing a scientific name</th></tr>";
+					
+						$.each(data.rltList, function(index, items){
+							var v_Genus			=  (items.GENUS != null)?  items.GENUS : "";
+							var v_Species		=  (items.SPECIES != null)?  items.SPECIES : "";
+							var v_organismscientificname		=  (items.ORGANISMSCIENTIFICNAME != null)?  items.ORGANISMSCIENTIFICNAME : "";
+							
+							var v_Kr_Nm			=	(items.ORGANISMKOREANNAME != null)?  items.ORGANISMKOREANNAME : "";
+							var v_Engl_Nm		=	(items.ORGANISMCOMMONNAME != null)?  items.ORGANISMCOMMONNAME : "";	
+
+							var v_Infrasp		=  (items.INFRASP != null)?  items.INFRASP : "";
+							var v_Nameauthor		=  (items.NAMEAUTHOR != null)?  items.NAMEAUTHOR : "";
+							
+							innerTxt	 +="<tr><td class='tal'><a href=\"JavaScript:searChKacc('"+ v_Genus+"','"+ v_Species +"')\">"
+							
+							if(patchogText01 == "" && patchogText02 == ""){
+								innerTxt	 +=	  v_Kr_Nm;
+								if(v_Engl_Nm != "")	innerTxt	 +=	 " ( " + v_Engl_Nm;
+								if(v_Engl_Nm != "")	innerTxt	 +=	 " )" ;
+								
+								if("03" == varPlntSel){
+									innerTxt	 += 	" " +  v_organismscientificname;
+								}								
+							}
+							
+							innerTxt += " " +"<em>"+ v_Genus + " " +v_Species +"</em>";
+							if(v_Infrasp!="mig_gen_2020")	innerTxt	 +=" "+ v_Infrasp;
+							if(v_Nameauthor!="mig_gen_2020")	innerTxt	 +=" "+ v_Nameauthor;
+							innerTxt	 +="</a></td></tr>";
+						});
+						innerTxt	 +="</table>";
+						innerTxt	 +="<div class='page'></div>";
+	
+						tblBox.append(innerTxt);
+	             }else{alert('KACC에 보유한 자원이 없습니다.');}
+	         }
+	     });
+		if(bFlag != 'Y'){
+			history.pushState(null,null,"/english/getKaccInfoOnformalList.do"+ "?" + $("#form1").serialize()+"&sb1=" + $("#sb1").val());
+		}
+    }
+	
+	
+    //농업미생물은행(KACC) : 새창으로 검색하는것으로 변경
+    function searCh03_1(){
+    	var tblBox   = $('#tblBox');
+        tblBox.children().remove();
+        $.ajax({
+            url: "/english/getKaccInfoList.do",
+            type: "POST",
+            dataType: "json",
+            data: $("#form1").serialize(),
+            success:function(data) {
+            	if( data.rltMsg == "E1"){
+            		alert("조회 된 건이 없습니다.");
+            	}else if(data.rltMsg == "E2"){
+					//alert("조회건수가 너무 많습니다.("+ data.rltListCnt +")\n조건을 추가하여 검색하세요.");
+					alert("조회 된 건 수가 너무 많습니다.\n조건을 추가하여 검색하세요.");
+            	}else {
+            		searChKaccList(data.rltStr);
+            	}
+            }
+        });
+    }
+
+	//국가생물종 목록 조회
+    function searCh04(){
+    	var tblBox   = $('#tblBox');
+        tblBox.children().remove();
+        
+        var str = $('#schTxt').val();
+        searSpc(str);
+    }
+    
+	//국립생물자원관 API 조회
+	//잔달 받은 스펙이 시제와 맞지 않다 : 현재 개발중이라고 함_20201113
+	//현재 사옹안하는 것으로 변경 : 추후 개발 여지가 있어서 일단 놔둠
+    function searCh04_1(){
+    	var tblBox   = $('#tblBox');
+        tblBox.children().remove();
+        var sch_ktsn_gbn			= "";	//	검색어 구분	-	분류군명 : taxon_nm,	학명 : hak_nm,		KTSN : KTSN
+        var sch_ktsn_taxon		= "";	//	검색어 - 검색어 구분이 학명만 있으므로 학명일경우 필수
+        var sch_language_id		= "";	//	국명, 일반명 구분	-	국명 : KO_KTSN,	일반명 : language
+        var sch_general_nm		= "";	//	국명 검색 - 구분이 국명만 있으므로 국명일경우 필수 
+        //var pageIndex				= "";	//	검색 결과 페이지
+        
+		var vdata = {				"accessKey"				:		"543187bbf0044f64b3083542d31c64c1"
+									,		"userId"						:		"sukong"
+		};
+        var varPlntSel = $("#plntSel option:selected").val();
+        //식물 - 국명
+        if (varPlntSel == "01"){
+        	//sch_language_id = "KO_KTSN";
+        	//sch_general_nm =	$("#plntText01").val();
+        	vdata.sch_language_id = "KO_KTSN";
+        	vdata.sch_general_nm = $("#plntText01").val();
+        }else {
+        	sch_language_id = "";
+        	sch_general_nm =	"";
+        }
+        //식물 - 영문(일반명)
+        if (varPlntSel == "02"){
+        	//sch_language_id = "language";
+        	//sch_general_nm =	$("#plntText01").val();
+        	vdata.sch_language_id = "language";
+        	vdata.sch_general_nm = $("#plntText01").val();
+        }else {
+        	sch_language_id = "";
+        	sch_general_nm =	"";
+        }
+        //식물 - 학명
+        if (varPlntSel == "03"){
+        	//sch_ktsn_gbn = "hak_nm";
+        	//sch_ktsn_taxon =	$("#plntText02").val();
+        	vdata.sch_ktsn_gbn = "hak_nm";
+        	vdata.sch_ktsn_taxon = $("#plntText02").val();
+        }else {
+        	sch_ktsn_gbn = "";
+        	sch_ktsn_taxon =	"";
+        }
+       // console.log(vdata);
+        $.ajax({
+            url: "https://species.nibr.go.kr/ktsn/rest/v2/taxons/search",
+            type: "GET",
+            dataType: "json",
+            data: vdata,
+			beforeSend : function(){ $('html').css("cursor", "wait");},
+			complete : function(){ $('html').css("cursor", "auto");},
+            success:function(data) {
+            	//console.log(data);
+				if(data.item.length > 0) {
+	            	var innerTxt = "";
+	            	innerTxt +=			"<h2>국가생물종목록</h2>"
+	            	$.each(data.item, function(index, items){
+	            		var comm_group_nm	=		(typeof items.COMM_GROUP_NM =="undefined")?"": items.COMM_GROUP_NM;
+	            		innerTxt +=		"<table width='100%' border='0' cellpadding='0' cellspacing='0' class='tblList2'>"
+	            					 	+				"<colgroup>"
+	            					 	+					"<col style='width:200px'/>"
+	            					 	+					"<col style='width:auto'/>"
+	            					 	+				"</colgroup>";
+	            		innerTxt +=			"<tr><th>관리분류군</th><td>"+comm_group_nm+"</td></tr>";
+	            		innerTxt +=			"<tr><th>학명</th><td>"+ items.TAXON_FULL_NM +"</td></tr>";
+	            		innerTxt +=			"<tr><th>국명</th><td>"+ items.TAXON_KNM +"</td></tr>"
+	            		innerTxt +=			"<tr><th>분류계급명</th><td>"+ items.RANK_NM +"</td></tr>"
+	            		innerTxt +=			"<tr><th>분류계급국명</th><td>"+ items.RANK_KOREAN_NM +"</td></tr>"
+	            		innerTxt +=			"<tr><th>부모 분류군명</th><td>"+ items.P_TAXON_NM +"</td></tr>"
+	            		innerTxt +=			"<tr><th>Species Type 명</th><td>"+ items.SPECIES_TYPE_NM +"</td></tr>"
+	            		innerTxt +=			"<tr><th>명명자</th><td>"+ items.IDENTIFIERS +"</td></tr>"
+	            		innerTxt +=			"<tr><th>명명년도</th><td>"+ items.IDENTIFIERS_YEAR +"</td></tr>"
+	            		;
+	            	});
+	            	innerTxt +=		"</table>";
+	            	tblBox.append(innerTxt);
+				}
+            }
+        });
+    }
+
+    //Kacc 새창에서 열면서 목록 조회
+    function searChKaccList(str){
+    	var gsWin = window.open("about:blank", "newWin");
+        var frm = document.form2;
+        frm.action = "/microbeSearchView.do";
+        frm.sSearchWith.value = "";
+        frm.sStrainsn.value = str;
+        frm.target = "newWin";
+        frm.submit();
+    }
+    
+    //Kacc 새창에서 열면서 조회
+    function searChKacc(str1, str2){
+    	var vdata = {		 "str1"	:	str1, 	 "str2"	:	str2	};
+    	var cnt	=	0;
+    	 $.ajax({
+             url: "/english/getPlntDissMicrobeSearchCnt.do",
+             type: "GET",
+             dataType: "json",
+             data: vdata,
+ 			beforeSend : function(){ $('html').css("cursor", "wait");},
+ 			complete : function(){ $('html').css("cursor", "auto");},
+             success:function(data) {
+            	 cnt = data.cnt;
+ 		    	if(cnt > 0){
+ 		    		searGoChKacc(str1 + '@' + str2);
+ 		    	} else {
+ 		    		alert('KACC에 보유한 자원이 없습니다.');
+ 		    	}
+             }
+         });
+    }
+
+  	//Kacc 새창에서 열면서 조회
+    function searGoChKacc(str){
+    	var gsWin = window.open("about:blank", "newWin");
+        var frm = document.form2;
+        frm.action = "/microbeSearchView.do";
+        frm.sSearchWith.value = "index";
+        frm.sStrainsn.value = str;
+        frm.target = "newWin";
+        frm.submit();
+    }
+    
+    
+    //생물자원관 검색결과 페이지
+    function searSpc(str){
+    	var gsWin = window.open("about:blank", "newWin02");
+    	var frm = document.form2;
+    	var urlTxt = "https://species.nibr.go.kr/home/mainHome.do?searchType=total&cont_link=009&subMenu=009001&contCd=009001&t_tk=&searchField="+str;
+    	urlTxt = encodeURI(urlTxt);
+    	frm.action = urlTxt; 
+    	frm.target = "newWin02";
+    	frm.submit();
+    }
+    
+  	//NCPMS 검색결과 페이지
+    function searNcpms(str1, str2){
+    	var gsWin = window.open("about:blank", "newWin03");
+    	var frm = document.form2;
+    	var urlTxt = "https://ncpms.rda.go.kr/npms/SicknsInfoListR.np?sSearchWord=" + str1 + "&sKncrCode01=&sKncrCode02=&sKncrCode=&sch2="+ str2 + "&sch3=&sSearchOpt=2&pageIndex=1&sicknsListNo=" ;
+    	urlTxt = encodeURI(urlTxt);
+    	frm.action = urlTxt;
+    	frm.target = "newWin03";
+    	frm.submit();
+    }
+
+  	//NCPMS 검색결과 페이지-분리해서 조회
+  	//str1 : 기주명
+  	//str2 : NP01(병), NP02(병원체) 
+  	//str3, 병명
+    function searNcpms2(str1, str2, str3){
+/**  
+ 		병			https://ncpms.rda.go.kr/npms/SicknsInfoListR.np?sSearchWord=감자&sKncrCode01=&sKncrCode02=&sKncrCode=&sch2=검은무늬썩음병&sch3=&sSearchOpt=2&pageIndex=1&sicknsListNo=
+    	병원체	https://ncpms.rda.go.kr/npms/PathogenInfoListR.np?sSearchWord=감자&sKncrCode01=&sKncrCode02=&sKncrCode=&sch1=검은무늬썩음병&sch2=&sch3=&sSearchOpt=2&pageIndex=1
+    	곤충		https://ncpms.rda.go.kr/npms/SpcsInfoListR.np?sSearchWord=감자&sOrdCode=&sFmlCode=&sSpcsCode=&searchKind=&searchWord=매미목&sSearchOpt=2&pageIndex=1
+    	해충		https://ncpms.rda.go.kr/npms/HlsctIstguInfoListR.np?sSearchWord=감자&sKncrCode01=&sKncrCode02=&sKncrCode=&sch2=&sch3=복숭아혹진딧물&sSearchOpt=2&pageIndex=1
+    	잡초(검색조건이 잡초명 만 있음)	https://ncpms.rda.go.kr/npms/WeedsInfoSearchR.np?sWdFmly1=&sSearchOpt=&sSearchWord1=감자&sInflwSpcsCode=&sWdFmly=&sLfShpeCode=&sIngbtntCode=&sSearchTab=2&gubun=Info&wdCode=&pageIndex=1
+    	곤충(곤충명으로 조회)	https://ncpms.rda.go.kr/npms/EnmyInfoListR.np?sTgtVrmnGrpCode=&sSearchSpcsWord=&sOrdCode=&sFmlCode=&searchKind=C&sSearchWord=가루진디벌&sSearchOpt=2&pageIndex=1&enmyInctNo=
+**/
+    	var gsWin = window.open("about:blank", "newWin04");
+    	var urlTxt = "";
+    	var frm = document.form2;
+
+    	if(str2 == "NP02")	urlTxt =	"https://ncpms.rda.go.kr/npms/PathogenInfoListR.np?sSearchWord="+ str1 +"&sKncrCode01=&sKncrCode02=&sKncrCode=&sch1=" + str3 + "&sch2=&sch3=&sSearchOpt=2&pageIndex=1";
+    	else		urlTxt =	"https://ncpms.rda.go.kr/npms/SicknsInfoListR.np?sSearchWord=" + str1 + "&sKncrCode01=&sKncrCode02=&sKncrCode=&sch2="+ str3 + "&sch3=&sSearchOpt=2&pageIndex=1&sicknsListNo=" ;
+    	
+    	urlTxt = encodeURI(urlTxt);
+    	frm.action = urlTxt;
+    	frm.target = "newWin04";
+    	frm.submit();
+    }
+  	
+	//NCPMS 실제 이미지 조회
+	function  searChOrgImg(str){
+		var urlStr = str.replace(/&/g,"%26");
+		var vdata = {		 "infoUrl"	:	urlStr		};
+		$.ajax({
+			url: "/english/getNcpmsDtlInfo.do",
+			type: "POST",
+			dataType: "json",
+			data: vdata,
+			beforeSend : function(){ $('html').css("cursor", "wait");},
+			complete : function(){ $('html').css("cursor", "auto");},
+			success:function(data) {
+				var rltJson = data.xmldStr;
+   				var sobj = JSON.parse(rltJson);
+				var innerTxt = "";
+				if(sobj.service.imageList.item.length > 0){
+					var image_href = sobj.service.imageList.item[0].image; 
+					if ($('#lightbox').length > 0) { 
+						$('#content').html('<img src="' + image_href + '" />');
+						$('#lightbox').show();
+					} else {
+						var lightbox = 
+						'<div id="lightbox">' +
+							'<p>Click to close</p>' +
+							'<div id="content">' + 
+								'<img src="' + image_href +'" />' +
+							'</div>' +	
+						'</div>';
+						$('body').append(lightbox);
+					}
+				}
+			}
+		});
+	}
+	
+	function  fncSelChg(str){
+		$('html').scrollTop(0);
+		var strVal = str;
+		fncEtcTxtHdn();//안내문구 안보이게 처리
+		var tblBox   = $('#tblBox');
+    	tblBox.children().remove();
+		
+		if(strVal == "01")		{
+			$("#sb1").val('01').prop("selected", true);//한국식물병명목록
+			$("#plantSch1").show();
+		}
+		if(strVal == "02")		{
+			$("#sb1").val('02').prop("selected", true);//국가병해충관리시스템
+			$("#plantSch2").show();
+		}
+		if(strVal == "03")		{
+			$("#sb1").val('03').prop("selected", true);//농업미생물은행(KACC)
+			$("#plantSch3").show();
+		}
+		if(strVal == "04")		{
+			$("#sb1").val('04').prop("selected", true);//국가생물종목록
+			$("#plantSch4").show();
+		}
+		sbChg();//기관변경 처리
+	}
+
+	//안내 문구 안보이게 처리
+	function  fncEtcTxtHdn(){
+		$("#plantSch1").hide();
+		$("#plantSch2").hide();
+		$("#plantSch3").hide();
+		$("#plantSch4").hide();
+	}
+	
+
+	function startDownBlock(str){
+		$.blockUI({ 
+			message: '<img src=\"/common/images/ajax-loader.gif\" /><br/><br /><p style=\"color: #FFFFFF;font-size: 3em\">' +str + '</span><p></font>',			
+			css: {
+				backgroundColor: 'rgba(0,0,0,0,0)', //배경투명하게
+				color: '#000000', border: '0px solid #a00' //테두리없앰.
+			} 
+		});
+	}
+	
+	
+	var orgWidth = 0;
+	var orgHeight = 0;
+	var orgPre = 0;
+	var upPre = 0;
+	function fnImgView(plntNo, dsnmNo, pthgoganNo, imgSeq, imgDetilSeq){
+		$.ajax({
+			url : "getImgInfo.do"
+			, data : {
+				"plntNo" : plntNo
+				, "dsnmNo" : dsnmNo
+				, "pthgoganNo" : pthgoganNo
+				, "imgSeq" : imgSeq
+				, "imgDetilSeq" : imgDetilSeq
+			}
+			, dataType : "json"
+			, async : false
+			, type : "post"
+			, success : function(reText){
+				//$("#popupImg").attr("src", "/attachfile/online/genebank/" + reText.WATER_ATCHMNFL_ID);
+				//$("#popupImg").closest("a").attr("onclick", "javascript:fnFileDownload('" + reText.WATER_ATCHMNFL_ID + "', '" + reText.ORGINL_CPYRHT_TRNSFR_ATCHMNFL_ID + "')");
+				$("#popupSj").text(reText.SJ);
+				//$("#popupSe").text(reText.SE_NM + " / " + reText.DISSYM_REGN_NM);
+				$("#popupDate").text(reText.DATETM + " / " + reText.PLACE); //일자/장소
+				$("#popupAuthor").text(reText.AUTHOR); //등록자
+				$("#popupRm").text(reText.RM);
+				
+				if(reText.RM == null || reText.RM == "") $("#rmArea").hide();
+				else $("#rmArea").show();
+				
+				if(reText.PLACE == null || reText.PLACE == "") $("#placeArea").hide();
+				else $("#placeArea").show();
+				
+				$(".popupDiv").css({
+					 "border": "1px solid #003964",
+					 "z-index": 2,
+			         "top": (($(window).height()-$(".popupDiv").outerHeight())/2)/* "64" +"px" */,
+			         "left": (($(window).width()-$(".popupDiv").outerWidth())/2)/* "150" +"px" */
+			         //팝업창을 가운데로 띄우기 위해 현재 화면의 가운데 값과 스크롤 값을 계산하여 팝업창 CSS 설정	      
+			    });
+			    $(".popup_mask").css("display","block"); //팝업 뒷배경 display block
+			    $(".popupDiv").css("display","block"); //팝업창 display block
+			    $("body").css("overflow","hidden");//body 스크롤바 없애기
+			    
+			    var imgPath = "/attachfile/online/genebank/"+reText.WATER_ATCHMNFL_ID;
+			    $("#wrap").html("<img class='target' src='"+imgPath+"' data-zoom='2'/>");
+			    //$("#orginImg").closest("a").attr("onclick", "javascript:fnFileDownload('" + reText.WATER_ATCHMNFL_ID + "', '" + reText.ORGINL_ATCHMNFL_ID + "')");
+			    $("#imgDown").attr("onclick", "javascript:fnFileDownload('" + reText.WATER_ATCHMNFL_ID + "', '" + reText.ORGINL_ATCHMNFL_ID + "')");
+			    
+			    //test();
+			}
+			, error : function(){
+				alert("조회 중 오류가 발생하였습니다.");
+				return false;
+			}
+		});
+	}
+	
+	//이미지 확대
+	var imgUpCnt = 0;	
+	function fnImgUp(){
+		var w = orgWidth;
+		var h = orgHeight;
+		var p = 0;
+		
+		if(imgUpCnt < 6){
+			if(orgPre != 0){
+				upPre = upPre+3;
+				p = upPre;
+				
+				$("#orginImg").css("width", w*(p/100));
+				$("#orginImg").css("height", h*(p/100));
+				
+				imgUpCnt++;
+			}
+		}
+	}	
+	
+	//이미지축소
+	function fnImgDown(){
+		var w = orgWidth;
+		var h = orgHeight;
+		var p = orgPre;
+		
+		if(imgUpCnt != 0){
+			if(orgPre != 0){
+				upPre = upPre-3;
+				p = upPre;
+				
+				$("#orginImg").css("width", w*(p/100));
+				$("#orginImg").css("height", h*(p/100));
+				
+				imgUpCnt--;
+			}
+		}
+	}
+	
+	
+	function fnClosePop(){
+	     $(".popup_mask").css("display","none"); //팝업창 뒷배경 display none
+	     $(".popupDiv").css("display","none"); //팝업창 display none
+	     $("body").css("overflow","auto");//body 스크롤바 생성
+	}
+	
+	
+	function fnFileDownload(filename, downfilename) {
+		document.form1.FILENAME.value     =filename;
+		document.form1.DOWNFILENAME.value =downfilename;
+		document.form1.FILEDIR.value      ="/attachfile/online/genebank/";
+		document.form1.action="/down2.do";
+		document.form1.submit();
+	}
+	
+</script>
+</head>
+<!-- Kacc 조회용 폼 -->
+<form name="form2" method="post" id="form2">
+		<input type="hidden"	name="sSearchWith"		id="sSearchWith"		value="">
+		<input type="hidden"	name="sStrainsn"				id="sStrainsn"				value="">
+</form>
+
+<form name="form1" method="post" id="form1">
+	 <input type="hidden" name="geunmTxt"					id="geunmTxt"				value="">
+	  <input type="hidden" name="spnmTxt"					id="spnmTxt"					value="">
+	  <input type="hidden" name="hiddenSesrTxt"			id="hiddenSesrTxt"			value="">
+	  <input type="hidden" name="hiddenSpSesrTxt"			id="hiddenSpSesrTxt"			value=""> 
+	  <input type="hidden" name="hiddenSesrNo"			id="hiddenSesrNo"			value="">
+	  <input type="hidden" name="hiddenPlntNo"			id="hiddenPlntNo"			value="">
+	  <input type="hidden" name="hiddenPlntNm"			id="hiddenPlntNm"		value="">
+	  <input type="hidden" name="hiddenDsnmNo"		id="hiddenDsnmNo"		value="">
+	  <input type="hidden" name="hiddenDissNm"			id="hiddenDissNm"		value="">
+	  <input type="hidden" name="hiddenFmnmNo"		id="hiddenFmnmNo"		value="">
+	  <input type="hidden" name="hiddenFmnmNm"		id="hiddenFmnmNm"	value="">
+	  <input type="hidden" name="hiddenGeuNm"			id="hiddenGeuNm"		value="">
+	  <input type="hidden" name="hiddenSpNm"			id="hiddenSpNm"			value="">
+	  <input type="hidden" name="hiddenRltCnt"			id="hiddenRltCnt"			value="">
+	  <input type="hidden" name="FILENAME"				id="FILENAME"				value="">
+	  <input type="hidden" name="DOWNFILENAME"	id="DOWNFILENAME"	value="">
+	  <input type="hidden" name="FILEDIR"						id="FILEDIR"					value="">
+<div id="container">
+	<!--Top Form --------------------->
+	<div id="topBox">
+		<div class="topLogo1"><a href="/english/kplantdisease.do">The List of Plant Diseases in Korea</a></div>
+		<div class="topLogo2"></div>
+		<div class="topLogo3">
+			<a href="/kplantdisease.do" target="_blank" title="새창">KOR</a>
+		</div>		
+	</div>
+	<!--left Form --------------------->
+	<div id="leftBox">
+		<ul class="menuBox">
+			<li class='on'><a href="/english/plntDissInfoMain.do">Search</a></li>
+			<li><a href="/english/plntDissInfo.do">Introduction of LPDK</a></li>
+			<!-- <li><a href="/english/recentPlntDissInfoList.do">Recent Plant Diseases</a></li>
+			<li><a href="/english/emplyrOpinionInfoList.do">Bulletin Board</a></li>
+			<li class="menuSub"><a href="/english/emplyrOpinionInfoList.do">Register (change) disease name</a></li>
+			<li class="menuSub"><a href="/english/onlineDlbrtInfoList.do">Image upload</a></li>
+			<li class="menuSub"><a href="#">Image upload</a></li> 
+			<li class="menuSub"><a href="/english/emplyrOpinionInfoList.do">Q&A</a></li>
+			<li><a href="/english/plantSiteList.do">Overseas Plant Disease Name Sites</a></li> -->
+		</ul>
+	</div>
+<div id="conBox">
+    <div class="conBox">
+        <div class="topBgSearch">
+            <h2>The list of Plant Diseases in Korea</h2>
+        </div>
+	<div class="schBox">
+		<div class="schBox1 tac" >
+			<label style="font-weight: bold;">Search</label>
+			<select class="schTit2" name="sb1"  id="sb1" title="검색대상" style="display:none;">
+				<option value="01">List of Plant Diseases in Korea</option>
+				<!-- <option value="02">국가농작물병해충 관리시스템</option> -->
+				<option value="03">Korean Agricultural Culture Collection(KACC)</option>
+				<option value="04">한반도의 생물다양성</option>
+			</select>
+		</div>
+
+    <div class="schBox2" id = "divSchBox1">
+        <div class="schRow">
+				<div class="schTit1" id="schTit1_1">Host</div>
+				<div class="schTit1" id ="schTit1_2"  style = "display:none">작물명 검색</div>
+				<div class="schTit1" id ="schTit1_3"  style = "display:none">기주(식물) 검색</div>
+                <select class="schTit2" name = "plntSel"     id = "plntSel" title="Host">
+                    <option value="01">Common name</option>
+                    <option value="03">Scientific name</option>
+                </select>
+                <input type="text"  class="schTit3"		name = "plntText01"		id = "plntText01"	placeholder="plntText01" onKeyDown="if(event.keyCode==13){fncSearch();}" title="기주 검색어"/>
+                <input type="text"  class="schTit3n"	name = "plntText04"		id = "plntText04"   style = "display:none" placeholder="family"		onKeyDown="if(event.keyCode==13){fncSearch();}" title="family" />
+                <input type="text"  class="schTit3n"	name = "plntText02"		id = "plntText02"		style = "display:none" placeholder="genus"	onKeyDown="if(event.keyCode==13){fncSearch();}" title="genus"/>
+                <input type="text"  class="schTit3n"	name = "plntText03"		id = "plntText03"		style = "display:none" placeholder="species"	onKeyDown="if(event.keyCode==13){fncSearch();}" title="species"/>
+                <input type="text"  class="schTit2n" 	name = "plntText05"		id = "plntText05"		style = "display:none" placeholder="genus"	onKeyDown="if(event.keyCode==13){fncSearch();}" title="genus"/>
+				<input type="text"  class="schTit2n" 	name = "plntText06"		id = "plntText06"		style = "display:none" placeholder="species"	onKeyDown="if(event.keyCode==13){fncSearch();}" title="species"/>
+            </div>
+        
+        <div class="schRow">
+            <div class="schTit1">Disease</div>
+	         <select class="schTit2"  name = "dissSel"  id = "dissSel" disabled="disabled" style = "display:none" title="Disease">
+                    <option value="01">Common name</option>
+                    <!-- <option value="02">영문명</option> -->
+                </select>
+
+            <input type="text"  class="schTit4"  name = "dissText"    id = "dissText"		onKeyDown="if(event.keyCode==13){fncSearch();}" title="Disease1" placeholder="dissText"/>
+            <input type="text"  class="schTit3"  name = "dissText2"    id = "dissText2"		style = "display:none" onKeyDown="if(event.keyCode==13){fncSearch();}" title="Disease 2"/>
+        </div>
+
+        <div class="schRow">
+            <div class="schTit1" id ="schTit1_7" >Pathogen</div>
+            <div class="schTit1" id ="schTit1_9"  style = "display:none">Scientific name</div>
+                <select class="schTit2"  name = "patchogSel"   id = "patchogSel" title="Pathogen">
+                    <option value="00">all</option>
+                    <option value="01">fungi</option>
+                    <!-- <option value="02">유사균류</option> -->
+                    <option value="03">bacteria</option>
+                    <option value="04">Phytoplasma</option>
+                    <option value="05">Virus(Viroid)</option>
+                    <option value="06">Nematodes</option>
+                    <option value="07">The others</option>
+            </select>
+            
+			<select class="schTit2"  name = "straindivSel"   id = "straindivSel" style = "display:none" title="Pathogen 2">
+				<option value="00">all</option>
+				<option value="4">fungi</option>
+				<option value="1">bacteria</option>
+			</select>
+
+			<select class="schTit2"  name = "ncpmsSel"   id = "ncpmsSel" style = "display:none" title="Pathogen 3">
+				<option value="00">all</option>
+				<option value="NP01">disease</option>
+				<option value="NP02">pathogen</option>
+				<option value="NP03">vermin</option>
+				<option value="NP04">insect</option>
+				<option value="NP05">천적곤충</option>
+				<option value="NP06">weed</option>
+			</select>
+            <input type="text"  class="schTit2n" name = "patchogText01"    id = "patchogText01"		onKeyDown="if(event.keyCode==13){fncSearch();}" placeholder="patchogText01" title="genus"/>
+            <input type="text"  class="schTit2n"  name = "patchogText02"   id = "patchogText02"		onKeyDown="if(event.keyCode==13){fncSearch();}" placeholder="patchogText02" title="species"/>
+            <input type="text"  class="schTit3"  name = "patchogText03"   id = "patchogText03" style = "display:none"	onKeyDown="if(event.keyCode==13){fncSearch();}" title="search word"/>
+        </div>
+        <div class="schRow schBot">
+            <a href="JavaScript:fncSearch()" class="btnSearch">Search</a>
+            <a href="JavaScript:fncReset()" class="btnRefresh">Reset</a>
+		</div>
+        </div>
+    
+		<div class="schBox2"		id = "divSchBox2"    style = "display:none">
+			<div class="schRow typeB">
+				<input type="text"  class="schTitB" placeholder="국명/영명/학명 검색" name = "schTxt" id="schTxt"	onKeyDown="if(event.keyCode==13){fncSearch();}" title="국명/영명/학명 검색"/>
+			</div>
+			<div class="schRow schBot">
+				<a href="JavaScript:fncSearch()" class="btnSearch">Search</a>
+				<a href="JavaScript:fncReset()" class="btnRefresh">Reset</a>
+			</div>
+		</div>
+	</div>
+	<div class="tblBox" id = "tblBox">
+    </div>
+
+			<!-- 안내문구 --->
+			<div class="gBox" id="plantSch1" style="text-align: justify;">
+				<h3>Search the List of Plant Diseases in Korea</h3>
+				<div class="h3Info">
+				※ You can search plant diseases by host (plant) name, disease name, or pathogen name. If you input two keywords together, “AND” results will be retrieved.<br/>
+				※ All search results are partial match. It is thus advised to input details to obtain more specific search results.<br/>
+				※ You can search by synonyms of plant and microbial scientific names, but some data may not be available. Hence, it is advised to search by current names of the plant and microorganism.
+				</div>
+				<h4>1. Search by host (plant) name </h4>
+				<h5>
+					· You can search host name by common name (Korean, English), or by scientific name.<br/>
+					· Scientific name can be searched by family name, genus name, and species name, and each search will generate the “AND” results.<br/>
+					<!-- 〇Family name of the scientific name can be searched in Korean and English, but genus name and species name can be searched only in English.<br/>
+					〇For infraspecific name, you can select the infraspecific name in the table presented as part of the search results of the species name.<br/> -->
+				</h5>
+				<div class="txtSmp">
+					<span>(E.g.)</span> To search ‘potato’, select a common name, and type “Potato”. You may also select the scientific name, then type “Solanum” in the genus name field and “tuberosum“in the species name field. Another option is by typing ”Sol“ in the genus name field and ”tub“ in the species name field. Further, you can type” Solanaceae“ in the family name field and select solanum tuberosum in the table shown after the search.
+				</div>
+				<h4>2. Search by disease name</h4>
+				<h5>
+					· You can search for a plant disease by their English name. </h5>
+				<div class="txtSmp"><span>(E.g.)</span> You can search Bacterial wilt by typing ‘Bacterial wilt’ in the blank of Disease.
+				</div>
+				<h4>3. Search by pathogen name </h4>
+				<h5>
+					· You can select “All” or choose one among the options : fungi, bacteria, phytoplasma, virus (viroid), nematodes, and others. When searching phytoplasma or virus (viroid), it is recommended to select each of them. If it is necessary to select “All”, please type the name in the species field.<br/>
+					· If you select “Virus (Viroid)”, you can search by their full name or by its acronym.<br/>
+				</h5>
+				<div class="txtSmp">
+					<span>(E.g.)</span> When searching ‘<em>Alternaria solani</em>’, you can type “Alternaria” in the genus name field and “solani” in the species names field, or “Alt” in the genus name field and “sol” in the species names field. You can also just type the genus name or species name only. However, when you search with either the genus name or species names only, you should select “<em>Alternaria solani</em>”  in the table shown after the search.<br/>
+					To search tobacco mosaic virus (TMV), you can type “Tobacco Mosaic virus” in the scientific name field, or you can type “TMV” in the acronym field.
+				</div>
+			</div>
+
+			<div class="gBox" id="plantSch2" style = "display:none">
+				<h3>국가농작물병해충관리시스템 검색</h3>
+				<div class="h3Info">
+					※ 작물명, 병명, 병원체명 검색을 통하여 국가농작물병해충관리시스템(NCPMS)이 제공하는 작물의 병 정보에 접근할 수 있습니다. 더 자세한 내용은 국가농작물병해충관리시스템/병해충정보 (http://ncpms.rda.go.kr/npms/FoodImageListR.np.)를 방문하여 주시기 바랍니다. 
+				</div>
+				<h4>1. 작물명 검색</h4>
+				<h5>
+					〇 작물에 따라 발생하는 병을 검색할 수 있습니다.<br/>
+					〇 국명으로 검색하며 부분일치 검색입니다.<br/>
+				</h5>
+				<h4>2. 병명 검색 </h4>
+				<h5>
+					〇 병명으로 다양한 작물에 발생하는 병을 검색할 수 있습니다.<br/>
+					〇 국명으로 검색이 가능하며 부분일치 검색입니다.</h5>
+				<h4>3. 병원체 검색 </h4>
+				<h5>
+					〇 병원체 학명을 입력하여 작물에 발생하는 다양한 병을 검색할 수 있습니다.<br/>
+					〇 학명의 속명이나 종명을 부분일치검색을 찾을 수 있으며 영어 3글자 이상 입력하여 주시기 바랍니다.<br/>
+				</h5>
+			</div>
+
+			<div class="gBox" id="plantSch3" style = "display:none">
+				<h3>농업미생물은행(KACC) 검색</h3>
+				<div class="h3Info">
+					※ 농업미생물은행(KACC)이 보유한 미생믈 자원을 기주(식물)명과 병원체명으로 찾을 수 있습니다. 더 자세한 내용은 농업미생물은행 (<a href="http://genebank.rda.go.kr/microbeMain.do" target = blank style="color:blue">http://genebank.rda.go.kr/microbeMain.do</a>)을 방문하여 주시기 바랍니다. 
+				</div>
+				<h4>1. 기주(식물)명 검색 </h4>
+				<h5>
+					〇 기주명의 국명/영명, 학명을 입력하여 KACC가 보유한 해당 기주에서 분리한 미생물을 찾을 수 있습니다. <br/>
+					〇 1차로 제시된 학명을 클릭하면 해당학명의 KACC가 보유한 균주를 볼 수 있습니다. <br/>
+					〇 Source에서 원하는 기주명을 찾으면 해당기주에서 분리한 학명의 균주를 찾을 수 있습니다.
+				</h5>
+				<h4>2. 학명 검색 </h4>
+				<h5>
+					〇 속명 또는 종명을 입력하여 KACC가 보유한 미생물을 확인할 수 있으며 필요한 경우에는 절차에 따라 해당 미생물의 분양을 신청할 수 있습니다.</h5>
+			</div>
+
+			<div class="gBox" id="plantSch4" style = "display:none">
+				<h3>한반도의 생물다양성</h3>
+				<div class="h3Info">
+					※ 기주식물이나 병원체의 국명, 영명, 학명을 입력하여 해당 생물의 설명과 이미지를 검색할 수 있습니다.<br/>
+					※ 국립생물자원관의 한반도의 생물다양성에 대한 검색 결과를 보여줍니다.  더 자세한 내용은 한반도의 생물다양성(<a href="https://species.nibr.go.kr/index.do" target = blank style="color:blue">https://species.nibr.go.kr/index.do</a>)을 직접 방문하여 주시기 바랍니다. 
+				</div>
+			</div>
+			
+			<!-- 하단배너 --->
+			<!-- <div class="bnrBox">
+				<a href="JavaScript:fncSelChg('01')" >한국식물병명목록</a>
+				<a href="JavaScript:fncSelChg('02')">국가농작물병해충관리시스템</a>
+				<a href="JavaScript:fncSelChg('03')">농업미생물은행(KACC)</a>
+				<a href="JavaScript:fncSelChg('04')">한반도의 생물다양성</a>
+			</div> -->
+    	</div>
+    </div>
+
+	<!-- Bottom ----------------------------------->
+	<div id="bottomBox">
+		<div> <a href="http://www.naas.go.kr/" target="_blank"><img src="/pm_ze/images/img_logo1.png" alt="국립농업과학원"/></a>
+			<div>National Institute of Agricultural Sciences, All rights reserved.<br/>
+			166, Nongsaengmyeong-ro, Iseo-myeon, Wanju-gun, Jeonbuk-do 55365, Republic of Korea</div>
+		</div>
+		<div> <a href="http://www.kspp.org/" target="_blank"><img src="/pm_ze/images/img_logo2.png" alt="한국식물병리학회"/></a>
+			<div>The Korea Society of Plant Pathology. All Rights Reserved<br/>
+				604(New Bldg.), 22, Teheran-ro 7-gil, Gangnam-gu, Seoul, 06130, Republic of Korea</div>
+		</div>
+	</div>
+	
+	
+	<div class="popup_mask"></div>
+	<div class="popupDiv" style="display:none; overflow: hidden;">
+		<a href="javascript:void(0)" class="closeBtn" onclick="javascript:fnClosePop(); return false;">Close</a>
+		<div class="popupCont">
+			<div id="wrap"></div>
+		</div>
+		<!-- <div style="text-align: right;">
+			<a href="javascript:fnImgUp();" ><img src="/pm_z/images/ico_zoomin.png" alt="확대"/></a>
+			<a href="javascript:fnImgDown();"><img src="/pm_z/images/ico_zoomout.png" alt="축소"/></a>
+		</div> -->
+		<div style="text-align: right;">
+			<p>※ 다운로드 버튼을 클릭하시면 원본 파일을 다운 받으실 수 있습니다.&nbsp;&nbsp;&nbsp;&nbsp;
+				<a id="imgDown" class="btnBlack">다운로드</a>
+			</p>
+		</div>		
+	
+		<table style="width:100%">
+			<caption>popup</caption>
+			<tbody>
+				<tr>
+					<th scope="row" style="text-align: left;">Title</th>
+					<td id="popupSj"></td>
+					<td style="text-align:right;"> <img src="/pm_z/images/img_opentype01.jpg" alt="공공누리 1유형"/></td>
+				</tr>
+				
+				<!-- 
+				<tr>
+					<th scope="row">Symptoms/Pathogen</th>
+					<td id="popupSe"></td>
+				</tr>
+ 				-->
+ 				
+				<tr id="placeArea">
+					<th scope="row" style="text-align: left;">Place (date)</th>
+					<td id="popupDate"></td>
+				</tr>
+
+				<tr>
+					<th scope="row" style="text-align: left;">Author</th>
+					<td id="popupAuthor"></td>
+				</tr>
+				<tr id="rmArea">
+					<th scope="row" style="text-align: left;">Remark</th>
+					<td id="popupRm"></td>
+				</tr>
+			</tbody>
+		</table>
+		
+	</div>
+</div>
+</form>
+<iframe id="exceldown" name="exceldown" title="엑셀다운" src="javascript:void(0);" width="0" height="0" frameborder="0" marginheight="0" marginwidth="0"></iframe>
+</body>
+</html>

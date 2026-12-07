@@ -1,0 +1,330 @@
+
+
+
+
+
+
+
+
+
+
+
+<!doctype html>
+<html lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>한국식물병명목록</title>
+<link href="/pm_z/css/common.css" rel="stylesheet" type="text/css" />
+<script src="/pm_z/css/jquery-1.6.2.min.js"></script>
+<script type="text/javascript" src="/pm_z/css/common.js"></script>
+
+<!-- AceCounter Log Gathering Script V.8.0.2019080601 -->
+<script language='javascript'>
+	var _AceGID=(function(){var Inf=['gtp10.acecounter.com','8080','AH3A45531189969','AW','0','NaPm,Ncisy','ALL','0']; var _CI=(!_AceGID)?[]:_AceGID.val;var _N=0;var _T=new Image(0,0);if(_CI.join('.').indexOf(Inf[3])<0){ _T.src ="https://"+Inf[0]+'/?cookie'; _CI.push(Inf);  _N=_CI.length; } return {o: _N,val:_CI}; })();
+	var _AceCounter=(function(){var G=_AceGID;var _sc=document.createElement('script');var _sm=document.getElementsByTagName('script')[0];if(G.o!=0){var _A=G.val[G.o-1];var _G=(_A[0]).substr(0,_A[0].indexOf('.'));var _C=(_A[7]!='0')?(_A[2]):_A[3];var _U=(_A[5]).replace(/\,/g,'_');_sc.src='https:'+'//cr.acecounter.com/Web/AceCounter_'+_C+'.js?gc='+_A[2]+'&py='+_A[4]+'&gd='+_G+'&gp='+_A[1]+'&up='+_U+'&rd='+(new Date().getTime());_sm.parentNode.insertBefore(_sc,_sm);return _sc.src;}})();
+</script>
+<!-- AceCounter Log Gathering Script End -->
+
+</head>
+
+<body>
+<div id="container">
+<!--Top Form --------------------->
+
+
+
+<link href="/anyid/css/app.css" rel="stylesheet">
+<script type="text/javascript" src="/anyid/js/manifest.js"></script>
+<script type="text/javascript" src="/anyid/js/vendor.js"></script>
+<script type="text/javascript" src="/anyid/js/app.js"></script>
+
+
+
+
+	<script>
+		var anyidAdaptor = anyidAdaptor || {};
+		
+		/*이용기관 수정 영역 Start*/
+		anyidAdaptor.orgLogin = function(data){
+			//정부 통합인증SDK_연계가이드 4.4.1.3 이용기관 로그인(토글 off) 참조
+			//제공되는 라이브러리 메소드로 인증데이터 decrypt 이후 자체 로그인 로직 개발
+			return false;
+		}
+		/*이용기관 수정 영역 End*/
+		
+		
+		/*이용기관 문구수정 영역 Start*/
+		anyidAdaptor.JoinConfirm = function(portalJoinUri, memberData){
+			if(!confirm('Any-ID 사용자등록 하시겠습니까?')) {
+				anyidAdaptor.orgLogin(anyidAdaptor.certData);
+				return;
+			}else{
+				anyidAdaptor.receiveAnyIdJoin(portalJoinUri, memberData);
+			}
+		}
+		/*이용기관 문구수정 영역 End*/
+		
+		anyidAdaptor.portalJoinUri = "null";
+		anyidAdaptor.certData = null;
+		anyidAdaptor.ssoByPass = "0";
+		anyidAdaptor.niRegYn = "null";
+		anyidAdaptor.agencyContextPath = "";
+		
+		anyidAdaptor.success = function(data){
+			if(anyidAdaptor.ssoByPass != 0 || !data.useSso) {
+				anyidAdaptor.orgLogin(data);
+			} else {
+				anyidAdaptor.certData = data;
+				anyidAdaptor.userCheck();
+			}  
+		}
+		
+		anyidAdaptor.userCheck = function(){
+			var xhr = new XMLHttpRequest();
+			xhr.open("POST", anyidAdaptor.agencyContextPath + "/oidc/userCheck", true);
+			xhr.setRequestHeader("Content-Type", "application/x-www-form-urlencoded");
+
+			xhr.onreadystatechange = function() {
+				if (xhr.readyState === 4 && xhr.status === 200) {
+					var response = JSON.parse(xhr.responseText);
+					if (response.success) {
+						anyidAdaptor.ssoLogin();
+					} else {
+						setTimeout(function() {
+							anyidAdaptor.receiveAnyIdJoin(response.uri, response.data);
+						}, 100);  
+					}
+				}
+			};
+
+			let jsonObject = new Object();
+			jsonObject.txId = anyidAdaptor.certData.txId;
+			jsonObject.ssob = anyidAdaptor.certData.ssob;
+			jsonObject.userSeCd = anyidAdaptor.certData.userSeCd;
+			
+			let jsonStr = JSON.stringify(jsonObject);
+			let encodedString = btoa(jsonStr);
+			
+			var data = "data=" + encodedString + "&txId=" + anyidAdaptor.certData.txId;
+			xhr.send(data);
+			
+		}
+
+		//anyid가입
+		anyidAdaptor.receiveAnyIdJoin = function(portalJoinUri, memberData){
+			var url = portalJoinUri+encodeURIComponent(memberData);
+			anyidAdaptor.popup(url,"openAnyIdRegistUserIdv",700,740);
+
+			window.addEventListener("message", function(event) {
+				var result;
+				try {
+					result = JSON.parse(event.data);
+				} catch (error) {
+					console.error("Received message is not valid JSON:", error);
+					return;
+				}
+				if(!result.funcName || (result.funcName !== "trmsAgreComplete" && result.funcName !== "registUserComplete")) {
+					return;
+				}
+				if(result.status === "success") {
+					if(result.trmsAgreYn == "Y"){
+						anyidAdaptor.ssoLogin();
+					}else{
+						anyidAdaptor.orgLogin(anyidAdaptor.certData);
+					}
+				}else{
+					anyidAdaptor.orgLogin(anyidAdaptor.certData);
+				}
+			}, false);
+		}
+
+		// 팝업 호출
+		anyidAdaptor.popup = function(url, name, width, height){
+			let left = (screen.width) ? (screen.width-width)/2 : 0;
+			let top = (screen.height) ? (screen.height-height)/2 : 0;
+			let popup=window.open(url, name ,"resizable=yes,toolbar=no,scrollbars=yes,location=no,top="+top+"px,left="+left+"px,width="+width+"px,height="+height+"px");
+			if(popup){
+				popup.focus();
+			}
+		}
+
+		anyidAdaptor.ssoLogin = function(){
+			let jsonObject = new Object();
+			jsonObject.txId = anyidAdaptor.certData.txId;
+			jsonObject.ssob = anyidAdaptor.certData.ssob;
+			jsonObject.userSeCd = anyidAdaptor.certData.userSeCd;
+			jsonObject.afData = anyidAdaptor.certData.afData;
+			let jsonStr = JSON.stringify(jsonObject);
+			
+			let encodedString = btoa(jsonStr);
+			var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/ssoLogin";
+			var urlWithParams = baseUrl + "?data=" + encodedString;
+			window.location.href = urlWithParams;
+			
+		}
+		
+		anyidAdaptor.ssoLoginPageSub = function(baseUrl, endPoint, acrValues){
+			var subUrl = "";
+			
+			if (endPoint && endPoint.trim() !== "") {
+				subUrl = "?endPoint=" + encodeURIComponent(endPoint);
+			}
+			
+			if (!acrValues && acrValues.trim() == "") {
+				acrValues = "3";
+			}
+			
+			if (acrValues && acrValues.trim() !== "") {
+				if(subUrl == ""){
+					subUrl = "?";
+				}else{
+					subUrl = subUrl + "&";
+				}
+				subUrl = subUrl + "acrValues=" + acrValues;
+			}
+			/*var anyidForm = document.loginForm;
+			
+			anyidForm.referer.value = endPoint;
+			anyidForm.action = baseUrl + subUrl;
+			anyidForm.method = "GET";
+			anyidForm.target = "_self";
+			anyidForm.submit();*/
+			window.location.replace(baseUrl+subUrl);
+		}
+		
+		/**/
+		anyidAdaptor.ssoLogout = function(endPoint) {
+			endPoint = typeof endPoint !== 'undefined' ? endPoint : "/";
+			var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/ssoLogout";
+			baseUrl = baseUrl + "?endPoint=" + encodeURIComponent(endPoint);
+			window.location.replace(baseUrl);
+		}
+		/**/
+		anyidAdaptor.reAuthLevel = function(endPoint, acrValues){
+			endPoint = typeof endPoint !== 'undefined' ? endPoint : "/";
+			var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/reAuthLevel";
+			anyidAdaptor.ssoLoginPageSub(baseUrl, endPoint, acrValues);
+
+		}
+		/**/
+		anyidAdaptor.ssoLoginPage = function(endPoint, acrValues){
+			endPoint = typeof endPoint !== 'undefined' ? endPoint : "/";
+			var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/auth";
+			anyidAdaptor.ssoLoginPageSub(baseUrl, endPoint, acrValues);
+		}
+		
+		/**/
+		anyidAdaptor.ssoSvcToSvc = function(url, endPoint){
+			var baseUrl = url + "/oidc/svcToSvc?endPoint=" + encodeURIComponent(endPoint);
+			window.open(baseUrl, "_blank");
+		}
+
+
+	</script>
+
+
+
+
+<script type="text/javascript">
+
+	/* 로그인 */
+	function goLoginFormUrl(){
+		var restUrl = location.pathname + location.search + location.hash;
+		
+		anyidAdaptor.ssoLoginPage(restUrl, '');
+		/* var frm = document.loginForm;
+		frm.referer.value = document.location.href;
+		frm.action="/login.do";
+		frm.submit(); */
+	}
+	
+	function goLogout(){
+		var frm = document.loginForm;
+		
+		frm.target = "_self";
+		frm.method = "POST";
+		frm.action = "/logOut_proc.do";
+		frm.submit();
+	}	
+</script>
+    
+	<form id="loginForm" name="loginForm" method="post" action="/login.do">
+		<input type="hidden" name="referer" value="" />
+		
+	</form>
+<div id="topBox">
+	<div class="topLogo1"><a href="kplantdisease.do">한국식물병명목록</a></div>
+	
+	<!-- <div class="topLogo2"></div> -->
+	<ul class="topLogo3">
+		<!-- <li class="login"><a href="login.do">로그인</a></li> -->
+		
+			<li class="login"><a href="javascript:void()" onclick="goLoginFormUrl()">로그인</a></li>
+			<li class="lang"><a href="english/kplantdisease.do" target="_blank" title="새창">ENG</a></li>
+		
+	</ul>
+</div>
+
+
+
+<!--left Form --------------------->
+
+
+<!--left Form --------------------->
+	
+	
+	
+	<div id="leftBox">
+		<ul class="menuBox">
+			<li ><a href="plntDissInfo.do">한국식물병명목록 소개</a></li>
+			<li ><a href="plntDissInfoMain.do">식물병 검색</a></li>
+			<li ><a href="recentPlntDissInfoList.do">최근식물병명</a></li>
+			<li ><a href="onlineDlbrtInfoList.do">병명목록의견수렴</a></li>
+			<li class="menuSub "><a href="onlineDlbrtInfoList.do">병명 추가</a></li>
+			<li class="menuSub "><a href="emplyrOpinionInfoList.do">병명 수정과 기타 제안 사항 </a></li>
+			<li class="menuSub "><a href="emplyrLbryInfoList.do">병명목록 문서고 </a></li>
+			<li ><a href="plantDissImgInfoList.do">식물병 사진등록</a></li>
+			<li ><a href="dissNmOpinionInfoList.do">식물병 용어 제안</a></li>
+			<li ><a href="plantSiteList.do">참고 DB</a></li>
+		</ul>
+	</div>
+	
+<div id="conBox" class="mainBg">
+	<div class="conBox">
+		<div class="topBgMain">
+			<h2>
+				<strong>한국식물병명목록</strong><br>
+				<strong style="font-size: 25px;">6.3판(2025)</strong>
+			</h2>
+		</div>
+		<p class="txtMain" style="text-align: justify;">
+			<img src="/pm_z/images/img_main_new01.JPG" class="txtMainImg" alt="병명목록책자" style="border: 1px solid #000;"/>
+			<strong>온라인  한국식물병명목록</strong>은 우리나라 식물에 발생하는 모든 병에 대한 <strong>식물명, 병명, 병원균명과 관련문헌</strong>을 제공합니다. 추가로 해당 병의 병징 사진과 병원체 현미경· 배양체 사진도 제공하고자 합니다.<br>
+			<br>
+			<strong>(사)한국식물병리학회 식물병명심의위원회</strong>에서 정보를 관리하고 <strong>농촌진흥청 국립농업과학원</strong>에서 관련 시스템을 제공합니다.<br>
+			<br>
+			본 온라인 한국식물병명목록은 '한국식물병명목록 6.3판(2025)'을 반영하고 있습니다. 6.3판에는 1,444 분류군의 기주와 여기에 발병하는 6,859개의 병명이 수록되어 있습니다. <br>
+			<br>
+			<strong>온라인 한국식물병명목록</strong>은 매년 보완됩니다. 새로이 보고되는 병을  <strong>병명심의위원회</strong>가 수집하고 검토한 후에 추가합니다. 아울러 본 웹사이트의 '병명목록의견수렴' 게시판에 게재된 의견도 병명심의위원회가 검토하고 추가합니다. <br>
+			아무쪼록 여러분들의 많은 활용과 아울러 식물병 사진등록과 병명목록 추가·수정 등의 적극적인 참여를 바랍니다.
+		</p>
+
+	</div>
+</div>
+
+<!-- Bottom ----------------------------------->
+	<div id="bottomBox">
+		<div> <a href="http://www.naas.go.kr/" target="_blank"><img src="/pm_z/images/img_logo1.png" alt="국립농업과학원"/></a>
+			<div>National Institute of Agricultural Sciences, All rights reserved.<br>
+			55365 전북특별자치도 완주군 이서면 농생명로 166</div>
+		</div>
+		<div> <a href="http://www.kspp.org/" target="_blank"><img src="/pm_z/images/img_logo2.png" alt="한국식물병리학회"/></a>
+			<div>The Korea Society of Plant Pathology. All Rights Reserved<br>
+				06130 서울시 강남구 테헤란로 7길 22 한국과학기술회관 신관 904호</div>
+		</div>
+	</div>
+</div>
+
+</body>
+</html>
