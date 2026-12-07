@@ -415,7 +415,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -678,7 +678,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -940,7 +940,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -1190,7 +1190,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -1376,7 +1376,7 @@
    ],
    "crop_group": "특용",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -1524,7 +1524,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -1708,7 +1708,7 @@
    ],
    "crop_group": "화훼",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -2941,7 +2941,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -3124,7 +3124,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -3640,7 +3640,7 @@
    ],
    "crop_group": "화훼",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -3900,7 +3900,7 @@
    ],
    "crop_group": "특용",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -3972,7 +3972,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -4366,7 +4366,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -4402,7 +4402,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -5677,7 +5677,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -6670,7 +6670,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -6956,7 +6956,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -7090,7 +7090,7 @@
    ],
    "crop_group": "과수",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -8014,7 +8014,7 @@
    ],
    "crop_group": "채소",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -8198,7 +8198,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -8712,7 +8712,7 @@
    ],
    "crop_group": "식량",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -9186,7 +9186,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -10011,7 +10011,7 @@
    ],
    "crop_group": "채소",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -11074,7 +11074,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -11110,7 +11110,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -11249,7 +11249,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -11427,7 +11427,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -11604,7 +11604,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -12952,7 +12952,7 @@
    ],
    "crop_group": "채소",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -13058,7 +13058,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -13616,7 +13616,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -13877,7 +13877,7 @@
    ],
    "crop_group": "과수",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -14132,7 +14132,7 @@
    "hosts": [],
    "crop_group": "식량",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -15255,7 +15255,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -15323,7 +15323,7 @@
    "hosts": [],
    "crop_group": "식량",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -15615,7 +15615,7 @@
    ],
    "crop_group": "화훼",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -15864,7 +15864,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -16255,7 +16255,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -16466,7 +16466,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -17136,7 +17136,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -17924,7 +17924,7 @@
    ],
    "crop_group": "과수",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -18252,7 +18252,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -18493,7 +18493,7 @@
    ],
    "crop_group": "채소",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -18633,7 +18633,7 @@
    "hosts": [],
    "crop_group": "식량",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -18671,7 +18671,7 @@
    "hosts": [],
    "crop_group": "식량",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -18709,7 +18709,7 @@
    "hosts": [],
    "crop_group": "식량",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -18813,7 +18813,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -18849,7 +18849,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -19178,7 +19178,7 @@
    "hosts": [],
    "crop_group": "식량",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -19466,7 +19466,7 @@
    ],
    "crop_group": "화훼",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -19763,7 +19763,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -19950,7 +19950,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -20022,7 +20022,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -20209,7 +20209,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -20320,7 +20320,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -20358,7 +20358,7 @@
    ],
    "crop_group": "채소",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -20829,7 +20829,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -22499,7 +22499,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -23091,7 +23091,7 @@
    "hosts": [],
    "crop_group": "식량",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -23235,7 +23235,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -23271,7 +23271,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -24267,7 +24267,7 @@
    ],
    "crop_group": "식량",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -24905,7 +24905,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -25168,7 +25168,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -25755,7 +25755,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -25997,7 +25997,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -26105,7 +26105,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -26286,7 +26286,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -26322,7 +26322,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -26586,7 +26586,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -27736,7 +27736,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -27914,7 +27914,7 @@
    ],
    "crop_group": "채소",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -27950,7 +27950,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -28518,7 +28518,7 @@
    "hosts": [],
    "crop_group": "식량",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -29036,7 +29036,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -29998,7 +29998,7 @@
    ],
    "crop_group": "특용",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -31615,7 +31615,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -32503,7 +32503,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -32919,7 +32919,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -33465,7 +33465,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -33535,7 +33535,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -33639,7 +33639,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -33673,7 +33673,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -33777,7 +33777,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -34124,7 +34124,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -34301,7 +34301,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -34448,7 +34448,7 @@
    ],
    "crop_group": "과수",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -34895,7 +34895,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -35182,7 +35182,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -36093,7 +36093,7 @@
    ],
    "crop_group": "과수",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -36301,7 +36301,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -36377,7 +36377,7 @@
    ],
    "crop_group": "채소",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -36634,7 +36634,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -36747,7 +36747,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -36815,7 +36815,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -36957,7 +36957,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -37067,7 +37067,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -37137,7 +37137,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -37173,7 +37173,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -37243,7 +37243,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -37315,7 +37315,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
