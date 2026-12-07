@@ -80,3 +80,42 @@ def build_records(rows, edition, fetched):
     synonyms = {k: v for k, v in synonyms.items() if k not in pathogens}
     return {"edition": edition, "fetched": fetched,
             "pathogens": dict(sorted(pathogens.items())), "synonyms": dict(sorted(synonyms.items()))}
+
+
+class KrIndex:
+    """수집 문헌의 병원체·기주를 국내 기록과 대조한다.
+
+    verified: 국내 미기록이더라도 학명이 확인된(GBIF accepted name 등) 정규화 이름 집합.
+    이 집합에 없으면 '미기록(확인 필요)'으로 둔다.
+    """
+
+    def __init__(self, records, verified=None):
+        self.pathogens = records["pathogens"]
+        self.synonyms = records["synonyms"]
+        self.edition = records.get("edition")
+        self.fetched = records.get("fetched")
+        self.verified = set(verified or ())
+
+    def resolve(self, name):
+        n = normalize_name(name)
+        if n in self.pathogens:
+            return n
+        return self.synonyms.get(n)
+
+    def judge(self, pathogens, hosts):
+        names = [normalize_name(p) for p in pathogens]
+        species = [n for n in names if len(n.split()) >= 2 and not n.endswith((" sp.", " spp."))]
+        if not species:
+            return "undetermined"
+        host_set = {normalize_name(h) for h in hosts if len(h.split()) >= 2}
+        found = [self.resolve(n) for n in species]
+        recorded = [f for f in found if f]
+        if recorded:
+            if host_set and not any(host_set & set(self.pathogens[f]["hosts"]) for f in recorded):
+                return "host_unrecorded"
+            if all(self.pathogens[f]["eradicated"] for f in recorded):
+                return "recorded_eradicated"
+            return "recorded"
+        if any(n in self.verified for n in species):
+            return "pathogen_unrecorded"
+        return "pathogen_unrecorded_unverified"

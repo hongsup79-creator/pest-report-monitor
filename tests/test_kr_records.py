@@ -51,3 +51,49 @@ def test_real_records_sanity():
     assert len(r["pathogens"]) >= 2000
     assert "pyricularia oryzae" in r["pathogens"]
     assert "fusarium fujikuroi" in r["pathogens"]
+
+
+# ---------------- 판정 (KrIndex) ----------------
+from kr_records import KrIndex  # noqa: E402
+
+IDX = KrIndex(REC)
+
+
+def test_recorded_via_synonym():
+    assert IDX.judge(["Magnaporthe oryzae"], ["Oryza sativa"]) == "recorded"
+
+
+def test_genus_only_undetermined():
+    assert IDX.judge(["Fusarium spp."], ["Oryza sativa"]) == "undetermined"
+    assert IDX.judge([], []) == "undetermined"
+
+
+def test_host_unrecorded():
+    assert IDX.judge(["Pyricularia oryzae"], ["Triticum aestivum"]) == "host_unrecorded"
+
+
+def test_no_host_no_host_judgement():
+    assert IDX.judge(["Pyricularia oryzae"], []) == "recorded"
+
+
+def test_unrecorded_unverified():
+    assert IDX.judge(["Xanthomonas fakeus"], []) == "pathogen_unrecorded_unverified"
+
+
+def test_unrecorded_verified_by_accepted_name():
+    idx = KrIndex(REC, verified={"xanthomonas fakeus"})
+    assert idx.judge(["Xanthomonas fakeus"], []) == "pathogen_unrecorded"
+
+
+def test_eradicated():
+    assert IDX.judge(["Passiflora latent virus"], ["Diospyros kaki"]) == "recorded_eradicated"
+
+
+def test_virus_case_insensitive():
+    assert IDX.judge(["Passiflora Latent Virus"], []) == "recorded_eradicated"
+
+
+@pytest.mark.skipif(not REAL.exists(), reason="병명목록 미수집")
+def test_real_judgements():
+    idx = KrIndex(json.loads(REAL.read_text(encoding="utf-8")))
+    assert idx.judge(["Fusarium fujikuroi"], ["Oryza sativa"]) == "recorded"
