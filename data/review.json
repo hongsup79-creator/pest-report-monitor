@@ -780,6 +780,11 @@
    "title": "First Report of Talaromyces wortmannii Causing Peach Fruit Rot at Postharvest Stage in China"
   },
   {
+   "date": "2026-06-01",
+   "journal": "Plant Disease",
+   "title": "First Report of Sphingobacterium siyangense Causing Bacterial Rot Disease on Cultivated Auricularia fibrillifera in China"
+  },
+  {
    "date": "2026-09-01",
    "journal": "Plant Disease",
    "title": "Occurrence and Regional Distribution of Melon Viruses in Xinjiang Uygur Autonomous Region, China"
@@ -835,6 +840,11 @@
    "title": "Diaporthe Species Associated with Postharvest Fruit Rot of Kiwifruit in Anhui Province, China"
   },
   {
+   "date": "2026-09-01",
+   "journal": "Plant Disease",
+   "title": "First Report of Acetobacter sp. Causing Blisters Disease in Auricularia cornea in China"
+  },
+  {
    "date": "2026-11-01",
    "journal": "Plant Disease",
    "title": "Biocontrol of Wheat Blast by Seed-Associated Bacillus Strains: Three-Year Field Evaluation and Comparison with Chemical Fungicide for Disease Control and Yield Optimization"
@@ -868,6 +878,11 @@
    "date": "2026-09-01",
    "journal": "Plant Disease",
    "title": "First Report of Ceratobasidium sp. Associated with Vascular Streak Dieback Infecting Native Plants in an Urban Forested Park in Virginia"
+  },
+  {
+   "date": "2026-09-01",
+   "journal": "Plant Disease",
+   "title": "First Report of Stemonitis sp. Causing Rot Disease of Cultivated Phallus indusiatus in China"
   },
   {
    "date": "2026-09-01",
@@ -1372,6 +1387,11 @@
   {
    "date": "2026-01-01",
    "journal": "Plant Health Progress",
+   "title": "Evaluation of Seed, In-Furrow, and Soil Treatments for the Management of Powdery Scab ( Spongospora subterranea f. sp. subterranea ) of Potato in New Brunswick, Canada"
+  },
+  {
+   "date": "2026-01-01",
+   "journal": "Plant Health Progress",
    "title": "Efficacy of Cotton Fungicide Seed Treatments for Seedling Disease Management in Alabama, 2025"
   },
   {
@@ -1542,19 +1562,11 @@
  ],
  "unverified": [
   {
-   "date": "2026-03-01",
-   "journal": "Plant Disease",
-   "title": "First Report of Hydrangea Ringspot Virus Infecting Hydrangea macrophylla in China",
-   "pathogens": [
-    "Hydrangea Ringspot Virus"
-   ]
-  },
-  {
    "date": "2025-12-01",
    "journal": "Plant Disease",
    "title": "Occurrence and Molecular and Biological Characteristics of Apple Rubbery Wood Virus 2 in Some Apple-Producing Areas of Northern China",
    "pathogens": [
-    "Apple Rubbery Wood Virus"
+    "Apple Rubbery Wood Virus 2"
    ]
   },
   {
@@ -1563,14 +1575,6 @@
    "title": "First Report of Tomato Zonate Spot Virus Infecting Tobacco in Guizhou Province, China",
    "pathogens": [
     "Tomato Zonate Spot Virus"
-   ]
-  },
-  {
-   "date": "2026-03-01",
-   "journal": "Plant Disease",
-   "title": "First Report of Prunus Necrotic Ringspot Virus in Stone Fruit Trees in Azerbaijan",
-   "pathogens": [
-    "Prunus Necrotic Ringspot Virus"
    ]
   },
   {
@@ -1592,14 +1596,6 @@
   {
    "date": "2026-04-01",
    "journal": "Plant Disease",
-   "title": "First Report of Tomato Yellow Leaf Curl Virus Infecting Tomato Plants in Brazil",
-   "pathogens": [
-    "Tomato Yellow Leaf Curl Virus"
-   ]
-  },
-  {
-   "date": "2026-04-01",
-   "journal": "Plant Disease",
    "title": "First Report of Leaf Spot Caused by Nigrospora coryli on Tobacco in China",
    "pathogens": [
     "Nigrospora coryli"
@@ -1610,7 +1606,7 @@
    "journal": "Plant Disease",
    "title": "First Report of Phlox Virus M in Lavender in Spain",
    "pathogens": [
-    "Phlox Virus"
+    "Phlox Virus M"
    ]
   },
   {
@@ -1631,52 +1627,11 @@
    ]
   },
   {
-   "date": "2026-02-02",
-   "journal": "Plant Disease",
-   "title": "Characterizing Aerial Dispersal of Xanthomonas hortorum pv. carotae in Central Oregon Carrot Seed Production Systems During Harvest",
-   "pathogens": [
-    "Xanthomonas hortorum"
-   ]
-  },
-  {
-   "date": "2026-05-01",
-   "journal": "Plant Disease",
-   "title": "First Report of the Resistance Breaking (RB) Strains of Tomato Spotted Wilt Virus (TSWV) Infecting Tomatoes with the Sw -5b Resistance Gene in Alabama",
-   "pathogens": [
-    "Tomato Spotted Wilt Virus"
-   ]
-  },
-  {
    "date": "2026-04-01",
    "journal": "Plant Disease",
    "title": "First Report of Bidens Mottle Virus Infecting the Medicinal Plant Panax notoginseng in China",
    "pathogens": [
     "Bidens Mottle Virus"
-   ]
-  },
-  {
-   "date": "2026-05-01",
-   "journal": "Plant Disease",
-   "title": "First Report of Apple Stem Grooving Virus Infecting Acalypha australis in China",
-   "pathogens": [
-    "Apple Stem Grooving Virus"
-   ]
-  },
-  {
-   "date": "2026-09-01",
-   "journal": "Plant Disease",
-   "title": "Occurrence of Major Grapevine Viruses in Oklahoma and Genetic Diversity Assessment of Field Isolates of Grapevine Leafroll-Associated Virus 3 and Grapevine Red Blotch Virus",
-   "pathogens": [
-    "Grapevine Leafroll-Associated Virus",
-    "Grapevine Red Blotch Virus"
-   ]
-  },
-  {
-   "date": "2026-05-01",
-   "journal": "Plant Disease",
-   "title": "First Report of Alfalfa Mosaic Virus ( Alfamovirus AMV) in Alfalfa ( Medicago sativa ) in Yunnan, China",
-   "pathogens": [
-    "Alfalfa Mosaic Virus"
    ]
   },
   {
@@ -1714,15 +1669,6 @@
   {
    "date": "2026-06-01",
    "journal": "Plant Disease",
-   "title": "First Report of Grapevine Rupestris Vein Feathering Virus and Grapevine Tymo-like Virus in Oregon Wine Grapes",
-   "pathogens": [
-    "Grapevine Rupestris Vein Feathering Virus",
-    "Grapevine Tymo-like Virus"
-   ]
-  },
-  {
-   "date": "2026-06-01",
-   "journal": "Plant Disease",
    "title": "Report on Rice Yellowing Syndrome Caused by Coinfection of Rice Grassy Stunt Virus and Rice Ragged Stunt Virus in Oryza sativa in the Philippines",
    "pathogens": [
     "Rice Grassy Stunt Virus",
@@ -1738,35 +1684,11 @@
    ]
   },
   {
-   "date": "2026-03-01",
-   "journal": "Plant Disease",
-   "title": "First Report of Sweet Potato Latent Virus Infecting Ipomoea purpurea in Henan Province in China",
-   "pathogens": [
-    "Sweet Potato Latent Virus"
-   ]
-  },
-  {
-   "date": "2026-06-01",
-   "journal": "Plant Disease",
-   "title": "First Report of Hydrangea Chlorotic Mottle Virus Infecting Hydrangea macrophylla in China",
-   "pathogens": [
-    "Hydrangea Chlorotic Mottle Virus"
-   ]
-  },
-  {
    "date": "2026-07-23",
    "journal": "Plant Disease",
    "title": "First Report of Tomato Brown Rugose Fruit Virus (ToBRFV) Infecting Commelina communis in China",
    "pathogens": [
     "Tomato Brown Rugose Fruit Virus"
-   ]
-  },
-  {
-   "date": "2026-04-01",
-   "journal": "Plant Disease",
-   "title": "First Report of Cucumber Green Mottle Mosaic Virus (CGMMV) Infecting Cucumber in Mexico",
-   "pathogens": [
-    "Cucumber Green Mottle Mosaic Virus"
    ]
   },
   {
@@ -1787,14 +1709,6 @@
    ]
   },
   {
-   "date": "2026-07-23",
-   "journal": "Plant Disease",
-   "title": "First Report of Natural Infection of Potato Virus M on Tobacco ( Nicotiana tabacum ) in China",
-   "pathogens": [
-    "Potato Virus"
-   ]
-  },
-  {
    "date": "2026-05-01",
    "journal": "Plant Disease",
    "title": "First Report of 16SrΧΙΙ-P Related Phytoplasma in Asparagus ( Asparagus officinalis ) and Rhubarb ( Rheum rhabarbarum ) in Germany",
@@ -1811,28 +1725,11 @@
    ]
   },
   {
-   "date": "2026-10-01",
-   "journal": "Plant Disease",
-   "title": "Characterization of Spartina Mottle Virus (SpMV) and Barley Yellow Striate Mosaic Virus (BYSMV) Infecting Green Foxtail ( Setaria viridis ) in France",
-   "pathogens": [
-    "Spartina Mottle Virus",
-    "Barley Yellow Striate Mosaic Virus"
-   ]
-  },
-  {
    "date": "2026-07-23",
    "journal": "Plant Disease",
    "title": "First Report of Tomato Leaf Curl Laos Virus Causing Leaf Curl Disease in Tomato in Vietnam",
    "pathogens": [
     "Tomato Leaf Curl Laos Virus"
-   ]
-  },
-  {
-   "date": "2026-07-23",
-   "journal": "Plant Disease",
-   "title": "First Report of Cactus Virus X Infecting Selenicereus polyrhizus in Argentina",
-   "pathogens": [
-    "Cactus Virus"
    ]
   },
   {
@@ -1874,23 +1771,6 @@
    "title": "First Report of Panicle Rot on Rice ( Oryza sativa ) Caused by Cladosporium pruni-salicina in China",
    "pathogens": [
     "Cladosporium pruni-salicina"
-   ]
-  },
-  {
-   "date": "2026-09-01",
-   "journal": "Plant Disease",
-   "title": "First Report of Tomato Yellow Leaf Curl Virus Infecting Sweet Pepper in Taiwan",
-   "pathogens": [
-    "Tomato Yellow Leaf Curl Virus"
-   ]
-  },
-  {
-   "date": "2026-09-01",
-   "journal": "Plant Disease",
-   "title": "First Report of Zygocactus Virus X ( Potexvirus eczygocacti ) and Pitaya Virus X ( Potexvirus ecspitayae ) Infecting Dragon Fruit ( Hylocereus spp.) in Spain",
-   "pathogens": [
-    "Zygocactus Virus",
-    "Pitaya Virus"
    ]
   },
   {
@@ -1970,14 +1850,6 @@
   {
    "date": "2026-12-01",
    "journal": "Plant Disease",
-   "title": "Biological Characterization of Citrus Viroid VII",
-   "pathogens": [
-    "Citrus Viroid"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "journal": "Plant Disease",
    "title": "Molecular Characterization, Construction of an Infectious Clone, and Evaluation of Banana Cultivar Susceptibility to Banana Bract Mosaic Virus from Taiwan",
    "pathogens": [
     "Banana Bract Mosaic Virus"
@@ -1994,33 +1866,9 @@
   {
    "date": "2026-10-01",
    "journal": "Plant Disease",
-   "title": "First Report of Hop Stunt Viroid ( Hostuviroid impedihumuli ) Infecting Mulberry Trees ( Morus alba ) in Slovakia",
-   "pathogens": [
-    "Hop Stunt Viroid"
-   ]
-  },
-  {
-   "date": "2026-10-01",
-   "journal": "Plant Disease",
    "title": "First Report of Apple Latent Spherical Virus Infecting Kiwifruit in China",
    "pathogens": [
     "Apple Latent Spherical Virus"
-   ]
-  },
-  {
-   "date": "2026-10-01",
-   "journal": "Plant Disease",
-   "title": "First Report of Grapevine Virus B in Muscadine Grape ( Muscadinia rotundifolia ) in Florida",
-   "pathogens": [
-    "Grapevine Virus"
-   ]
-  },
-  {
-   "date": "2026-11-01",
-   "journal": "Plant Disease",
-   "title": "First Report of Potato Virus S Andean Isolates Infecting Potato in Estonia",
-   "pathogens": [
-    "Potato Virus"
    ]
   },
   {
@@ -2080,14 +1928,6 @@
    ]
   },
   {
-   "date": "2026-09-22",
-   "journal": "Plant Disease",
-   "title": "Occurrence and sequence diversity of apple hammerhead viroid in major apple-producing regions of northern China",
-   "pathogens": [
-    "apple hammerhead viroid"
-   ]
-  },
-  {
    "date": "2026-10-01",
    "journal": "Plant Disease",
    "title": "First Report of Tomato Mottle Leaf Curl Virus Naturally Infecting Solanum melongena in Brazil",
@@ -2098,28 +1938,9 @@
   {
    "date": "2026-11-08",
    "journal": "Plant Disease",
-   "title": "First Report of Potato Mop-Top Virus on Potato ( Solanum tuberosum ) in Italy",
-   "pathogens": [
-    "Potato Mop-Top Virus"
-   ]
-  },
-  {
-   "date": "2026-11-08",
-   "journal": "Plant Disease",
    "title": "First Report of Cherry Virus T Infection in Common Fig ( Ficus carica )",
    "pathogens": [
-    "Cherry Virus"
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "journal": "Plant Disease",
-   "title": "First Report of Four Viruses Infecting Peony in Belgium: Cycas Necrotic Stunt Virus, Tobacco Rattle Virus, Peony Yellowing-Associated Virus 1, and Lychnis Mottle Virus",
-   "pathogens": [
-    "Cycas Necrotic Stunt Virus",
-    "Tobacco Rattle Virus",
-    "Peony Yellowing-Associated Virus",
-    "Lychnis Mottle Virus"
+    "Cherry Virus T"
    ]
   },
   {
@@ -2136,22 +1957,6 @@
    "title": "First detection and biological characterization of African eggplant mosaic virus, an aphid, transmissible potyvirus infecting tomato in Switzerland",
    "pathogens": [
     "African eggplant mosaic virus"
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "journal": "Plant Disease",
-   "title": "First Report of Apple Stem Pitting Virus in Pome Fruit Trees in Azerbaijan",
-   "pathogens": [
-    "Apple Stem Pitting Virus"
-   ]
-  },
-  {
-   "date": "2026-11-13",
-   "journal": "Plant Disease",
-   "title": "First Report of Bean Common Mosaic Virus Infecting Butterfly pea in Taiwan",
-   "pathogens": [
-    "Bean Common Mosaic Virus"
    ]
   },
   {
@@ -2176,15 +1981,6 @@
    "title": "First Report of Bidens Mottle Virus on Chenopodium formosanum Causing Systemic Chlorotic Lesion in Taiwan",
    "pathogens": [
     "Bidens Mottle Virus"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "journal": "Plant Disease",
-   "title": "Identification of the Ty -bearing resistance to tomato yellow leaf curl virus in north-central China and its breakdown by southern tomato virus infection",
-   "pathogens": [
-    "tomato yellow leaf curl virus",
-    "southern tomato virus"
    ]
   },
   {
@@ -2217,14 +2013,6 @@
    "title": "First Report of Strawberry Latent Ringspot Virus ( Stralarivirus fragariae ) Infecting Strawberry ( Fragaria × ananassa ) in Brazil",
    "pathogens": [
     "Strawberry Latent Ringspot Virus"
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "journal": "Plant Disease",
-   "title": "First Report of Cymbidium Mosaic Virus (CymMV) Infecting Tetrastigma hemsleyanum , a Traditional Medicinal Crop in China",
-   "pathogens": [
-    "Cymbidium Mosaic Virus"
    ]
   },
   {
@@ -2277,31 +2065,6 @@
    ]
   },
   {
-   "date": "2026-03-25",
-   "journal": "New Disease Reports",
-   "title": "First Report of Citrus Concave Gum‐associated Virus, Apple Luteovirus 1 and Apple Hammerhead Viroid on Malus in France",
-   "pathogens": [
-    "Citrus Concave Gum-associated Virus",
-    "Apple Hammerhead Viroid"
-   ]
-  },
-  {
-   "date": "2026-04-01",
-   "journal": "New Disease Reports",
-   "title": "First Report of Apple Chlorotic Leaf Spot Virus Infecting Guava ( Psidium guajava ) in India",
-   "pathogens": [
-    "Apple Chlorotic Leaf Spot Virus"
-   ]
-  },
-  {
-   "date": "2026-04-14",
-   "journal": "New Disease Reports",
-   "title": "First report of tobacco rattle virus infecting ornamental paeony and trumpet creeper in France",
-   "pathogens": [
-    "tobacco rattle virus"
-   ]
-  },
-  {
    "date": "2026-04-23",
    "journal": "New Disease Reports",
    "title": "First Report of Pepper Vein Yellows Virus Infecting Chilli Pepper ( Capsicum annuum ) in Nepal",
@@ -2314,7 +2077,7 @@
    "journal": "New Disease Reports",
    "title": "First Report of Ornithogalum Virus 3 Infecting Eucomis spp. in Japan",
    "pathogens": [
-    "Ornithogalum Virus"
+    "Ornithogalum Virus 3"
    ]
   },
   {
@@ -2330,15 +2093,7 @@
    "journal": "New Disease Reports",
    "title": "First Report of Jasmine Virus H in Iraq",
    "pathogens": [
-    "Jasmine Virus"
-   ]
-  },
-  {
-   "date": "2026-06-04",
-   "journal": "New Disease Reports",
-   "title": "First Report of Rehmannia Mosaic Virus Infecting Orchid in Indonesia",
-   "pathogens": [
-    "Rehmannia Mosaic Virus"
+    "Jasmine Virus H"
    ]
   },
   {
@@ -2406,14 +2161,6 @@
    ]
   },
   {
-   "date": "2026-10-06",
-   "journal": "Plant Pathology",
-   "title": "Molecular Characterization and Infectious Assay of Cymbidium Mosaic Virus in the Medicinal Plant Tetrastigma hemsleyanum in China",
-   "pathogens": [
-    "Cymbidium Mosaic Virus"
-   ]
-  },
-  {
    "date": "2025-12-08",
    "journal": "Journal of Plant Pathology",
    "title": "First report of pepper ringspot virus infecting sunflower (Helianthus annuus) in South Africa",
@@ -2442,7 +2189,7 @@
    "journal": "Journal of Plant Pathology",
    "title": "First report of watermelon crinkle leaf-associated virus 1 infecting watermelon in Iran",
    "pathogens": [
-    "watermelon crinkle leaf-associated virus"
+    "watermelon crinkle leaf-associated virus 1"
    ]
   },
   {
@@ -2454,22 +2201,6 @@
    ]
   },
   {
-   "date": "2026-01-07",
-   "journal": "Journal of Plant Pathology",
-   "title": "First report of blueberry red ringspot virus (Soymovirus maculavaccinii) in highbush blueberries in Türkiye",
-   "pathogens": [
-    "blueberry red ringspot virus"
-   ]
-  },
-  {
-   "date": "2026-01-19",
-   "journal": "Journal of Plant Pathology",
-   "title": "First report of barley yellow dwarf virus-GPV naturally infecting wheat in Ukraine",
-   "pathogens": [
-    "barley yellow dwarf virus"
-   ]
-  },
-  {
    "date": "2026-01-20",
    "journal": "Journal of Plant Pathology",
    "title": "First report of sunn-hemp mottle virus infecting sunn hemp (Crotalaria juncea L.) in India using high-throughput sequencing",
@@ -2478,27 +2209,11 @@
    ]
   },
   {
-   "date": "2026-01-28",
-   "journal": "Journal of Plant Pathology",
-   "title": "First report of radish mosaic virus on cauliflower in Türkiye",
-   "pathogens": [
-    "radish mosaic virus"
-   ]
-  },
-  {
    "date": "2026-02-03",
    "journal": "Journal of Plant Pathology",
    "title": "First report of Passiflora virus Y infecting siratro (Macroptilium atropurpureum) in Botswana",
    "pathogens": [
-    "Passiflora virus"
-   ]
-  },
-  {
-   "date": "2026-02-13",
-   "journal": "Journal of Plant Pathology",
-   "title": "First report of barley yellow dwarf virus-PAS in Phragmites australis (common reed) in Türkiye",
-   "pathogens": [
-    "barley yellow dwarf virus"
+    "Passiflora virus Y"
    ]
   },
   {
@@ -2506,7 +2221,7 @@
    "journal": "Journal of Plant Pathology",
    "title": "First report of jasmine virus C (JaVC) on Jasminum officinale in Lebanon",
    "pathogens": [
-    "jasmine virus"
+    "jasmine virus C"
    ]
   },
   {
@@ -2550,35 +2265,11 @@
    ]
   },
   {
-   "date": "2026-03-30",
-   "journal": "Journal of Plant Pathology",
-   "title": "First report of barley yellow dwarf virus-PAV infecting Zea mays L. in Ukraine",
-   "pathogens": [
-    "barley yellow dwarf virus"
-   ]
-  },
-  {
-   "date": "2026-04-13",
-   "journal": "Journal of Plant Pathology",
-   "title": "First report of malva vein clearing virus in mallow plants in Türkiye",
-   "pathogens": [
-    "malva vein clearing virus"
-   ]
-  },
-  {
    "date": "2026-04-17",
    "journal": "Journal of Plant Pathology",
    "title": "First report of Pestalotiopsis telopeae causing leaf spot on Photinia × fraseri ‘Red Robin’ in Türkiye",
    "pathogens": [
     "Pestalotiopsis telopeae"
-   ]
-  },
-  {
-   "date": "2026-04-24",
-   "journal": "Journal of Plant Pathology",
-   "title": "First report of alfalfa mosaic virus naturally infecting Physalis alkekengi in Ukraine",
-   "pathogens": [
-    "alfalfa mosaic virus"
    ]
   },
   {
@@ -2614,14 +2305,6 @@
    ]
   },
   {
-   "date": "2026-05-13",
-   "journal": "Journal of Plant Pathology",
-   "title": "First report of cherry green ring mottle virus in sweet cherry in Bulgaria",
-   "pathogens": [
-    "cherry green ring mottle virus"
-   ]
-  },
-  {
    "date": "2026-05-23",
    "journal": "Journal of Plant Pathology",
    "title": "First report of Fusarium caatingaense causing cutting rot on Passiflora mucronata in Brazil",
@@ -2638,14 +2321,6 @@
    ]
   },
   {
-   "date": "2026-05-28",
-   "journal": "Journal of Plant Pathology",
-   "title": "First report of Xanthomonas hortorum pv. hederae causing bacterial leaf spot on ivy (Hedera pastuchovii) in Iran",
-   "pathogens": [
-    "Xanthomonas hortorum"
-   ]
-  },
-  {
    "date": "2026-05-29",
    "journal": "Journal of Plant Pathology",
    "title": "Comparative evaluation of DNA isolation protocols for efficient molecular detection of tomato leaf curl Palampur virus in tomato (Solanum lycopersicum) seeds",
@@ -2654,19 +2329,11 @@
    ]
   },
   {
-   "date": "2026-06-22",
-   "journal": "Journal of Plant Pathology",
-   "title": "First report of tobacco mosaic virus in petunia in Iran",
-   "pathogens": [
-    "tobacco mosaic virus"
-   ]
-  },
-  {
    "date": "2026-06-24",
    "journal": "Journal of Plant Pathology",
    "title": "Identification and complete genome sequence analysis of aconitum virus 2 from Hebei infecting Aconitum carmichaelii Debx",
    "pathogens": [
-    "aconitum virus"
+    "aconitum virus 2"
    ]
   },
   {
@@ -2675,38 +2342,6 @@
    "title": "First report of narcissus late season yellows virus (NLSYV) in Sternbergia lutea in the United Kingdom",
    "pathogens": [
     "narcissus late season yellows virus"
-   ]
-  },
-  {
-   "date": "2026-06-24",
-   "journal": "Journal of Plant Pathology",
-   "title": "First report of Hibiscus soymovirus and hop stunt viroid in Hibiscus rosa-sinensis in Brazil",
-   "pathogens": [
-    "hop stunt viroid"
-   ]
-  },
-  {
-   "date": "2026-07-27",
-   "journal": "Journal of Plant Pathology",
-   "title": "First report of barley yellow dwarf virus PAS in Hordeum vulgare L. plants in Ukraine",
-   "pathogens": [
-    "barley yellow dwarf virus"
-   ]
-  },
-  {
-   "date": "2026-07-30",
-   "journal": "Journal of Plant Pathology",
-   "title": "First report of olive mild mosaic virus infecting cucumber in Greece",
-   "pathogens": [
-    "olive mild mosaic virus"
-   ]
-  },
-  {
-   "date": "2026-08-19",
-   "journal": "Journal of Plant Pathology",
-   "title": "First report of broad bean wilt virus 2 infecting spinach in China",
-   "pathogens": [
-    "broad bean wilt virus"
    ]
   },
   {
@@ -2770,7 +2405,7 @@
    "journal": "Journal of Plant Pathology",
    "title": "First detection of olive virus T in olive trees from Iran",
    "pathogens": [
-    "olive virus"
+    "olive virus T"
    ]
   },
   {
@@ -2811,14 +2446,6 @@
    "title": "The effect of non-thermal dielectric barrier discharge plasma on the disinfestation of chili seeds from the pathogen Colletotrichum capsici",
    "pathogens": [
     "Colletotrichum capsici"
-   ]
-  },
-  {
-   "date": "2026-06-30",
-   "journal": "European Journal of Plant Pathology",
-   "title": "Identification of apple chlorotic leaf spot virus in wild and domestic apple trees in Kazakhstan",
-   "pathogens": [
-    "apple chlorotic leaf spot virus"
    ]
   },
   {
@@ -2864,14 +2491,6 @@
   {
    "date": "2026-01-01",
    "journal": "Plant Health Progress",
-   "title": "A Survey of Potato Virus Y Strains in Estonian Seed Potatoes",
-   "pathogens": [
-    "Potato Virus"
-   ]
-  },
-  {
-   "date": "2026-01-01",
-   "journal": "Plant Health Progress",
    "title": "Comparison of Grass Seed Cleaning Methods to Reduce Anguina funesta Seed Gall Infestation in Lolium multiflorum Seed Lots",
    "pathogens": [
     "Anguina funesta"
@@ -2883,14 +2502,6 @@
    "title": "Development of a Recombinase Polymerase Amplification Assay for Rapid Detection of Papaya Leaf Curl Guangdong Virus in Passiflora edulis",
    "pathogens": [
     "Papaya Leaf Curl Guangdong Virus"
-   ]
-  },
-  {
-   "date": "2026-03-31",
-   "journal": "식물병연구",
-   "title": "Occurrence, Genetic Variability, and Symptomatology of Potyvirus citrulli (Watermelon Mosaic Virus) Infecting Cucurbits in Iraq",
-   "pathogens": [
-    "Watermelon Mosaic Virus"
    ]
   },
   {

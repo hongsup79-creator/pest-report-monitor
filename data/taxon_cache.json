@@ -71,6 +71,10 @@
 "type": "곰팡이",
 "found": true
 },
+"blumeria graminis f.sp. tritici": {
+"type": "곰팡이",
+"found": true
+},
 "boeremia lycopersici": {
 "type": "곰팡이",
 "found": true
@@ -129,6 +133,10 @@
 },
 "clarireedia monteithiana": {
 "type": "곰팡이",
+"found": true
+},
+"clavibacter michiganensis subsp. michiganensis": {
+"type": "세균",
 "found": true
 },
 "clonostachys chloroleuca": {
@@ -227,6 +235,10 @@
 "type": "세균",
 "found": true
 },
+"curtobacterium flaccumfaciens pv. flaccumfaciens": {
+"type": "세균",
+"found": false
+},
 "curvularia asiatica": {
 "type": "곰팡이",
 "found": true
@@ -318,6 +330,10 @@
 "diaporthe vaccinii": {
 "type": "곰팡이",
 "found": true
+},
+"dickeya chrysanthemi pv. chrysanthemi": {
+"type": "세균",
+"found": false
 },
 "didymella americana": {
 "type": "곰팡이",
@@ -452,6 +468,14 @@
 "found": true
 },
 "fusarium odoratissimum": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium oxysporum f.sp. cubense": {
+"type": "곰팡이",
+"found": true
+},
+"fusarium oxysporum f.sp. lactucae": {
 "type": "곰팡이",
 "found": true
 },
@@ -651,6 +675,10 @@
 "type": "세균",
 "found": true
 },
+"pantoea stewartii subsp. indologenes": {
+"type": "세균",
+"found": true
+},
 "pantoea vagans": {
 "type": "세균",
 "found": true
@@ -759,6 +787,10 @@
 "type": "세균",
 "found": true
 },
+"pseudomonas cannabina pv. alisalensis": {
+"type": "세균",
+"found": false
+},
 "pseudomonas fulva": {
 "type": "세균",
 "found": true
@@ -772,6 +804,10 @@
 "found": false
 },
 "pseudomonas sp.": {
+"type": "세균",
+"found": false
+},
+"pseudomonas syringae pv. atrofaciens": {
 "type": "세균",
 "found": false
 },
@@ -883,8 +919,20 @@
 "type": "세균",
 "found": true
 },
+"xanthomonas citri pv. malvacearum": {
+"type": "세균",
+"found": true
+},
+"xanthomonas citri pv. viticola": {
+"type": "세균",
+"found": false
+},
 "xanthomonas hortorum": {
 "type": null,
+"found": false
+},
+"xanthomonas phaseoli pv. manihotis": {
+"type": "세균",
 "found": false
 },
 "xylella fastidiosa": {

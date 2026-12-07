@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:15:22+00:00",
+ "updated": "2026-12-07T05:18:30+00:00",
  "count": 1025,
  "kr_edition": "6.2판(2024)",
  "kr_fetched": "2026-12-07",
@@ -303,7 +303,7 @@
    ],
    "crop_group": "특용",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "host_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -828,7 +828,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "host_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -1118,7 +1118,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -1371,7 +1371,8 @@
     "바이러스"
    ],
    "hosts": [
-    "Beta vulgaris"
+    "Beta vulgaris",
+    "Beta vulgaris subsp. maritima"
    ],
    "crop_group": "특용",
    "prohibited": false,
@@ -1855,7 +1856,7 @@
    "hosts": [
     "Morchella sextelata"
    ],
-   "crop_group": "기타",
+   "crop_group": "특용",
    "prohibited": false,
    "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
@@ -2968,7 +2969,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -3211,7 +3212,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Pseudomonas syringae"
+    "Pseudomonas syringae pv. aptata"
    ],
    "countries": [],
    "first_report": false,
@@ -4285,7 +4286,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -4589,7 +4590,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Fusarium oxysporum"
+    "Fusarium oxysporum f. sp. lactucae"
    ],
    "countries": [
     "France"
@@ -4605,7 +4606,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -4811,7 +4812,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Pseudomonas syringae"
+    "Pseudomonas syringae pv. maculicola"
    ],
    "countries": [],
    "first_report": true,
@@ -4933,7 +4934,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -5289,7 +5290,7 @@
    "pathogens": [
     "Cycas Necrotic Stunt Virus",
     "Tobacco Rattle Virus",
-    "Peony Yellowing-Associated Virus",
+    "Peony Yellowing-Associated Virus 1",
     "Lychnis Mottle Virus"
    ],
    "countries": [],
@@ -5304,7 +5305,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -6183,7 +6184,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -6295,7 +6296,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -6647,7 +6648,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "olive virus"
+    "olive virus T"
    ],
    "countries": [
     "Iran"
@@ -7067,7 +7068,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Cherry Virus"
+    "Cherry Virus T"
    ],
    "countries": [],
    "first_report": true,
@@ -7449,7 +7450,7 @@
    ],
    "crop_group": "식량",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -8921,7 +8922,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "host_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -9089,7 +9090,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Fusarium oxysporum"
+    "Fusarium oxysporum f. sp. cubense"
    ],
    "countries": [
     "Bangladesh"
@@ -9105,7 +9106,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -9612,7 +9613,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Potato Virus"
+    "Potato Virus S"
    ],
    "countries": [],
    "first_report": true,
@@ -9626,7 +9627,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -9852,7 +9853,7 @@
    ],
    "crop_group": "특용",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -10279,7 +10280,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Clavibacter michiganensis"
+    "Clavibacter michiganensis subsp. michiganensis"
    ],
    "countries": [
     "China"
@@ -10297,7 +10298,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "host_unrecorded",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -11642,7 +11643,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Fusarium oxysporum"
+    "Fusarium oxysporum f. sp. cubense"
    ],
    "countries": [
     "Ecuador"
@@ -11658,7 +11659,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -11696,7 +11697,7 @@
    ],
    "crop_group": "특용",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "host_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -12051,7 +12052,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -12442,7 +12443,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Grapevine Virus"
+    "Grapevine Virus B"
    ],
    "countries": [],
    "first_report": true,
@@ -12458,7 +12459,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "host_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -13226,7 +13227,7 @@
    ],
    "crop_group": "과수",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "host_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -13750,7 +13751,7 @@
    ],
    "crop_group": "식량",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -13808,7 +13809,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Xanthomonas campestris"
+    "Xanthomonas campestris pv. campestris"
    ],
    "countries": [
     "Ecuador"
@@ -13956,7 +13957,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Fusarium oxysporum"
+    "Fusarium oxysporum f. sp. fragariae"
    ],
    "countries": [
     "USA"
@@ -13992,7 +13993,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Xanthomonas citri"
+    "Xanthomonas citri pv. malvacearum"
    ],
    "countries": [],
    "first_report": false,
@@ -14738,7 +14739,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -15654,7 +15655,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Grapevine Leafroll-Associated Virus",
+    "Grapevine Leafroll-Associated Virus 3",
     "Grapevine Red Blotch Virus"
    ],
    "countries": [
@@ -15671,7 +15672,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -15974,9 +15975,7 @@
    ],
    "watch": false,
    "crops": [],
-   "pathogens": [
-    "Auricularia cornea"
-   ],
+   "pathogens": [],
    "countries": [
     "China"
    ],
@@ -15985,13 +15984,13 @@
    "korea": false,
    "neighbor": true,
    "domestic_source": false,
-   "pathogen_types": [
-    "곰팡이"
+   "pathogen_types": [],
+   "hosts": [
+    "Auricularia cornea"
    ],
-   "hosts": [],
-   "crop_group": "기타",
+   "crop_group": "특용",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded",
+   "domestic_status": "undetermined",
    "first_seen": "2026-12-07"
   },
   {
@@ -16085,7 +16084,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Fusarium oxysporum"
+    "Fusarium oxysporum f. sp. fragariae"
    ],
    "countries": [
     "USA"
@@ -16369,7 +16368,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Fusarium oxysporum"
+    "Fusarium oxysporum f. sp. cubense"
    ],
    "countries": [
     "Nepal"
@@ -16385,7 +16384,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -16673,7 +16672,7 @@
     "Apiospora locuta-pollinis",
     "Morchella sextelata"
    ],
-   "crop_group": "기타",
+   "crop_group": "특용",
    "prohibited": false,
    "domestic_status": "undetermined",
    "first_seen": "2026-12-07"
@@ -16749,7 +16748,7 @@
    ],
    "crop_group": "특용",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "host_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -16807,7 +16806,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Xanthomonas phaseoli"
+    "Xanthomonas phaseoli pv. manihotis"
    ],
    "countries": [
     "China"
@@ -16821,11 +16820,11 @@
     "세균"
    ],
    "hosts": [
-    "Manihot esculenta"
+    "Manihot esculenta subsp. flabellifolia"
    ],
    "crop_group": "식량",
    "prohibited": false,
-   "domestic_status": "host_unrecorded",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -17250,9 +17249,7 @@
    ],
    "watch": false,
    "crops": [],
-   "pathogens": [
-    "Phallus indusiatus"
-   ],
+   "pathogens": [],
    "countries": [
     "China"
    ],
@@ -17261,13 +17258,13 @@
    "korea": false,
    "neighbor": true,
    "domestic_source": false,
-   "pathogen_types": [
-    "곰팡이"
+   "pathogen_types": [],
+   "hosts": [
+    "Phallus indusiatus"
    ],
-   "hosts": [],
-   "crop_group": "기타",
+   "crop_group": "특용",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded",
+   "domestic_status": "undetermined",
    "first_seen": "2026-12-07"
   },
   {
@@ -17567,7 +17564,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -17931,8 +17928,8 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Zygocactus Virus",
-    "Pitaya Virus"
+    "Zygocactus Virus X",
+    "Pitaya Virus X"
    ],
    "countries": [
     "Spain"
@@ -17951,7 +17948,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "host_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -18536,7 +18533,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "broad bean wilt virus"
+    "broad bean wilt virus 2"
    ],
    "countries": [
     "China"
@@ -18552,7 +18549,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -19019,7 +19016,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -19233,7 +19230,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -19680,7 +19677,7 @@
    "hosts": [],
    "crop_group": "식량",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -19825,7 +19822,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -19845,7 +19842,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Potato Virus"
+    "Potato Virus M"
    ],
    "countries": [
     "China"
@@ -19863,7 +19860,7 @@
    ],
    "crop_group": "특용",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "host_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -20068,7 +20065,7 @@
    "crops": [],
    "pathogens": [
     "Pseudomonas capsici",
-    "Pseudomonas cannabina"
+    "Pseudomonas cannabina pv. alisalensis"
    ],
    "countries": [
     "USA"
@@ -20216,7 +20213,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Cactus Virus"
+    "Cactus Virus X"
    ],
    "countries": [
     "Argentina"
@@ -20234,7 +20231,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "host_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -20403,7 +20400,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Xanthomonas citri"
+    "Xanthomonas citri pv. viticola"
    ],
    "countries": [
     "Brazil"
@@ -22775,7 +22772,7 @@
     "곰팡이"
    ],
    "hosts": [
-    "Carex wahuensis"
+    "Carex wahuensis subsp. wahuensis"
    ],
    "crop_group": "기타",
    "prohibited": false,
@@ -23039,7 +23036,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -23236,7 +23233,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "aconitum virus"
+    "aconitum virus 2"
    ],
    "countries": [
     "China"
@@ -23288,7 +23285,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -23430,7 +23427,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -23685,7 +23682,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -23943,7 +23940,7 @@
    ],
    "crop_group": "화훼",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -24416,9 +24413,7 @@
    ],
    "watch": false,
    "crops": [],
-   "pathogens": [
-    "Auricularia fibrillifera"
-   ],
+   "pathogens": [],
    "countries": [
     "China"
    ],
@@ -24427,15 +24422,14 @@
    "korea": false,
    "neighbor": true,
    "domestic_source": false,
-   "pathogen_types": [
-    "곰팡이"
-   ],
+   "pathogen_types": [],
    "hosts": [
-    "Sphingobacterium siyangense"
+    "Sphingobacterium siyangense",
+    "Auricularia fibrillifera"
    ],
-   "crop_group": "기타",
+   "crop_group": "특용",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded",
+   "domestic_status": "undetermined",
    "first_seen": "2026-12-07"
   },
   {
@@ -24723,7 +24717,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Dickeya chrysanthemi"
+    "Dickeya chrysanthemi pv. chrysanthemi"
    ],
    "countries": [
     "Taiwan"
@@ -24741,7 +24735,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "host_unrecorded",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -24924,7 +24918,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -25772,7 +25766,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -26070,7 +26064,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Jasmine Virus"
+    "Jasmine Virus H"
    ],
    "countries": [
     "Iraq"
@@ -26144,7 +26138,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "grapevine leafroll-associated virus",
+    "grapevine leafroll-associated virus 3",
     "cucumber mosaic virus"
    ],
    "countries": [
@@ -26161,7 +26155,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -26195,7 +26189,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -26231,7 +26225,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -26974,7 +26968,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -27272,7 +27266,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "host_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -27464,7 +27458,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "host_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -27855,7 +27849,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -27913,7 +27907,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Ornithogalum Virus"
+    "Ornithogalum Virus 3"
    ],
    "countries": [
     "Japan"
@@ -28139,7 +28133,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -28211,7 +28205,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -28701,7 +28695,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Xanthomonas citri",
+    "Xanthomonas citri pv. viticola",
     "Colletotrichum gloeosporioides"
    ],
    "countries": [
@@ -28999,7 +28993,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Phlox Virus"
+    "Phlox Virus M"
    ],
    "countries": [
     "Spain"
@@ -29500,7 +29494,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -29706,7 +29700,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Pantoea stewartii"
+    "Pantoea stewartii subsp. indologenes"
    ],
    "countries": [
     "Taiwan"
@@ -29722,7 +29716,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -29939,7 +29933,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -30179,7 +30173,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Blumeria graminis"
+    "Blumeria graminis f. sp. tritici"
    ],
    "countries": [
     "China"
@@ -30197,7 +30191,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "host_unrecorded",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -30748,7 +30742,7 @@
    ],
    "crop_group": "과수",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "host_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -30784,7 +30778,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -30922,7 +30916,7 @@
    "hosts": [],
    "crop_group": "식량",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -30958,7 +30952,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -31096,7 +31090,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -32001,7 +31995,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded",
+   "domestic_status": "host_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -32859,7 +32853,7 @@
    ],
    "crop_group": "화훼",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -33038,7 +33032,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -33244,7 +33238,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Curtobacterium flaccumfaciens"
+    "Curtobacterium flaccumfaciens pv. flaccumfaciens"
    ],
    "countries": [
     "Greece"
@@ -33370,7 +33364,7 @@
    ],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "host_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -33742,7 +33736,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "jasmine virus"
+    "jasmine virus C"
    ],
    "countries": [],
    "first_report": true,
@@ -33933,7 +33927,7 @@
    "hosts": [],
    "crop_group": "식량",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -34069,7 +34063,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -34089,7 +34083,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Passiflora virus"
+    "Passiflora virus Y"
    ],
    "countries": [],
    "first_report": true,
@@ -34123,7 +34117,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Xanthomonas hortorum"
+    "Xanthomonas hortorum pv. carotae"
    ],
    "countries": [],
    "first_report": false,
@@ -34137,7 +34131,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -34495,7 +34489,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -34913,7 +34907,7 @@
    "hosts": [],
    "crop_group": "식량",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -35265,7 +35259,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -35337,7 +35331,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded_recent",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -35780,7 +35774,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Potato Virus"
+    "Potato Virus Y"
    ],
    "countries": [],
    "first_report": false,
@@ -35794,7 +35788,7 @@
    "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "pathogen_unrecorded_unverified",
+   "domestic_status": "recorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -35849,9 +35843,7 @@
    ],
    "watch": false,
    "crops": [],
-   "pathogens": [
-    "Spongospora subterranea"
-   ],
+   "pathogens": [],
    "countries": [
     "Canada"
    ],
@@ -35860,13 +35852,13 @@
    "korea": false,
    "neighbor": false,
    "domestic_source": false,
-   "pathogen_types": [
-    "곰팡이"
+   "pathogen_types": [],
+   "hosts": [
+    "Spongospora subterranea f. sp. subterranea"
    ],
-   "hosts": [],
    "crop_group": "기타",
    "prohibited": false,
-   "domestic_status": "recorded",
+   "domestic_status": "undetermined",
    "first_seen": "2026-12-07"
   },
   {
@@ -36456,7 +36448,7 @@
     "밀"
    ],
    "pathogens": [
-    "Pseudomonas syringae"
+    "Pseudomonas syringae pv. atrofaciens"
    ],
    "countries": [
     "Turkey"
@@ -36472,7 +36464,7 @@
    "hosts": [],
    "crop_group": "식량",
    "prohibited": false,
-   "domestic_status": "recorded",
+   "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
   },
   {
@@ -37032,7 +37024,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "watermelon crinkle leaf-associated virus"
+    "watermelon crinkle leaf-associated virus 1"
    ],
    "countries": [
     "Iran"
@@ -37280,7 +37272,7 @@
    "watch": false,
    "crops": [],
    "pathogens": [
-    "Apple Rubbery Wood Virus"
+    "Apple Rubbery Wood Virus 2"
    ],
    "countries": [
     "China"
@@ -37366,7 +37358,7 @@
    "hosts": [
     "Morchella sextelata"
    ],
-   "crop_group": "기타",
+   "crop_group": "특용",
    "prohibited": false,
    "domestic_status": "pathogen_unrecorded",
    "first_seen": "2026-12-07"
