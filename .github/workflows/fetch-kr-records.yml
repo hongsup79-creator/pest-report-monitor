@@ -7,9 +7,6 @@ on:
         description: "병명목록 판 (예: 6.2판(2024))"
         default: "6.2판(2024)"
         required: true
-  push:   # 구현 기간 임시 트리거 — 정리 단계에서 삭제
-    branches: [incursion-watch]
-    paths: [scripts/fetch_kr_records.py, kr_records.py, .github/workflows/fetch-kr-records.yml]
 
 permissions:
   contents: write
