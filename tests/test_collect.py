@@ -57,3 +57,9 @@ def test_rejudge_updates_old_items_with_new_verification():
              {"pathogens": ["Pyricularia oryzae"], "hosts": [], "domestic_status": "recorded"}]
     collect.rejudge(items, kr)
     assert [i["domestic_status"] for i in items] == ["pathogen_unrecorded", "recorded"]
+
+
+def test_rejudge_adds_korean_search_names():
+    items = [{"pathogens": ["Magnaporthe oryzae"], "hosts": ["Oryza sativa"], "domestic_status": None}]
+    collect.rejudge(items, KrIndex(KR))
+    assert items[0]["hosts_ko"] == ["벼"] and items[0]["disease_ko"] == ["도열병"]

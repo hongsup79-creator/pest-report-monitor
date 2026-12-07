@@ -59,18 +59,26 @@ def _synonyms(row):
 
 
 def build_records(rows, edition, fetched):
-    pathogens, synonyms = {}, {}
+    pathogens, synonyms, host_ko = {}, {}, {}
     for r in rows:
+        hname = normalize_name(f"{r.get('HSTF_GEUNM') or ''} {r.get('HSTF_SPNM') or ''}".strip())
+        if hname and r.get("HSTF_KR_NM"):
+            host_ko.setdefault(hname, r["HSTF_KR_NM"].strip())
         name = _species(r.get("PTHGOGAN_GEUNM"), r.get("PTHGOGAN_SPNM"),
                         r.get("PTHGOGAN_CLSS_NM"), r.get("PTHGOGAN_SBSP_NM"))
         if not name:
             continue
         knd = r.get("PATHOG_KND") or ""
         p = pathogens.setdefault(name, {"type": TYPE_MAP.get(knd, knd or "미분류"),
-                                        "hosts": [], "abbr": [], "eradicated": False})
+                                        "hosts": [], "abbr": [], "eradicated": False, "dis": {}})
         host = normalize_name(f"{r.get('HSTF_GEUNM') or ''} {r.get('HSTF_SPNM') or ''}".strip())
         if host and host not in p["hosts"]:
             p["hosts"].append(host)
+        dk = (r.get("DSNM_KR_NM") or "").strip()
+        if host and dk:
+            lst = p["dis"].setdefault(host, [])
+            if dk not in lst:
+                lst.append(dk)
         if r.get("PTHGOGAN_ABRV") and r["PTHGOGAN_ABRV"] not in p["abbr"]:
             p["abbr"].append(r["PTHGOGAN_ABRV"])
         if ERADICATED.search(r.get("MEMO") or ""):
@@ -81,7 +89,8 @@ def build_records(rows, edition, fetched):
     # 정식명으로 등록된 이름은 이명표에서 제외(다른 병원체로 잘못 연결 방지)
     synonyms = {k: v for k, v in synonyms.items() if k not in pathogens}
     return {"edition": edition, "fetched": fetched,
-            "pathogens": dict(sorted(pathogens.items())), "synonyms": dict(sorted(synonyms.items()))}
+            "pathogens": dict(sorted(pathogens.items())), "synonyms": dict(sorted(synonyms.items())),
+            "host_ko": dict(sorted(host_ko.items()))}
 
 
 class KrIndex:
@@ -94,6 +103,7 @@ class KrIndex:
     def __init__(self, records, verified=None, recent=None, accepted=None):
         self.pathogens = records["pathogens"]
         self.synonyms = records["synonyms"]
+        self.host_ko = records.get("host_ko", {})
         self.edition = records.get("edition")
         self.fetched = records.get("fetched")
         self.verified = set(verified or ())
@@ -149,3 +159,17 @@ class KrIndex:
                or (re.search(r"\b(virus|viroid)\b", n) and len(n.split()) >= 3) for n in species):
             return "pathogen_unrecorded"
         return "pathogen_unrecorded_unverified"
+
+    def korean_names(self, pathogens, hosts):
+        """검색용 국문명: (기주 국명 목록, 병명 목록). 기주가 있으면 그 기주의 병명만, 없으면 모든 기주의 병명."""
+        hs = [normalize_name(h) for h in hosts]
+        host_ko = [self.host_ko[h] for h in hs if h in self.host_ko]
+        dis = []
+        for p in pathogens:
+            k = self.resolve(p)
+            if not k:
+                continue
+            by_host = self.pathogens[k].get("dis", {})
+            pick = [d for h in hs for d in by_host.get(h, [])] if hs else [d for v in by_host.values() for d in v]
+            dis += pick
+        return list(dict.fromkeys(host_ko)), list(dict.fromkeys(dis))

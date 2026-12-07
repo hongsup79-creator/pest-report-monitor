@@ -157,3 +157,20 @@ def test_full_virus_name_counts_as_verified():
 
 def test_virus_with_letter_suffix_counts_as_verified():
     assert KrIndex(AUTO).judge(["Zygocactus Virus Y"], []) == "pathogen_unrecorded"
+
+
+# ---------------- 국문명(검색용) ----------------
+def test_host_korean_names():
+    assert REC["host_ko"]["oryza sativa"] == "벼"
+    assert REC["host_ko"]["juglans mandshurica"] == "가래나무"
+
+
+def test_disease_korean_names_by_host():
+    assert REC["pathogens"]["pyricularia oryzae"]["dis"] == {"oryza sativa": ["도열병"]}
+
+
+def test_korean_names_for_item():
+    idx = KrIndex(REC)
+    assert idx.korean_names(["Magnaporthe oryzae"], ["Oryza sativa"]) == (["벼"], ["도열병"])
+    assert idx.korean_names(["Magnaporthe oryzae"], []) == ([], ["도열병"])
+    assert idx.korean_names(["Xanthomonas fakeus"], ["Juglans mandshurica"]) == (["가래나무"], [])

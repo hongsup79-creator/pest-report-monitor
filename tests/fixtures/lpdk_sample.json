@@ -14,7 +14,9 @@
   "HSTF_SPNM": "mandshurica",
   "MEMO": null,
   "PTHGOGAN_NO": 1,
-  "PLNT_NO": 12
+  "PLNT_NO": 12,
+  "HSTF_KR_NM": "가래나무",
+  "DSNM_KR_NM": "뿌리혹병"
  },
  {
   "PTHGOGAN_GEUNM": null,
@@ -31,7 +33,9 @@
   "HSTF_SPNM": "kaki",
   "MEMO": "감염주를 제거하였으며, 더이상 발생보고 없음",
   "PTHGOGAN_NO": 2,
-  "PLNT_NO": 37
+  "PLNT_NO": 37,
+  "HSTF_KR_NM": "감나무",
+  "DSNM_KR_NM": "바이러스병"
  },
  {
   "PTHGOGAN_GEUNM": "Pyricularia",
@@ -48,7 +52,9 @@
   "HSTF_SPNM": "sativa",
   "MEMO": null,
   "PTHGOGAN_NO": 3,
-  "PLNT_NO": 50
+  "PLNT_NO": 50,
+  "HSTF_KR_NM": "벼",
+  "DSNM_KR_NM": "도열병"
  },
  {
   "PTHGOGAN_GEUNM": "Fusarium",
@@ -65,6 +71,8 @@
   "HSTF_SPNM": "sativa",
   "MEMO": null,
   "PTHGOGAN_NO": 4,
-  "PLNT_NO": 50
+  "PLNT_NO": 50,
+  "HSTF_KR_NM": "벼",
+  "DSNM_KR_NM": "키다리병"
  }
 ]

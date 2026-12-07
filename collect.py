@@ -258,6 +258,7 @@ def rejudge(items, kr):
     for it in items:
         if it.get("pathogens") is not None and "hosts" in it:
             it["domestic_status"] = kr.judge(it["pathogens"], it["hosts"])
+            it["hosts_ko"], it["disease_ko"] = kr.korean_names(it["pathogens"], it["hosts"])
 
 
 NEW_FIELDS = ("pathogens", "hosts", "pathogen_types", "crop_group", "prohibited", "domestic_status")

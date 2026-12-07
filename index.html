@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>국내 미발생 병원체 유입 감시 — 국내외 신규보고 모니터</title>
+<title>국내외 식물병원체 신규보고 모니터 · 국내 미발생 유입 감시</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
 :root{
@@ -28,6 +28,7 @@ body{margin:0;background:var(--bg);color:var(--ink);
 header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 24px;
   border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:20px}
 h1{font-size:24px;margin:0;letter-spacing:-.02em}
+h1 .sub1{color:var(--kr);font-weight:700}
 h1 small{display:block;font-size:13px;font-weight:500;color:var(--muted);letter-spacing:0;margin-top:4px}
 .updated{font-size:13px;color:var(--muted);text-align:right}
 
@@ -126,8 +127,8 @@ footer a{color:var(--muted)}
 <body>
 <div class="wrap">
   <header>
-    <h1>국내 미발생 병원체 유입 감시 — 국내외 신규보고 모니터
-      <small>국내외 식물병리 학술지 11종과 PubMed의 신규 발생보고·종자 관련 문헌을 매일 수집하고, 한국식물병명목록과 대조해 국내 미기록 병원체를 표시</small></h1>
+    <h1>국내외 식물병원체 신규보고 모니터 <span class="sub1">· 국내 미발생 유입 감시</span>
+      <small>모든 작물의 바이러스·세균·파이토플라스마·곰팡이·난균·선충 신규 발생보고와 종자 관련 문헌(국내외 학술지 11종·PubMed)을 매일 수집하고, 한국식물병명목록과 대조해 국내 미기록 병원체를 표시</small></h1>
     <div class="updated" id="updated">불러오는 중…</div>
   </header>
 
@@ -143,7 +144,7 @@ footer a{color:var(--muted)}
     <aside>
       <div class="box">
         <h3>검색</h3>
-        <input type="search" id="q" placeholder="병원체, 제목, 저널…">
+        <input type="search" id="q" placeholder="병원체·기주·병명(한글/영문), 제목, 저자, 국가…">
       </div>
       <details id="filters" class="filters">
       <summary class="box">필터 <span id="fcount"></span></summary>
@@ -230,7 +231,7 @@ function syncChips() {
 }
 
 function pass(it) {
-  if (!tabOk(it)) return false;
+  if (!S.q && !tabOk(it)) return false;   // 검색어가 있으면 탭과 관계없이 전체에서 찾음
   if (S.ptype.size && !(it.pathogen_types || []).some(t => S.ptype.has(t))) return false;
   if (S.group.size && !S.group.has(it.crop_group)) return false;
   if (S.type.has("proh") && !it.prohibited) return false;
@@ -247,11 +248,22 @@ function pass(it) {
   if (S.genus && !it.pathogens.some(p => genusOf(p) === S.genus)) return false;
   if (S.period && daysAgo(it.date) > S.period) return false;
   if (S.q) {
-    const hay = (it.title + " " + (it.title_alt || "") + " " + it.journal + " " + it.pathogens.join(" ") + " " +
-      it.countries.map(c => c + " " + ko(c)).join(" ") + " " + it.crops.join(" ") + " " + (it.hosts || []).join(" ")).toLowerCase();
-    if (!S.q.toLowerCase().split(/\s+/).every(w => hay.includes(w))) return false;
+    if (!S.q.toLowerCase().split(/\s+/).every(w => hay(it).includes(w))) return false;
   }
   return true;
+}
+
+// 검색 대상: 서지정보, 학명, 국문 기주명·병명, 국가(한/영), 판정·유형·작물군·표시 이름
+function hay(it) {
+  if (it._hay) return it._hay;
+  const flags = [it.first_report && "신규 발생보고 first report", it.seed_borne && "종자 종자전염 seed",
+    it.prohibited && "금지병해충", it.watch && "관심 병원체", it.domestic_source && "국내 학술지",
+    it.korea && "국내 한국 korea", it.neighbor && "인접국", DS[it.domestic_status] && DS[it.domestic_status][0]];
+  return it._hay = [it.title, it.title_alt, it.journal, it.authors, it.doi, it.pmid, it.date,
+    ...it.pathogens, ...(it.hosts || []), ...(it.hosts_ko || []), ...(it.disease_ko || []),
+    ...(it.pathogen_types || []), it.crop_group, ...it.crops,
+    ...it.countries.map(c => c + " " + ko(c)), ...flags].filter(Boolean).join(" ").toLowerCase()
+    .replace(/[‐‑‒–—]/g, "-");
 }
 
 function card(it) {
@@ -270,7 +282,8 @@ function card(it) {
   it.crops.forEach(c => t.push(`<span class="tag">${esc(c)}</span>`));
   it.countries.forEach(c => t.push(`<span class="tag ctry">${esc(ko(c))}</span>`));
   it.pathogens.forEach(p => t.push(`<span class="tag path">${esc(p)}</span>`));
-  (it.hosts || []).forEach(h => t.push(`<span class="tag host">기주 <i>${esc(h)}</i></span>`));
+  (it.hosts || []).forEach((h, i) => t.push(`<span class="tag host">기주 <i>${esc(h)}</i>${it.hosts_ko && it.hosts_ko[i] ? " " + esc(it.hosts_ko[i]) : ""}</span>`));
+  (it.disease_ko || []).slice(0, 3).forEach(d => t.push(`<span class="tag host">${esc(d)}</span>`));
   // title_html은 수집 단계에서 <i> 외 태그를 제거한 값
   return `<a class="card ${cls}" href="${esc(it.url)}" target="_blank" rel="noopener">
     <div class="meta"><span>${esc(it.date || "")}</span><span class="j">${esc(it.journal)}</span><span>${esc(it.authors)}</span></div>
@@ -386,7 +399,8 @@ fetch("data/items.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
   $("f-genus").innerHTML = `<option value="">전체</option>` + Object.entries(gc).sort((a, b) => b[1] - a[1])
     .map(([g, n]) => `<option value="${esc(g)}">${esc(g)} (${n})</option>`).join("");
 
-  $("q").oninput = e => { S.q = e.target.value.trim(); S.shown = 40; render(); };
+  $("q").oninput = e => { S.q = e.target.value.trim().replace(/[‐‑‒–—]/g, "-"); S.shown = 40;
+    $("tabnote").textContent = S.q ? "검색어가 있으면 탭과 관계없이 전체 문헌에서 찾습니다." : NOTE[S.tab]; render(); };
   $("f-country").onchange = e => { S.country = e.target.value; S.shown = 40; render(); };
   $("f-genus").onchange = e => { S.genus = e.target.value; S.shown = 40; render(); };
   $("f-period").onchange = e => { S.period = +e.target.value; S.shown = 40; render(); };
