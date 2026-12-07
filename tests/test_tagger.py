@@ -72,6 +72,12 @@ CASES = [
      dict(pathogens=["Southern Rice Black-Streaked Dwarf Virus"])),
     ("Characterization of Spartina Mottle Virus Infecting Barley", "",
      dict(pathogens=["Spartina Mottle Virus"])),
+    ("Combating tomato brown rugose fruit virus (ToBRFV): Integrated seed disinfection", "",
+     dict(pathogens=["tomato brown rugose fruit virus"])),
+    ("From Seed to Field: Investigating Cowpea Mild Mottle Virus ( CPMMV ) Persistence in Soybean Seeds", "",
+     dict(pathogens=["Cowpea Mild Mottle Virus"])),
+    ("First Report of Cucumber Vein Yellowing Virus on Melon in Spain", "",
+     dict(pathogens=["Cucumber Vein Yellowing Virus"])),
     ("First Record of the <i>Aphelenchoides besseyi</i> Detected from Rice Seeds in Shanghai", "",
      dict(relevant=True, countries=["China"], neighbor=True, seed_borne=True)),
     # 국내 학회지 한글 제목

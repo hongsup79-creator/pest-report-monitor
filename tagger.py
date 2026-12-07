@@ -13,7 +13,11 @@ VIRUS_STOPWORDS = {"of", "the", "a", "an", "and", "by", "caused", "causing", "on
                    "first", "report", "new", "infected", "infecting", "with", "novel",
                    "characterization", "characterisation", "detection", "identification",
                    "occurrence", "emergence", "analysis", "molecular", "record", "from",
-                   "to", "for", "as", "is", "are", "natural", "naturally", "mixed", "coinfection"}
+                   "to", "for", "as", "is", "are", "natural", "naturally", "mixed", "coinfection",
+                   # 제목 앞머리 동사(바이러스명에 붙지 않게)
+                   "combating", "investigating", "evaluating", "detecting", "disinfecting", "controlling",
+                   "managing", "characterizing", "identifying", "revealing", "assessing", "using",
+                   "against", "towards", "toward", "eliminating", "inactivating", "monitoring", "tracking"}
 
 
 def strip_tags(text):
