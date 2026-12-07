@@ -19,7 +19,7 @@ sys.path.insert(0, str(ROOT))
 from kr_records import build_records  # noqa: E402
 
 BASE = "https://genebank.rda.go.kr"
-UA = "Mozilla/5.0 (pest-report-monitor; 국립종자원 병해충 모니터링)"
+UA = "Mozilla/5.0 (pest-report-monitor; National Seed Service pathogen watch)"
 TYPES = {"01": "곰팡이", "03": "세균", "04": "파이토플라즈마", "05": "바이러스", "06": "선충", "07": "기타"}
 FORM = {"sb1": "01", "plntSel": "01", "dissSel": "01", "plntText01": "", "plntText02": "",
         "plntText03": "", "plntText04": "", "dissText": "", "patchogText02": ""}
