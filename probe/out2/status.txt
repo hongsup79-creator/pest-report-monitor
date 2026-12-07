@@ -1,0 +1,4 @@
+virus_all.json 200 3245085 application/json;charset=UTF-8
+bact_a.json 200 1639716 application/json;charset=UTF-8
+all_a.json 000 0 
+excel_virus.bin 200 366 text/html;charset=utf-8
