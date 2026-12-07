@@ -69,17 +69,26 @@
 
 ## 6. 빌더에게 맡기는 사항 (Claude 판단 — 검토 시 확인 바람)
 
-1. **병명목록 확보 방법.** 사이트에 일괄 다운로드가 있는지 확인되지 않았다(검색 화면만 확인됨).
-   첫 작업으로 사이트의 검색 요청 방식(요청 주소·파라미터)을 확인한다.
-   - 가능하면: GitHub Actions에서 1회 실행하는 `scripts/fetch_kr_records.py`로 전체 목록을 받는다.
-     요청 사이에 간격을 두고, 연 1회 수동 실행(workflow_dispatch)만 허용한다.
-   - 불가능하면: 사용자가 사이트나 책자(PDF)에서 받은 파일을 넣고, 이를 변환하는 스크립트를 만든다.
-     이 경우 사용자에게 파일을 요청한다.
+1. **병명목록 확보 방법 — 확인 완료(2026-12-07, GitHub Actions에서 조사).**
+   - 검색 화면은 `POST https://genebank.rda.go.kr/getplntDissInfoList.do`로 JSON을 받는다.
+     파라미터: `sb1=01`, `plntSel=01`, `patchogSel`(00 전체·01 곰팡이·03 세균·04 파이토플라즈마·
+     05 바이러스(바이로이드)·06 선충·07 기타), `patchogText01`(병원체 속, 부분일치), 나머지 텍스트 칸은 빈 값.
+   - 유형만 지정하고 속을 비우면 해당 유형 전체가 온다(바이러스 631건, 3.2 MB).
+     전체(00)를 한 번에 요청하면 120초 안에 응답이 오지 않았다 → 유형별로 나눠 받고,
+     곰팡이처럼 큰 유형은 속명 첫 글자 등으로 더 나눈 뒤 중복을 제거한다.
+   - 레코드에 판정에 필요한 값이 모두 있다: 병원체 속·종·아종(`PTHGOGAN_GEUNM/SPNM/SBSP_NM`),
+     유형(`PATHOG_KND`, `PTHGOGAN_CL`), 이명(`SYNONYM_1`, `PT_SYN_GR_TXT`), 유성/무성세대명
+     (`SEXULGENE_ASEXULGENE`), 바이러스 약어(`PTHGOGAN_ABRV`), 기주 학명(`HSTF_GEUNM`, `HSTF_SPNM`),
+     근거 문헌·DOI(`THESIS_INOF`, `URL_DOI`), 비고(`MEMO`, 예: "감염주 제거, 이후 발생보고 없음").
+   - 엑셀 다운로드는 별도 파일 경로로 넘겨주는 방식이라 쓰지 않는다.
+   - `scripts/fetch_kr_records.py`를 GitHub Actions에서 연 1회 수동 실행(workflow_dispatch)해서 받는다.
+     요청 사이에 3초 이상 간격을 두고, 결과를 정리한 `data/kr_records.json`만 커밋한다.
+   - `MEMO`에 근절·제거 기록이 있는 병원체는 "국내 기록 있음(근절 기록)"으로 따로 표시한다.
 2. **병원체·기주 추출.** Crossref 제목에는 학명이 `<i>` 태그로 들어 있는 경우가 많다
    (현재 131건 중 81건). 이탤릭 학명을 우선 쓰고, 기존 속명 정규식·바이러스 정규식을 보조로 쓴다.
    이탤릭 학명이 병명목록의 기주 학명이거나 식물이면 기주, 아니면 병원체로 본다.
 3. **병원체 유형 판정.** 순서: ① 바이러스·바이로이드·파이토플라스마 정규식 →
-   ② 병명목록에 유형 정보가 있으면 그것 → ③ 속명→유형 사전(`config.json`) →
+   ② 병명목록의 `PATHOG_KND` (국내 기록이 있는 병원체) → ③ 속명→유형 사전(`config.json`) →
    ④ GBIF 학명 조회 API(kingdom/phylum으로 Fungi·Bacteria·Oomycota·Nematoda 구분) 결과를
    `data/taxon_cache.json`에 저장해 재사용. 어느 것도 안 되면 "미분류"로 둔다.
 4. **이명 처리.** `config.json`에 이명표를 둔다. GBIF가 돌려주는 accepted name도 함께 대조한다.
