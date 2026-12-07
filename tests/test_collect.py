@@ -49,3 +49,11 @@ def test_item_genus_only_undetermined():
 def test_item_irrelevant_returns_none():
     assert collect.build_item(rec("Genome-wide association study of Fusarium head blight resistance in wheat"),
                               CTX) is None
+
+
+def test_rejudge_updates_old_items_with_new_verification():
+    kr = KrIndex(KR, verified={"xanthomonas fakeus"})
+    items = [{"pathogens": ["Xanthomonas fakeus"], "hosts": [], "domestic_status": "pathogen_unrecorded_unverified"},
+             {"pathogens": ["Pyricularia oryzae"], "hosts": [], "domestic_status": "recorded"}]
+    collect.rejudge(items, kr)
+    assert [i["domestic_status"] for i in items] == ["pathogen_unrecorded", "recorded"]

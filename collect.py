@@ -31,7 +31,7 @@ CFG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 DATA_FILE = ROOT / "data" / "items.json"
 KR_FILE = ROOT / "data" / "kr_records.json"
 TAXON_FILE = ROOT / "data" / "taxon_cache.json"
-GBIF_LIMIT = 300   # 실행당 GBIF 조회 상한
+GBIF_LIMIT = int(os.environ.get("GBIF_LIMIT", "300"))   # 실행당 GBIF 조회 상한
 VIRUSLIKE = re.compile(r"virus|viroid|phytoplasma", re.I)
 PROHIBITED = {normalize_name(n) for n in CFG.get("prohibited_pathogens", [])}
 
@@ -252,6 +252,13 @@ def build_item(rec, ctx):
     # 초록은 태깅에만 쓰고 저장하지 않음(저작권)
 
 
+def rejudge(items, kr):
+    """누적 항목 전체를 현재 기준(병명목록·학명 확인·국내 보고)으로 다시 판정(네트워크 없음)."""
+    for it in items:
+        if it.get("pathogens") is not None and "hosts" in it:
+            it["domestic_status"] = kr.judge(it["pathogens"], it["hosts"])
+
+
 NEW_FIELDS = ("pathogens", "hosts", "pathogen_types", "crop_group", "prohibited", "domestic_status")
 
 
@@ -286,6 +293,9 @@ def main():
     ap.add_argument("--rebuild", action="store_true",
                     help="기존 누적 데이터를 버리고 새로 구성(설정·태깅 규칙 변경 후 사용)")
     args = ap.parse_args()
+    global GBIF_LIMIT
+    if args.rebuild:
+        GBIF_LIMIT = max(GBIF_LIMIT, 2000)
 
     today = dt.date.today()
     until = args.until or today.isoformat()
@@ -311,9 +321,8 @@ def main():
     if ctx.kr:
         ctx.kr.recent = {normalize_name(p) for it in prev + candidates if it.get("korea")
                          for p in it.get("pathogens", [])}
-        for it in prev + candidates:
-            if it.get("domestic_status") in ("pathogen_unrecorded", "pathogen_unrecorded_unverified"):
-                it["domestic_status"] = ctx.kr.judge(it["pathogens"], it.get("hosts", []))
+        ctx.kr.verified = {k for k, v in cache.items() if v.get("found")}
+        rejudge(prev + candidates, ctx.kr)
     TAXON_FILE.write_text(json.dumps(dict(sorted(cache.items())), ensure_ascii=False, indent=0), encoding="utf-8")
     print(f"  GBIF 조회 {len(ctx.gbif_calls)}건")
 
