@@ -30,7 +30,7 @@ def test_item_recorded_rice_blast_on_wheat():
 def test_item_unrecorded_virus():
     it = collect.build_item(rec("First Report of Tomato Leaf Curl New Delhi Virus Infecting Monk Fruit "
                                 "( <i>Siraitia grosvenorii</i> ) in China"), CTX)
-    assert it["domestic_status"] == "pathogen_unrecorded_unverified"
+    assert it["domestic_status"] == "pathogen_unrecorded"   # 완전한 바이러스명은 확인된 학명으로 봄
     assert it["pathogen_types"] == ["바이러스"]
     assert it["crop_group"] == "특용"
 

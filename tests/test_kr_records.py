@@ -148,3 +148,8 @@ def test_genus_only_candidatus_undetermined():
 def test_gbif_accepted_name_resolves_synonym():
     idx = KrIndex(AUTO, accepted={"colletotrichum capsici": "colletotrichum truncatum"})
     assert idx.judge(["Colletotrichum capsici"], []) == "recorded"
+
+
+def test_full_virus_name_counts_as_verified():
+    # 바이러스는 GBIF 확인 대상이 아니므로 완전한 바이러스명(3단어 이상)이면 학명 확인으로 본다
+    assert KrIndex(AUTO).judge(["Tobacco Ringspot Virus"], []) == "pathogen_unrecorded"
