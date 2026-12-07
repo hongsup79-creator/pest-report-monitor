@@ -93,7 +93,12 @@ class Tagger:
             words = m.group(1).split()
             # 뒤에서부터 불용어 직전까지만 사용: "Report of Rice Stripe Virus" → "Rice Stripe Virus"
             keep = []
-            for w in reversed(words):
+            for i in range(len(words) - 1, -1, -1):
+                w = words[i]
+                # 'New Delhi'처럼 이름 속 New는 앞 단어도 이름의 일부일 때만 유지
+                if w.lower() == "new" and i > 0 and words[i - 1].lower() not in VIRUS_STOPWORDS:
+                    keep.insert(0, w)
+                    continue
                 if w.lower() in VIRUS_STOPWORDS:
                     break
                 keep.insert(0, w)
