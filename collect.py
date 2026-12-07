@@ -13,17 +13,65 @@ import argparse
 import datetime as dt
 import json
 import os
+import re
 import sys
 import time
 from pathlib import Path
 
 import requests
 
+from dataclasses import dataclass, field
+
+from kr_records import KrIndex, normalize_name
 from tagger import Tagger, safe_title_html, strip_tags
+from taxa import gbif_type, pathogen_type, split_names
 
 ROOT = Path(__file__).parent
 CFG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 DATA_FILE = ROOT / "data" / "items.json"
+KR_FILE = ROOT / "data" / "kr_records.json"
+TAXON_FILE = ROOT / "data" / "taxon_cache.json"
+GBIF_LIMIT = 300   # 실행당 GBIF 조회 상한
+VIRUSLIKE = re.compile(r"virus|viroid|phytoplasma", re.I)
+PROHIBITED = {normalize_name(n) for n in CFG.get("prohibited_pathogens", [])}
+
+
+@dataclass
+class Context:
+    tagger: Tagger
+    kr: KrIndex | None
+    kr_raw: dict
+    taxon_cache: dict          # 정규화 학명 → {"type": str|None, "found": bool}
+    gbif_session: object = None
+    gbif_calls: list = field(default_factory=list)
+
+
+def crop_group(hosts, crops):
+    groups = CFG.get("crop_groups", {})
+    for h in hosts:
+        n = normalize_name(h)
+        g = n.split()[0]
+        for exact in (True, False):
+            for name, keys in groups.items():
+                for k in keys:
+                    kk = k.lower()
+                    if (exact and " " in kk and kk == n) or (not exact and " " not in kk and kk == g):
+                        return name
+    return "식량" if crops else "기타"
+
+
+def lookup_taxon(name, ctx):
+    """국내 미기록 학명을 GBIF로 확인(캐시). 반환: 캐시 항목 또는 None."""
+    n = normalize_name(name)
+    if n in ctx.taxon_cache:
+        return ctx.taxon_cache[n]
+    if ctx.gbif_session is None or len(ctx.gbif_calls) >= GBIF_LIMIT or len(n.split()) < 2:
+        return None
+    ctx.gbif_calls.append(n)
+    t, found = gbif_type(name, ctx.gbif_session)
+    ctx.taxon_cache[n] = {"type": t, "found": found}
+    time.sleep(0.2)
+    return ctx.taxon_cache[n]
 EMAIL = os.environ.get("CONTACT_EMAIL", "")
 NCBI_KEY = os.environ.get("NCBI_API_KEY", "")
 UA = f"pest-report-monitor/1.0 (mailto:{EMAIL})" if EMAIL else "pest-report-monitor/1.0"
@@ -155,7 +203,8 @@ def fetch_pubmed(since, until):
 
 
 # ---------------------------------------------------------------- 병합·저장
-def build_item(rec, tagger):
+def build_item(rec, ctx):
+    tagger = ctx.tagger
     alt = rec.get("title_alt", "")
     tags = tagger.tag(rec["title_raw"] + (" / " + alt if alt else ""), rec["abstract"])
     if not Tagger.is_relevant(tags):
@@ -165,6 +214,24 @@ def build_item(rec, tagger):
     # 국내 학회지에서 나라 이름이 없는 제목(예: "...in Haenam")은 국내 연구로 판단
     if tags["domestic_source"] and not tags["countries"]:
         tags["countries"], tags["korea"] = ["Korea"], True
+    title_full = rec["title_raw"] + (" / " + alt if alt else "")
+    pathogens, hosts = split_names(title_full, ctx.kr_raw, CFG)
+    if pathogens:
+        tags["pathogens"] = pathogens
+    for p in pathogens:
+        if ctx.kr and not ctx.kr.resolve(p) and not VIRUSLIKE.search(p):
+            lookup_taxon(p, ctx)
+    types_cache = {k: v["type"] for k, v in ctx.taxon_cache.items() if v.get("type")}
+    tags["pathogen_types"] = list(dict.fromkeys(
+        pathogen_type(p, ctx.kr_raw, CFG, types_cache) for p in tags["pathogens"]))
+    tags["hosts"] = hosts
+    tags["crop_group"] = crop_group(hosts, tags["crops"])
+    tags["prohibited"] = any(normalize_name(p) in PROHIBITED for p in tags["pathogens"])
+    if ctx.kr:
+        ctx.kr.verified = {k for k, v in ctx.taxon_cache.items() if v.get("found")}
+        tags["domestic_status"] = ctx.kr.judge(tags["pathogens"], hosts)
+    else:
+        tags["domestic_status"] = None
     key = rec["doi"] or f"pmid:{rec['pmid']}"
     authors = rec["first_author"] + (" et al." if rec["n_authors"] > 1 else "")
     return {
@@ -181,9 +248,11 @@ def build_item(rec, tagger):
                else f"https://pubmed.ncbi.nlm.nih.gov/{rec['pmid']}/",
         "sources": [rec["source"]],
         **tags,
-        "domestic_status": None,   # 4단계(국내 기록 대조)에서 채움
     }
     # 초록은 태깅에만 쓰고 저장하지 않음(저작권)
+
+
+NEW_FIELDS = ("pathogens", "hosts", "pathogen_types", "crop_group", "prohibited", "domestic_status")
 
 
 def merge(existing, new_items, today):
@@ -198,6 +267,8 @@ def merge(existing, new_items, today):
                 old[k] = list(dict.fromkeys(old[k] + it[k]))
             for k in ("first_report", "seed_borne", "korea", "neighbor", "watch", "domestic_source"):
                 old[k] = old[k] or it[k]
+            for k in NEW_FIELDS:   # 판정·분류는 최신 규칙 결과로 갱신
+                old[k] = it.get(k)
         else:
             it["first_seen"] = today
             by_id[it["id"]] = it
@@ -226,8 +297,16 @@ def main():
         raw += fetch_pubmed(since, until)
 
     tagger = Tagger(CFG)
+    kr_raw = json.loads(KR_FILE.read_text(encoding="utf-8")) if KR_FILE.exists() else {"pathogens": {}, "synonyms": {}}
+    cache = json.loads(TAXON_FILE.read_text(encoding="utf-8")) if TAXON_FILE.exists() else {}
+    ctx = Context(tagger=tagger, kr=KrIndex(kr_raw) if KR_FILE.exists() else None, kr_raw=kr_raw,
+                  taxon_cache=cache, gbif_session=session)
+    if not ctx.kr:
+        print("  ! data/kr_records.json 없음 — 국내 기록 판정 생략", file=sys.stderr)
     # 같은 DOI가 두 소스에 있으면 하나로 합침 (merge 단계에서 처리)
-    candidates = [it for it in (build_item(r, tagger) for r in raw) if it]
+    candidates = [it for it in (build_item(r, ctx) for r in raw) if it]
+    TAXON_FILE.write_text(json.dumps(dict(sorted(cache.items())), ensure_ascii=False, indent=0), encoding="utf-8")
+    print(f"  GBIF 조회 {len(ctx.gbif_calls)}건")
 
     existing = []
     if DATA_FILE.exists() and not args.rebuild:
@@ -237,12 +316,20 @@ def main():
     now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     DATA_FILE.parent.mkdir(exist_ok=True)
     DATA_FILE.write_text(json.dumps({
-        "updated": now, "count": len(items), "items": items,
+        "updated": now, "count": len(items),
+        "kr_edition": kr_raw.get("edition"), "kr_fetched": kr_raw.get("fetched"),
+        "items": items,
     }, ensure_ascii=False, indent=1), encoding="utf-8")
 
     # 키워드 점검용: 아깝게 빠진 제목(신규보고·종자전염이지만 대상 작물 미검출 / 대상 작물+병원체지만 보고유형 미검출)
     kept = {it["id"] for it in candidates}
-    review = {"missing_crop": [], "missing_report_type": []}
+    review = {"missing_crop": [], "missing_report_type": [],
+              # 사람 점검용: 학명을 못 뽑았거나(판정 불가) 학명 확인이 안 된 미기록
+              "undetermined": [{"date": c["date"], "journal": c["journal"], "title": c["title"]}
+                               for c in candidates if c.get("domestic_status") == "undetermined"],
+              "unverified": [{"date": c["date"], "journal": c["journal"], "title": c["title"],
+                              "pathogens": c["pathogens"]}
+                             for c in candidates if c.get("domestic_status") == "pathogen_unrecorded_unverified"]}
     for r in raw:
         key = r["doi"] or f"pmid:{r['pmid']}"
         if key in kept:

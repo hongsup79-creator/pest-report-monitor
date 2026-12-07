@@ -84,12 +84,13 @@ GBIF_PHYLUM = {"Oomycota": "난균", "Nematoda": "선충"}
 
 
 def gbif_type(name, session):
-    """GBIF 학명 조회로 유형 판정(수집 때만 호출). 실패·불명은 None."""
+    """GBIF 학명 조회(수집 때만 호출). 반환: (유형 또는 None, 종 수준 학명 확인 여부)."""
     try:
         r = session.get("https://api.gbif.org/v1/species/match", params={"name": name}, timeout=20)
         d = r.json()
-    except Exception:  # noqa: BLE001 — 외부 조회 실패는 '미분류'로 남김
-        return None
-    if d.get("matchType") == "NONE":
-        return None
-    return GBIF_PHYLUM.get(d.get("phylum")) or GBIF_MAP.get(d.get("kingdom"))
+    except Exception:  # noqa: BLE001 — 외부 조회 실패는 '미분류'·미확인으로 남김
+        return None, False
+    if d.get("matchType") in (None, "NONE"):
+        return None, False
+    found = d.get("rank") in ("SPECIES", "SUBSPECIES", "VARIETY", "FORM") and d.get("matchType") != "HIGHERRANK"
+    return GBIF_PHYLUM.get(d.get("phylum")) or GBIF_MAP.get(d.get("kingdom")), found
