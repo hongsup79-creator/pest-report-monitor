@@ -2,1770 +2,15 @@
 "edition": "6.2판(2024)",
 "fetched": "2026-12-07",
 "pathogens": {
-"(acarallexivirus) garlic virus a": {
-"type": "바이러스",
-"hosts": [
-"allium sativum",
-"allium microdictyon"
-],
-"abbr": [
-"GarVA"
-],
-"eradicated": false
-},
-"(acarallexivirus) garlic virus b": {
-"type": "바이러스",
-"hosts": [
-"allium sativum"
-],
-"abbr": [
-"GarVB"
-],
-"eradicated": false
-},
-"(acarallexivirus) garlic virus c": {
-"type": "바이러스",
-"hosts": [
-"allium sativum"
-],
-"abbr": [
-"GarVC"
-],
-"eradicated": false
-},
-"(acarallexivirus) garlic virus d": {
-"type": "바이러스",
-"hosts": [
-"allium sativum"
-],
-"abbr": [
-"GarVD"
-],
-"eradicated": false
-},
-"(acarallexivirus) garlic virus e": {
-"type": "바이러스",
-"hosts": [
-"allium sativum"
-],
-"abbr": [
-"GarVE"
-],
-"eradicated": false
-},
-"(acarallexivirus) garlic virus x": {
-"type": "바이러스",
-"hosts": [
-"allium sativum"
-],
-"abbr": [
-"GarVX"
-],
-"eradicated": false
-},
-"(alfamovirus) alfalfa mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"solanum tuberosum",
-"capsicum annuum",
-"nicotiana tabacum",
-"impatiens balsamina",
-"glycine max",
-"vigna angularis"
-],
-"abbr": [
-"AMV"
-],
-"eradicated": false
-},
-"(allexivirus) garlic mite borne mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"allium sativum"
-],
-"abbr": [
-"GarMbMV"
-],
-"eradicated": false
-},
-"(allexivirus) shallot virus x": {
-"type": "바이러스",
-"hosts": [
-"allium sativum"
-],
-"abbr": [
-"ShVX"
-],
-"eradicated": false
-},
-"(alphacarmovirus) carnation mottle virus": {
-"type": "바이러스",
-"hosts": [
-"lilium longiflorum",
-"dianthus caryophyllus"
-],
-"abbr": [
-"CarMV"
-],
-"eradicated": false
-},
-"(alphaendornavirus) fagopyrum": {
-"type": "바이러스",
-"hosts": [
-"fagopyrum esculentum"
-],
-"abbr": [
-"FeEV2"
-],
-"eradicated": false
-},
-"(alphaendornavirus) hordeum": {
-"type": "바이러스",
-"hosts": [
-"hordeum vulgare"
-],
-"abbr": [
-"HvEV"
-],
-"eradicated": false
-},
-"(alphanecrovirus) olive mild mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"tulipa gesneriana"
-],
-"abbr": [
-"OMMV"
-],
-"eradicated": false
-},
-"(amalgavirus) southern tomato virus": {
-"type": "바이러스",
-"hosts": [
-"solanum lycopersicum"
-],
-"abbr": [
-"STV"
-],
-"eradicated": false
-},
-"(ampelovirus) grapevine leafroll associated virus 1": {
-"type": "바이러스",
-"hosts": [
-"vitis vinifera"
-],
-"abbr": [
-"GLRaV-1"
-],
-"eradicated": false
-},
-"(ampelovirus) grapevine leafroll associated virus 3": {
-"type": "바이러스",
-"hosts": [
-"vitis vinifera"
-],
-"abbr": [
-"GLRaV-3"
-],
-"eradicated": false
-},
-"(ampelovirus) grapevine leafroll virus": {
-"type": "바이러스",
-"hosts": [
-"vitis vinifera"
-],
-"abbr": [
-"GLRaV"
-],
-"eradicated": false
-},
-"(ampelovirus) little cherry virus 2": {
-"type": "바이러스",
-"hosts": [
-"prunus avium"
-],
-"abbr": [
-"LChV2"
-],
-"eradicated": false
-},
-"(ampelovirus) plum bark necrosis stem pitting associated virus": {
-"type": "바이러스",
-"hosts": [
-"prunus persica",
-"prunus salicina"
-],
-"abbr": [
-"PBNSPaV"
-],
-"eradicated": false
-},
-"(apscaviroid) apple scar skin viroid": {
-"type": "바이러스",
-"hosts": [
-"malus pumila"
-],
-"abbr": [
-"ASSVd"
-],
-"eradicated": false
-},
-"(apscaviroid) grapevine yellow speckle viroid 1": {
-"type": "바이러스",
-"hosts": [
-"vitis vinifera"
-],
-"abbr": [
-"GYSVd-1"
-],
-"eradicated": false
-},
-"(begomovirus) euphorbia leaf curl virus": {
-"type": "바이러스",
-"hosts": [
-"carica papaya",
-"euphorbia pulcherrima"
-],
-"abbr": [
-"EuLCV"
-],
-"eradicated": false
-},
-"(begomovirus) honeysuckle yellow vein virus": {
-"type": "바이러스",
-"hosts": [
-"solanum lycopersicum"
-],
-"abbr": [
-"HYVV"
-],
-"eradicated": false
-},
-"(begomovirus) papaya leaf curl guandong virus": {
-"type": "바이러스",
-"hosts": [
-"capsicum annuum"
-],
-"abbr": [
-"PaLCuGdV"
-],
-"eradicated": false
-},
-"(begomovirus) papaya leaf curl virus": {
-"type": "바이러스",
-"hosts": [
-"carica papaya"
-],
-"abbr": [
-"PaLCuV"
-],
-"eradicated": false
-},
-"(begomovirus) sweet potato golden vein associated virus": {
-"type": "바이러스",
-"hosts": [
-"ipomoea batatas"
-],
-"abbr": [
-"SPGVaV"
-],
-"eradicated": false
-},
-"(begomovirus) sweet potato leaf curl virus": {
-"type": "바이러스",
-"hosts": [
-"ipomoea batatas"
-],
-"abbr": [
-"SPLCV"
-],
-"eradicated": false
-},
-"(begomovirus) tobacco leaf curl virus": {
-"type": "바이러스",
-"hosts": [
-"solanum lycopersicum"
-],
-"abbr": [
-"TLCV"
-],
-"eradicated": false
-},
-"(begomovirus) tomato yellow leaf curl virus": {
-"type": "바이러스",
-"hosts": [
-"capsicum annuum",
-"lamium amplexicaule",
-"eustoma grandiflorum",
-"petasites japonicus",
-"lagenaria leucantha",
-"aster yomena",
-"glycine max",
-"solanum lycopersicum"
-],
-"abbr": [
-"TYLCV"
-],
-"eradicated": false
-},
-"(betapartitivirus) pleurotus ostreatus virus 1": {
-"type": "바이러스",
-"hosts": [
-"pleurotus ostreatus"
-],
-"abbr": [
-"POV1"
-],
-"eradicated": false
-},
-"(bymovirus) barley mild mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"hordeum vulgare"
-],
-"abbr": [
-"BaMMV"
-],
-"eradicated": false
-},
-"(capillovirus) apple stem grooving virus": {
-"type": "바이러스",
-"hosts": [
-"pyrus pyrifolia",
-"prunus persica",
-"malus pumila",
-"averrhoa carambola",
-"cnidium officinale"
-],
-"abbr": [
-"ASGV"
-],
-"eradicated": false
-},
-"(capillovirus) apple stem pitting virus": {
-"type": "바이러스",
-"hosts": [
-"pyrus pyrifolia",
-"malus pumila"
-],
-"abbr": [
-"ASPV"
-],
-"eradicated": false
-},
-"(capillovirus) cherry virus a": {
-"type": "바이러스",
-"hosts": [
-"prunus mume",
-"prunus avium"
-],
-"abbr": [
-"CVA"
-],
-"eradicated": false
-},
-"(capillovirus) citrus tatter leaf virus": {
-"type": "바이러스",
-"hosts": [
-"citrus spp."
-],
-"abbr": [
-"CTLV"
-],
-"eradicated": false
-},
-"(capillovirus) mume virus a": {
-"type": "바이러스",
-"hosts": [
-"prunus mume"
-],
-"abbr": [
-"MuVA"
-],
-"eradicated": false
-},
-"(carlavirus) butterbur mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"petasites japonicus"
-],
-"abbr": [
-"ButMV"
-],
-"eradicated": false
-},
-"(carlavirus) carnation latent virus": {
-"type": "바이러스",
-"hosts": [
-"dianthus caryophyllus"
-],
-"abbr": [
-"CLV"
-],
-"eradicated": false
-},
-"(carlavirus) chrysanthemum virus b": {
-"type": "바이러스",
-"hosts": [
-"dendranthema morifolium"
-],
-"abbr": [
-"CVB"
-],
-"eradicated": false
-},
-"(carlavirus) daphne virus s": {
-"type": "바이러스",
-"hosts": [
-"daphne odora"
-],
-"abbr": [
-"DVS"
-],
-"eradicated": false
-},
-"(carlavirus) garlic common latent virus": {
-"type": "바이러스",
-"hosts": [
-"allium ampeloprasum",
-"allium sativum"
-],
-"abbr": [
-"GarCLV"
-],
-"eradicated": false
-},
-"(carlavirus) garlic latent virus": {
-"type": "바이러스",
-"hosts": [
-"allium sativum"
-],
-"abbr": [
-"GarLV"
-],
-"eradicated": false
-},
-"(carlavirus) hop mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"humulus lupulus"
-],
-"abbr": [
-"HpMV"
-],
-"eradicated": false
-},
-"(carlavirus) hydrangea chlorotic mottle virus": {
-"type": "바이러스",
-"hosts": [
-"hydrangea serrata",
-"hydrangea macrophylla"
-],
-"abbr": [
-"HdCMV"
-],
-"eradicated": false
-},
-"(carlavirus) kalanchoe latent virus": {
-"type": "바이러스",
-"hosts": [
-"phaseolus vulgaris"
-],
-"abbr": [
-"KLV"
-],
-"eradicated": false
-},
-"(carlavirus) lily symptomless virus": {
-"type": "바이러스",
-"hosts": [
-"lilium longiflorum"
-],
-"abbr": [
-"LSV"
-],
-"eradicated": false
-},
-"(carlavirus) passiflora latent virus": {
-"type": "바이러스",
-"hosts": [
-"diospyros kaki"
-],
-"abbr": [
-"PLV"
-],
-"eradicated": true
-},
-"(carlavirus) poplar mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"populus deltoides"
-],
-"abbr": [
-"PopMV"
-],
-"eradicated": false
-},
-"(carlavirus) potato virus m": {
-"type": "바이러스",
-"hosts": [
-"solanum tuberosum"
-],
-"abbr": [
-"PVM"
-],
-"eradicated": false
-},
-"(carlavirus) potato virus s": {
-"type": "바이러스",
-"hosts": [
-"solanum tuberosum"
-],
-"abbr": [
-"PVS"
-],
-"eradicated": false
-},
-"(carlavirus) shallot latent virus": {
-"type": "바이러스",
-"hosts": [
-"allium microdictyon"
-],
-"abbr": [
-"SLV"
-],
-"eradicated": false
-},
-"(caulimovirus) cauliflower mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"raphanus sativus"
-],
-"abbr": [
-"CaMV"
-],
-"eradicated": false
-},
-"(caulimovirus) strawberry vein bending virus": {
-"type": "바이러스",
-"hosts": [
-"fragaria ×"
-],
-"abbr": [
-"SVBV"
-],
-"eradicated": false
-},
-"(citrivirus) citrus leaf blotch virus": {
-"type": "바이러스",
-"hosts": [
-"citrus spp.",
-"viburnum lentago",
-"averrhoa carambola"
-],
-"abbr": [
-"CLBV"
-],
-"eradicated": false
-},
-"(citrivirus) citrus leaf blotch virus 2": {
-"type": "바이러스",
-"hosts": [
-"citrus spp."
-],
-"abbr": [
-"CLBV2"
-],
-"eradicated": false
-},
-"(closterovirus) citrus tristeza virus": {
-"type": "바이러스",
-"hosts": [
-"citrus spp.",
-"citrus junos"
-],
-"abbr": [
-"CTV"
-],
-"eradicated": false
-},
-"(closterovirus) rehmannia virus 1": {
-"type": "바이러스",
-"hosts": [
-"rehmannia glutinosa"
-],
-"abbr": [
-"ReV1"
-],
-"eradicated": false
-},
-"(cocadviroid) hop latent viroid": {
-"type": "바이러스",
-"hosts": [
-"humulus lupulus"
-],
-"abbr": [
-"HLVd"
-],
-"eradicated": false
-},
-"(coleviroid) coleus blumei viroid": {
-"type": "바이러스",
-"hosts": [
-"plectranthus scutellarioides"
-],
-"abbr": [
-"CBVd"
-],
-"eradicated": false
-},
-"(comovirus) cowpea mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"vigna unguiculata",
-"glycine max"
-],
-"abbr": [
-"CPMV"
-],
-"eradicated": false
-},
-"(comovirus) radish mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"raphanus sativus"
-],
-"abbr": [
-"RaMV"
-],
-"eradicated": false
-},
-"(comovirus) squash mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"cucurbita moschata"
-],
-"abbr": [
-"SqMV"
-],
-"eradicated": false
-},
-"(crinivirus) strawberry pallidosis associated virus": {
-"type": "바이러스",
-"hosts": [
-"fragaria ×"
-],
-"abbr": [
-"SPaV"
-],
-"eradicated": false
-},
-"(crinivirus) sweet potato chlorotic stunt virus": {
-"type": "바이러스",
-"hosts": [
-"ipomoea batatas"
-],
-"abbr": [
-"SPCSV"
-],
-"eradicated": false
-},
-"(crinivirus) tomato chlorosis virus": {
-"type": "바이러스",
-"hosts": [
-"chenopodium album",
-"phytolacca americana",
-"stellaria media",
-"rorippa palustris"
-],
-"abbr": [
-"ToCV"
-],
-"eradicated": false
-},
-"(cucumovirus) cucumber mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"rorippa indica",
-"teucrium japonicum",
-"forsythia koreana",
-"celosia argentea",
-"nepeta cataria",
-"capsicum annuum",
-"callistephus chinensis",
-"gladiolus ×",
-"jeffersonia dubia",
-"cudrania tricuspidata",
-"sedirea japonica",
-"ipomoea nil",
-"nandina domestica",
-"dahlia pinnata",
-"commelina communis",
-"daucus carota",
-"xanthium strumarium",
-"vigna unguiculata",
-"arachis hypogaea",
-"allium sativum",
-"dioscorea sp.",
-"celosia cristata",
-"petasites japonicus",
-"fagopyrum esculentum",
-"gynura procumbens",
-"raphanus sativus",
-"bidens frondosa",
-"phytolacca americana",
-"ocimum basilicum",
-"metaplexis japonica",
-"brassica rapa",
-"lilium longiflorum",
-"tetragonia tetragonoides",
-"impatiens balsamina",
-"clematis apiifolia",
-"beta vulgaris",
-"corydalis speciosa",
-"dendranthema boreale",
-"isodon inflexus",
-"salvia officinalis",
-"lactuca sativa",
-"calanthe discolor",
-"vigna angularis",
-"zingiber officinale",
-"dendrobium sp.",
-"perilla frutescens",
-"hydrangea macrophylla",
-"citrullus lanatus",
-"luffa cylindrica",
-"lobelia chinensis",
-"matthiola incana",
-"spinacia oleracea",
-"aster yomena",
-"hippeastrum puniceum",
-"impatiens walleriana",
-"saintpaulia ionantha",
-"houttuynia cordata",
-"cymbidium spp.",
-"momordica charantia",
-"cucumis sativus",
-"zea mays",
-"angelica acutiloba",
-"gentiana scabra",
-"rudbeckia hirta",
-"cucurbita pepo",
-"vinca rosea",
-"carthamus tinctorius",
-"phytolacca acinosa",
-"plantago asiatica",
-"pimpinella brachycarpa",
-"cucumis melo",
-"tagetes erecta",
-"glycine max",
-"atractylodes macrocephala",
-"datura innoxia",
-"farfugium japonicum",
-"trifolium repens",
-"solanum lycopersicum",
-"phryma leptostachya",
-"phaius sp.",
-"petunia spp.",
-"lagenaria leucantha",
-"freesia refracta",
-"lilium tsingtauense",
-"trichosanthes kirilowii",
-"cucurbita moschata",
-"phalaenopsis spp.",
-"canna ×"
-],
-"abbr": [
-"CMV",
-"CMV-wVa"
-],
-"eradicated": false
-},
-"(cucumovirus) peanut stunt virus": {
-"type": "바이러스",
-"hosts": [
-"arachis hypogaea",
-"robinia pseudoacacia",
-"glycine max",
-"trifolium repens"
-],
-"abbr": [
-"PSV"
-],
-"eradicated": false
-},
-"(cucumovirus) tomato aspermy virus": {
-"type": "바이러스",
-"hosts": [
-"dendranthema zawadskii",
-"dendranthema morifolium"
-],
-"abbr": [
-"TAV"
-],
-"eradicated": false
-},
-"(cytorhabdovirus) barley": {
-"type": "바이러스",
-"hosts": [
-"hordeum vulgare"
-],
-"abbr": [
-"BYSMV"
-],
-"eradicated": false
-},
-"(cytorhabdovirus) northern cereal mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"hordeum vulgare",
-"setaria italica"
-],
-"abbr": [
-"NCMV"
-],
-"eradicated": false
-},
-"(cytorhabdovirus) persimmon virus a": {
-"type": "바이러스",
-"hosts": [
-"diospyros kaki"
-],
-"abbr": [
-"PeVA"
-],
-"eradicated": false
-},
-"(deltapartitivirus) pyrus pyrifolia cryptic virus": {
-"type": "바이러스",
-"hosts": [
-"pyrus pyrifolia"
-],
-"abbr": [
-"PpCV"
-],
-"eradicated": false
-},
-"(dichorhavirus) orchid fleck virus": {
-"type": "바이러스",
-"hosts": [
-"dendrobium sp.",
-"cymbidium spp.",
-"oncidium sp.",
-"zygopetalum sp.",
-"cattleya spp.",
-"phalaenopsis spp."
-],
-"abbr": [
-"OFV"
-],
-"eradicated": false
-},
-"(emaravirus) jujube yellow mottle associated virus": {
-"type": "바이러스",
-"hosts": [
-"ziziphus jujuba"
-],
-"abbr": [
-"JYMaV"
-],
-"eradicated": false
-},
-"(emaravirus) perilla mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"perilla frutescens"
-],
-"abbr": [
-"PerMV"
-],
-"eradicated": false
-},
-"(enamovirus) citrus vein enation virus": {
-"type": "바이러스",
-"hosts": [
-"citrus spp.",
-"citrus junos"
-],
-"abbr": [
-"CVEV"
-],
-"eradicated": false
-},
-"(enamovirus) clover yellow vein virus": {
-"type": "바이러스",
-"hosts": [
-"gladiolus ×",
-"glycine max",
-"trifolium repens"
-],
-"abbr": [
-"ClYVV"
-],
-"eradicated": false
-},
-"(fabavirus) broad bean wilt virus 2": {
-"type": "바이러스",
-"hosts": [
-"capsicum annuum",
-"vigna unguiculata",
-"dioscorea bulbifera",
-"perilla frutescens",
-"digitalis purpurea",
-"dioscorea polystachya",
-"petasites japonicus",
-"fagopyrum esculentum",
-"chenopodium album",
-"gynura procumbens",
-"stellaria media",
-"achyranthes bidentata",
-"spinacia oleracea",
-"linum usitatissimum",
-"gentiana scabra",
-"leonurus japonicus",
-"vicia faba",
-"rehmannia glutinosa",
-"sesamum indicum",
-"plantago lanceolata",
-"petunia spp."
-],
-"abbr": [
-"BBWV2"
-],
-"eradicated": false
-},
-"(fabavirus) cherry virus f": {
-"type": "바이러스",
-"hosts": [
-"prunus mume",
-"prunus avium"
-],
-"abbr": [
-"CVF"
-],
-"eradicated": false
-},
-"(fabavirus) cirsium virus a": {
-"type": "바이러스",
-"hosts": [
-"cirsium setidens"
-],
-"abbr": [
-"CiVA"
-],
-"eradicated": false
-},
-"(fabavirus) grapevine": {
-"type": "바이러스",
-"hosts": [
-"vitis vinifera",
-"vitis spp."
-],
-"abbr": [
-"GFabV"
-],
-"eradicated": false
-},
-"(fabavirus) peach leaf pitting associated virus": {
-"type": "바이러스",
-"hosts": [
-"prunus persica"
-],
-"abbr": [
-"PLPaV"
-],
-"eradicated": false
-},
-"(fijivirus) rice black streaked dwarf virus": {
-"type": "바이러스",
-"hosts": [
-"avena sativa",
-"panicum miliaceum",
-"triticum aestivum",
-"oryza sativa",
-"sorghum bicolor",
-"zea mays",
-"setaria italica"
-],
-"abbr": [
-"RBSDV"
-],
-"eradicated": false
-},
-"(foveavirus) apple green crinkle associated virus": {
-"type": "바이러스",
-"hosts": [
-"pyrus pyrifolia",
-"malus pumila"
-],
-"abbr": [
-"AGCaV"
-],
-"eradicated": false
-},
-"(foveavirus) apricot latent virus": {
-"type": "바이러스",
-"hosts": [
-"malus pumila"
-],
-"abbr": [
-"ApLV"
-],
-"eradicated": false
-},
-"(foveavirus) asian prunus virus": {
-"type": "바이러스",
-"hosts": [
-"prunus persica"
-],
-"abbr": [
-"APV"
-],
-"eradicated": false
-},
-"(foveavirus) asian prunus virus 2": {
-"type": "바이러스",
-"hosts": [
-"prunus mume"
-],
-"abbr": [
-"APV2"
-],
-"eradicated": false
-},
-"(foveavirus) grapevine rupestris stem pitting associated virus": {
-"type": "바이러스",
-"hosts": [
-"vitis vinifera"
-],
-"abbr": [
-"GRSPaV"
-],
-"eradicated": false
-},
-"(furovirus) soil borne wheat mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"triticum aestivum",
-"hordeum vulgare"
-],
-"abbr": [
-"SBWMV"
-],
-"eradicated": false
-},
-"(gammacarmovirus) melon necrotic spot virus": {
-"type": "바이러스",
-"hosts": [
-"citrullus lanatus",
-"cucumis melo"
-],
-"abbr": [
-"MNSV"
-],
-"eradicated": false
-},
-"(gammacarmovirus) soybean yellow mottle mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"vigna angularis",
-"glycine max"
-],
-"abbr": [
-"SYMMV"
-],
-"eradicated": false
-},
-"(grablovirus) grapevine red blotch associated virus": {
-"type": "바이러스",
-"hosts": [
-"vitis vinifera"
-],
-"abbr": [
-"GRBV"
-],
-"eradicated": false
-},
-"(hordeivirus) barley stripe mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"hordeum vulgare"
-],
-"abbr": [
-"BSMV"
-],
-"eradicated": false
-},
-"(hostuviroid) hop stunt viroid": {
-"type": "바이러스",
-"hosts": [
-"solanum tuberosum",
-"citrus spp.",
-"prunus mume",
-"prunus persica",
-"prunus salicina",
-"vigna angularis",
-"vitis vinifera",
-"humulus lupulus"
-],
-"abbr": [
-"HSVd"
-],
-"eradicated": false
-},
-"(ilarvirus) apple mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"malus pumila"
-],
-"abbr": [
-"ApMV"
-],
-"eradicated": false
-},
-"(ilarvirus) apple necrotic mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"malus pumila"
-],
-"abbr": [
-"ApNMV"
-],
-"eradicated": false
-},
-"(ilarvirus) blackberry chlorotic ringspot virus": {
-"type": "바이러스",
-"hosts": [
-"rubus coreanus"
-],
-"abbr": [
-"BCRV"
-],
-"eradicated": false
-},
-"(ilarvirus) prunus necrotic ringspot virus": {
-"type": "바이러스",
-"hosts": [
-"prunus persica"
-],
-"abbr": [
-"PNRSV"
-],
-"eradicated": false
-},
-"(ipomovirus) sweet potato mild mottle virus": {
-"type": "바이러스",
-"hosts": [
-"ipomoea batatas"
-],
-"abbr": [
-"SPMMV"
-],
-"eradicated": false
-},
-"(luteovirus) apple": {
-"type": "바이러스",
-"hosts": [
-"malus pumila"
-],
-"abbr": [
-"ALV-1"
-],
-"eradicated": false
-},
-"(luteovirus) barley yellow dwarf virus": {
-"type": "바이러스",
-"hosts": [
-"hordeum vulgare"
-],
-"abbr": [
-"BYDV"
-],
-"eradicated": false
-},
-"(luteovirus) barley yellow dwarf virus pas": {
-"type": "바이러스",
-"hosts": [
-"avena sativa"
-],
-"abbr": [
-"BYDV-PAS"
-],
-"eradicated": false
-},
-"(luteovirus) barley yellow dwarf virus pav": {
-"type": "바이러스",
-"hosts": [
-"avena sativa",
-"hordeum vulgare"
-],
-"abbr": [
-"BYDV-PAV"
-],
-"eradicated": false
-},
-"(luteovirus) nectarine stem pitting associated virus": {
-"type": "바이러스",
-"hosts": [
-"prunus persica"
-],
-"abbr": [
-"NSPaV"
-],
-"eradicated": false
-},
-"(luteovirus) soybean dwarf virus": {
-"type": "바이러스",
-"hosts": [
-"glycine max"
-],
-"abbr": [
-"SDV"
-],
-"eradicated": false
-},
-"(machlomovirus) maize chlorotic mottle virus": {
-"type": "바이러스",
-"hosts": [
-"setaria italica"
-],
-"abbr": [
-"NCMV"
-],
-"eradicated": false
-},
-"(macluravirus) chinese yam necrotic mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"dioscorea polystachya",
-"dioscorea sp."
-],
-"abbr": [
-"ChYNMV"
-],
-"eradicated": false
-},
-"(maculavirus) grapevine fleck virus": {
-"type": "바이러스",
-"hosts": [
-"vitis vinifera"
-],
-"abbr": [
-"GFkV"
-],
-"eradicated": false
-},
-"(maldovirus) grapevine": {
-"type": "바이러스",
-"hosts": [
-"vitis vinifera",
-"vitis spp."
-],
-"abbr": [
-"GGVA"
-],
-"eradicated": false
-},
-"(marafivirus) grapevine rupestris vein feathering virus": {
-"type": "바이러스",
-"hosts": [
-"vitis vinifera"
-],
-"abbr": [
-"GRVFV"
-],
-"eradicated": false
-},
-"(marafivirus) grapevine syrah virus 1": {
-"type": "바이러스",
-"hosts": [
-"vitis vinifera"
-],
-"abbr": [
-"GSyV1"
-],
-"eradicated": false
-},
-"(mastrevirus) sweet": {
-"type": "바이러스",
-"hosts": [
-"ipomoea batatas"
-],
-"abbr": [
-"SPSMV-1"
-],
-"eradicated": false
-},
-"(nanovirus) milk vetch dwarf virus": {
-"type": "바이러스",
-"hosts": [
-"lilium longiflorum",
-"carica papaya"
-],
-"abbr": [
-"MVDV"
-],
-"eradicated": false
-},
-"(nepovirus) blueberry leaf mottle virus": {
-"type": "바이러스",
-"hosts": [
-"vaccinium corymbosum",
-"vitis vinifera"
-],
-"abbr": [
-"BLMoV"
-],
-"eradicated": false
-},
-"(nepovirus) cycas necrotic stunt virus": {
-"type": "바이러스",
-"hosts": [
-"daphne odora"
-],
-"abbr": [
-"CNSV"
-],
-"eradicated": false
-},
-"(nucleorhabdovirus) apple rootstock virus a": {
-"type": "바이러스",
-"hosts": [
-"malus pumila"
-],
-"abbr": [
-"ApRVA"
-],
-"eradicated": false
-},
-"(ophiovirus) freesia sneak virus": {
-"type": "바이러스",
-"hosts": [
-"freesia refracta"
-],
-"abbr": [
-"FreSV"
-],
-"eradicated": false
-},
-"(orthotospovirus) chrysanthemum": {
-"type": "바이러스",
-"hosts": [
-"dendranthema morifolium"
-],
-"abbr": [
-"CSNV"
-],
-"eradicated": false
-},
-"(orthotospovirus) impatiens": {
-"type": "바이러스",
-"hosts": [
-"plantago asiatica",
-"hoya carnosa"
-],
-"abbr": [
-"INSV"
-],
-"eradicated": false
-},
-"(orthotospovirus) tomato spotted wilt virus": {
-"type": "바이러스",
-"hosts": [
-"solanum tuberosum",
-"brassica juncea",
-"capsicum annuum",
-"eutrema japonicum",
-"callistephus chinensis",
-"dendranthema morifolium",
-"dahlia pinnata",
-"perilla frutescens",
-"arachis hypogaea",
-"celosia cristata",
-"petasites japonicus",
-"metaplexis japonica",
-"zinnia violacea",
-"stellaria media",
-"impatiens balsamina",
-"iris sanguinea",
-"lactuca sativa",
-"brassica sp.",
-"chrysanthemum coronarium",
-"ixeridium dentatum",
-"cucumis sativus",
-"peperomia obtusifolia",
-"pisum sativum",
-"lactuca indica",
-"arctium lappa",
-"allium ×",
-"sesamum indicum",
-"cucumis melo",
-"brugmansia suaveolens",
-"cichorium intybus",
-"glycine max",
-"solanum lycopersicum",
-"trichosanthes kirilowii",
-"cucurbita moschata",
-"hoya carnosa",
-"humulus japonicus"
-],
-"abbr": [
-"TSWV"
-],
-"eradicated": false
-},
-"(pelamoviroid) apple hammerhead viroid": {
-"type": "바이러스",
-"hosts": [
-"malus pumila"
-],
-"abbr": [
-"AHVd"
-],
-"eradicated": false
-},
-"(pelamoviroid) chrysanthemum chlorotic mottle viroid": {
-"type": "바이러스",
-"hosts": [
-"dendranthema morifolium"
-],
-"abbr": [
-"CCMVd"
-],
-"eradicated": false
-},
-"(pelamoviroid) peach latent mosaic viroid": {
-"type": "바이러스",
-"hosts": [
-"prunus mume",
-"prunus persica"
-],
-"abbr": [
-"PLMVd"
-],
-"eradicated": false
-},
-"(phytoreovirus) rice dwarf virus": {
-"type": "바이러스",
+"achlya prolifera": {
+"type": "곰팡이",
 "hosts": [
 "oryza sativa"
 ],
-"abbr": [
-"RDV"
-],
+"abbr": [],
 "eradicated": false
 },
-"(polerovirus) barley virus g": {
-"type": "바이러스",
-"hosts": [
-"panicum miliaceum",
-"hordeum vulgare",
-"setaria italica"
-],
-"abbr": [
-"BVG"
-],
-"eradicated": false
-},
-"(polerovirus) beet western yellows virus": {
-"type": "바이러스",
-"hosts": [
-"capsicum annuum",
-"raphanus sativus"
-],
-"abbr": [
-"BWYV"
-],
-"eradicated": false
-},
-"(polerovirus) cereal yellow dwarf virus": {
-"type": "바이러스",
-"hosts": [
-"panicum miliaceum"
-],
-"abbr": [
-"CYDV"
-],
-"eradicated": false
-},
-"(polerovirus) cotton leafroll dwarf virus": {
-"type": "바이러스",
-"hosts": [
-"hibiscus syriacus"
-],
-"abbr": [
-"CLRDV"
-],
-"eradicated": false
-},
-"(polerovirus) cucurbit aphid borne yellows virus": {
-"type": "바이러스",
-"hosts": [
-"momordica charantia",
-"cucumis sativus",
-"cucumis melo"
-],
-"abbr": [
-"CABYV"
-],
-"eradicated": false
-},
-"(polerovirus) maize yellow mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"panicum miliaceum",
-"sorghum bicolor"
-],
-"abbr": [
-"MaYMV"
-],
-"eradicated": false
-},
-"(polerovirus) panicum distortion mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"panicum miliaceum"
-],
-"abbr": [
-"PDMV"
-],
-"eradicated": false
-},
-"(polerovirus) pepper vein chlorosis virus": {
-"type": "바이러스",
-"hosts": [
-"capsicum annuum"
-],
-"abbr": [
-"PVCV"
-],
-"eradicated": false
-},
-"(polerovirus) potato leafroll virus": {
-"type": "바이러스",
-"hosts": [
-"solanum tuberosum"
-],
-"abbr": [
-"PLRV"
-],
-"eradicated": false
-},
-"(polerovirus) setaria yellow dwarf virus": {
-"type": "바이러스",
-"hosts": [
-"setaria italica"
-],
-"abbr": [
-"SeYDV"
-],
-"eradicated": false
-},
-"(polerovirus) strawberry": {
-"type": "바이러스",
-"hosts": [
-"fragaria ×"
-],
-"abbr": [
-"SPV1"
-],
-"eradicated": false
-},
-"(polerovirus) sugarcane yellow leaf virus": {
-"type": "바이러스",
-"hosts": [
-"triticum aestivum"
-],
-"abbr": [
-"ScYLV"
-],
-"eradicated": false
-},
-"(pomovirus) potato mop top virus": {
-"type": "바이러스",
-"hosts": [
-"solanum tuberosum"
-],
-"abbr": [
-"PMTV"
-],
-"eradicated": false
-},
-"(pospiviroid) chrysanthemum stunt viroid": {
-"type": "바이러스",
-"hosts": [
-"dendranthema morifolium"
-],
-"abbr": [
-"CSVd"
-],
-"eradicated": false
-},
-"(pospiviroid) potato spindle tuber viroid": {
-"type": "바이러스",
-"hosts": [
-"solanum tuberosum"
-],
-"abbr": [
-"PSTVd"
-],
-"eradicated": true
-},
-"(potexvirus) cactus virus x": {
-"type": "바이러스",
-"hosts": [
-"ferocactus sp.",
-"musa ×",
-"gymnocalycium mihanovichii",
-"hylocereus undatus",
-"selenicereus triangularis"
-],
-"abbr": [
-"CVX"
-],
-"eradicated": false
-},
-"(potexvirus) cymbidium mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"vanda sp.",
-"cymbidium goeringii",
-"calanthe discolor",
-"dendrobium sp.",
-"cymbidium spp.",
-"epidendrum sp.",
-"odontoglossum sp.",
-"oncidium sp.",
-"zygopetalum sp.",
-"cattleya spp.",
-"cymbidium kanran",
-"phalaenopsis spp."
-],
-"abbr": [
-"CymMV"
-],
-"eradicated": false
-},
-"(potexvirus) hosta virus x": {
-"type": "바이러스",
-"hosts": [
-"hosta longipes",
-"hosta plantaginea",
-"hosta minor"
-],
-"abbr": [
-"HVX"
-],
-"eradicated": false
-},
-"(potexvirus) hydrangea ringspot virus": {
-"type": "바이러스",
-"hosts": [
-"hydrangea serrata",
-"hydrangea macrophylla"
-],
-"abbr": [
-"HdRSV"
-],
-"eradicated": false
-},
-"(potexvirus) narcissus mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"narcissus tazetta"
-],
-"abbr": [
-"NMV"
-],
-"eradicated": false
-},
-"(potexvirus) pepino mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"solanum lycopersicum"
-],
-"abbr": [
-"PepMV"
-],
-"eradicated": false
-},
-"(potexvirus) pitaya virus x": {
-"type": "바이러스",
-"hosts": [
-"selenicereus undatus"
-],
-"abbr": [
-"PiVX"
-],
-"eradicated": false
-},
-"(potexvirus) plantago asiatica mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"rehmannia glutinosa",
-"plantago asiatica"
-],
-"abbr": [
-"PlAMV"
-],
-"eradicated": false
-},
-"(potexvirus) potato virus x": {
-"type": "바이러스",
-"hosts": [
-"solanum tuberosum",
-"capsicum annuum",
-"nicotiana tabacum",
-"rehmannia glutinosa",
-"plantago asiatica",
-"fritillaria ussuriensis"
-],
-"abbr": [
-"PVX"
-],
-"eradicated": false
-},
-"(potexvirus) strawberry mild yellow edge virus": {
-"type": "바이러스",
-"hosts": [
-"fragaria ×"
-],
-"abbr": [
-"SMYEV"
-],
-"eradicated": false
-},
-"(potexvirus) tulip virus x": {
-"type": "바이러스",
-"hosts": [
-"tulipa gesneriana"
-],
-"abbr": [
-"TVX"
-],
-"eradicated": false
-},
-"(potexvirus) white clover mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"trifolium repens"
-],
-"abbr": [
-"WClMV"
-],
-"eradicated": false
-},
-"(potexvirus) zygocactus virus x": {
-"type": "바이러스",
-"hosts": [
-"selenicereus undatus"
-],
-"abbr": [
-"ZyVX"
-],
-"eradicated": false
-},
-"(potyvirus) achyranthes virus a": {
+"achyranthes virus a": {
 "type": "바이러스",
 "hosts": [
 "achyranthes bidentata"
@@ -1773,1200 +18,6 @@
 "abbr": [
 "AcVA"
 ],
-"eradicated": false
-},
-"(potyvirus) alstroemeria mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"alstroemeria spp."
-],
-"abbr": [
-"AlMV"
-],
-"eradicated": false
-},
-"(potyvirus) bean common mosaic necrosis virus": {
-"type": "바이러스",
-"hosts": [
-"glycine max"
-],
-"abbr": [
-"BCMNV"
-],
-"eradicated": false
-},
-"(potyvirus) bean common mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"phaseolus vulgaris",
-"cudrania tricuspidata",
-"vigna radiata",
-"arachis hypogaea",
-"dendrobium sp.",
-"vicia faba",
-"glycine max",
-"vigna angularis"
-],
-"abbr": [
-"BCMV"
-],
-"eradicated": false
-},
-"(potyvirus) bean yellow mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"gladiolus ×",
-"calanthe discolor",
-"cymbidium spp.",
-"trifolium repens",
-"freesia sp."
-],
-"abbr": [
-"BYMV"
-],
-"eradicated": false
-},
-"(potyvirus) brugmansia mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"brugmansia sp."
-],
-"abbr": [
-"BruMV"
-],
-"eradicated": false
-},
-"(potyvirus) callistephus mottle virus": {
-"type": "바이러스",
-"hosts": [
-"callistephus chinensis"
-],
-"abbr": [
-"CalMV"
-],
-"eradicated": false
-},
-"(potyvirus) carnation vein mottle virus": {
-"type": "바이러스",
-"hosts": [
-"dianthus caryophyllus"
-],
-"abbr": [
-"CVMV"
-],
-"eradicated": false
-},
-"(potyvirus) clover yellow vein virus": {
-"type": "바이러스",
-"hosts": [
-"dendrobium sp.",
-"canavalia ensiformis"
-],
-"abbr": [
-"ClYVV"
-],
-"eradicated": false
-},
-"(potyvirus) colombian datura virus": {
-"type": "바이러스",
-"hosts": [
-"brugmansia suaveolens"
-],
-"abbr": [
-"CDV"
-],
-"eradicated": false
-},
-"(potyvirus) daphne mottle virus": {
-"type": "바이러스",
-"hosts": [
-"daphne odora"
-],
-"abbr": [
-"DapMoV"
-],
-"eradicated": false
-},
-"(potyvirus) daphne virus y": {
-"type": "바이러스",
-"hosts": [
-"daphne odora"
-],
-"abbr": [
-"DVY"
-],
-"eradicated": false
-},
-"(potyvirus) dasheen mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"zantedeschia sp.",
-"colocasia esculenta"
-],
-"abbr": [
-"DsMV"
-],
-"eradicated": false
-},
-"(potyvirus) freesia mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"freesia refracta"
-],
-"abbr": [
-"FreMV"
-],
-"eradicated": false
-},
-"(potyvirus) garlic mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"allium sativum"
-],
-"abbr": [
-"GarMV"
-],
-"eradicated": false
-},
-"(potyvirus) habenaria mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"plantago asiatica"
-],
-"abbr": [
-"HaMV"
-],
-"eradicated": false
-},
-"(potyvirus) impatiens flower break virus": {
-"type": "바이러스",
-"hosts": [
-"impatiens balsamina",
-"impatiens walleriana"
-],
-"abbr": [
-"IFBV"
-],
-"eradicated": false
-},
-"(potyvirus) iris severe mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"iris sanguinea"
-],
-"abbr": [
-"ISMV"
-],
-"eradicated": false
-},
-"(potyvirus) japanese yam mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"dioscorea polystachya",
-"dioscorea sp."
-],
-"abbr": [
-"JYMV"
-],
-"eradicated": false
-},
-"(potyvirus) keunjorong mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"cynanchum wilfordii"
-],
-"abbr": [
-"KjMV"
-],
-"eradicated": false
-},
-"(potyvirus) konjac mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"pimpinella brachycarpa"
-],
-"abbr": [
-"KoMV"
-],
-"eradicated": false
-},
-"(potyvirus) leek yellow stripe virus": {
-"type": "바이러스",
-"hosts": [
-"allium sativum"
-],
-"abbr": [
-"LYSV"
-],
-"eradicated": false
-},
-"(potyvirus) lettuce mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"lactuca sativa"
-],
-"abbr": [
-"LMV"
-],
-"eradicated": false
-},
-"(potyvirus) lily mottle virus": {
-"type": "바이러스",
-"hosts": [
-"lilium longiflorum"
-],
-"abbr": [
-"LMoV"
-],
-"eradicated": false
-},
-"(potyvirus) maize dwarf mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"zea mays"
-],
-"abbr": [
-"MDMV"
-],
-"eradicated": false
-},
-"(potyvirus) malva vein clearing virus": {
-"type": "바이러스",
-"hosts": [
-"malva verticillata"
-],
-"abbr": [
-"MVCV"
-],
-"eradicated": false
-},
-"(potyvirus) narcissus yellow stripe virus": {
-"type": "바이러스",
-"hosts": [
-"narcissus pseudonarcissus"
-],
-"abbr": [
-"NYSV"
-],
-"eradicated": false
-},
-"(potyvirus) onion yellow dwarf virus": {
-"type": "바이러스",
-"hosts": [
-"allium sativum",
-"allium cepa",
-"allium fistulosum"
-],
-"abbr": [
-"OYDV"
-],
-"eradicated": false
-},
-"(potyvirus) ornithogalum mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"gladiolus ×",
-"ornithogalum sp.",
-"iris sanguinea"
-],
-"abbr": [
-"OrMV"
-],
-"eradicated": false
-},
-"(potyvirus) papaya ringspot virus": {
-"type": "바이러스",
-"hosts": [
-"citrullus lanatus",
-"cucumis sativus",
-"cucurbita pepo",
-"cucumis melo",
-"cucurbita moschata"
-],
-"abbr": [
-"PRSV"
-],
-"eradicated": false
-},
-"(potyvirus) peanut mottle virus": {
-"type": "바이러스",
-"hosts": [
-"glycine max"
-],
-"abbr": [
-"PeMoV"
-],
-"eradicated": false
-},
-"(potyvirus) peanut stripe virus": {
-"type": "바이러스",
-"hosts": [
-"arachis hypogaea"
-],
-"abbr": [
-"PStV"
-],
-"eradicated": false
-},
-"(potyvirus) pepper mottle virus": {
-"type": "바이러스",
-"hosts": [
-"solanum tuberosum",
-"capsicum annuum",
-"solanum lycopersicum"
-],
-"abbr": [
-"PepMoV"
-],
-"eradicated": false
-},
-"(potyvirus) pepper severe mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"capsicum annuum"
-],
-"abbr": [
-"PSMV"
-],
-"eradicated": false
-},
-"(potyvirus) pepper veinal mottle virus": {
-"type": "바이러스",
-"hosts": [
-"capsicum annuum"
-],
-"abbr": [
-"PVMV"
-],
-"eradicated": false
-},
-"(potyvirus) plum pox virus": {
-"type": "바이러스",
-"hosts": [
-"prunus persica"
-],
-"abbr": [
-"PPV"
-],
-"eradicated": false
-},
-"(potyvirus) potato virus a": {
-"type": "바이러스",
-"hosts": [
-"solanum tuberosum"
-],
-"abbr": [
-"PVA"
-],
-"eradicated": false
-},
-"(potyvirus) potato virus y": {
-"type": "바이러스",
-"hosts": [
-"solanum tuberosum",
-"capsicum annuum",
-"lamium amplexicaule",
-"cudrania tricuspidata",
-"capsella bursa",
-"nicotiana tabacum",
-"pisum sativum",
-"allium ×",
-"veronica persica",
-"solanum lycopersicum"
-],
-"abbr": [
-"PVY"
-],
-"eradicated": false
-},
-"(potyvirus) radish vein clearing virus": {
-"type": "바이러스",
-"hosts": [
-"raphanus sativus"
-],
-"abbr": [
-"RaVCV"
-],
-"eradicated": false
-},
-"(potyvirus) snowdrop virus y": {
-"type": "바이러스",
-"hosts": [
-"narcissus tazetta"
-],
-"abbr": [
-"SVY"
-],
-"eradicated": false
-},
-"(potyvirus) soybean mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"canavalia gladiata",
-"vigna angularis",
-"glycine max"
-],
-"abbr": [
-"SMV"
-],
-"eradicated": false
-},
-"(potyvirus) sweet potato feathery mottle virus": {
-"type": "바이러스",
-"hosts": [
-"ipomoea batatas"
-],
-"abbr": [
-"SPFMV"
-],
-"eradicated": false
-},
-"(potyvirus) sweet potato latent virus": {
-"type": "바이러스",
-"hosts": [
-"ipomoea batatas"
-],
-"abbr": [
-"SwPLV"
-],
-"eradicated": false
-},
-"(potyvirus) sweet potato virus 2": {
-"type": "바이러스",
-"hosts": [
-"ipomoea batatas"
-],
-"abbr": [
-"SPV2"
-],
-"eradicated": false
-},
-"(potyvirus) sweet potato virus c": {
-"type": "바이러스",
-"hosts": [
-"ipomoea batatas"
-],
-"abbr": [
-"SPVC"
-],
-"eradicated": false
-},
-"(potyvirus) sweet potato virus e": {
-"type": "바이러스",
-"hosts": [
-"ipomoea batatas"
-],
-"abbr": [
-"SPVE"
-],
-"eradicated": false
-},
-"(potyvirus) sweet potato virus f": {
-"type": "바이러스",
-"hosts": [
-"ipomoea batatas"
-],
-"abbr": [
-"SPVF"
-],
-"eradicated": false
-},
-"(potyvirus) sweet potato virus g": {
-"type": "바이러스",
-"hosts": [
-"ipomoea batatas"
-],
-"abbr": [
-"SPGV"
-],
-"eradicated": false
-},
-"(potyvirus) turnip mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"brassica juncea",
-"rorippa indica",
-"capsella bursa",
-"perilla frutescens",
-"raphanus sativus",
-"brassica rapa",
-"rorippa palustris",
-"matthiola incana",
-"spinacia oleracea",
-"chrysanthemum coronarium",
-"brassica napus",
-"sesamum indicum"
-],
-"abbr": [
-"TuMV"
-],
-"eradicated": false
-},
-"(potyvirus) watermelon mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"lagenaria leucantha",
-"citrullus lanatus",
-"luffa cylindrica",
-"malva verticillata",
-"cucumis sativus",
-"panax ginseng",
-"sesamum indicum",
-"cucumis melo",
-"cucurbita moschata"
-],
-"abbr": [
-"WMV"
-],
-"eradicated": false
-},
-"(potyvirus) yam mild mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"dioscorea sp."
-],
-"abbr": [
-"YMMV"
-],
-"eradicated": false
-},
-"(potyvirus) zantedeschia mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"zantedeschia sp."
-],
-"abbr": [
-"ZaMV"
-],
-"eradicated": false
-},
-"(potyvirus) zucchini yellow mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"begonia semperflorens",
-"citrullus lanatus",
-"momordica charantia",
-"cucumis sativus",
-"althaea rosea",
-"sechium edule",
-"cucumis melo",
-"cucurbita moschata"
-],
-"abbr": [
-"ZYMV"
-],
-"eradicated": false
-},
-"(robigovirus) cherry green ring mottle virus": {
-"type": "바이러스",
-"hosts": [
-"prunus avium"
-],
-"abbr": [
-"CGRMV"
-],
-"eradicated": false
-},
-"(robigovirus) cherry necrotic rusty mottle virus": {
-"type": "바이러스",
-"hosts": [
-"eustoma grandiflorum",
-"prunus avium"
-],
-"abbr": [
-"CNRMV"
-],
-"eradicated": false
-},
-"(rubodvirus) apple rubbery wood virus 1": {
-"type": "바이러스",
-"hosts": [
-"malus pumila"
-],
-"abbr": [
-"ApRWV-1"
-],
-"eradicated": false
-},
-"(sadwavirus) strawberry mottle virus": {
-"type": "바이러스",
-"hosts": [
-"fragaria ×"
-],
-"abbr": [
-"SMoV"
-],
-"eradicated": false
-},
-"(satsumavirus) citrus mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"citrus spp."
-],
-"abbr": [
-"CiMV"
-],
-"eradicated": false
-},
-"(satsumavirus) satsuma dwarf virus": {
-"type": "바이러스",
-"hosts": [
-"citrus spp."
-],
-"abbr": [
-"SDV"
-],
-"eradicated": false
-},
-"(sobemovirus) cymbidium chlorotic mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"cymbidium goeringii"
-],
-"abbr": [
-"CyCMV"
-],
-"eradicated": false
-},
-"(sobemovirus) soybean yellow common mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"glycine max"
-],
-"abbr": [
-"SYCMV"
-],
-"eradicated": false
-},
-"(soymovirus) blueberry red ringspot virus": {
-"type": "바이러스",
-"hosts": [
-"vaccinium corymbosum"
-],
-"abbr": [
-"BRRSV"
-],
-"eradicated": false
-},
-"(tenuivirus) rice stripe virus": {
-"type": "바이러스",
-"hosts": [
-"panicum miliaceum",
-"oryza sativa",
-"hordeum vulgare",
-"setaria italica"
-],
-"abbr": [
-"RSV"
-],
-"eradicated": false
-},
-"(tepovirus) potato virus t": {
-"type": "바이러스",
-"hosts": [
-"solanum tuberosum"
-],
-"abbr": [
-"PVT"
-],
-"eradicated": false
-},
-"(tobamovirus) bell pepper mottle virus": {
-"type": "바이러스",
-"hosts": [
-"capsicum annuum"
-],
-"abbr": [
-"BPMV"
-],
-"eradicated": false
-},
-"(tobamovirus) cactus mild mottle virus": {
-"type": "바이러스",
-"hosts": [
-"gymnocalycium mihanovichii",
-"selenicereus triangularis"
-],
-"abbr": [
-"CMMoV"
-],
-"eradicated": false
-},
-"(tobamovirus) cucumber green mottle mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"lagenaria leucantha",
-"citrullus lanatus",
-"heracleum moellendorffii",
-"cucumis sativus",
-"cucumis melo",
-"vitis vinifera"
-],
-"abbr": [
-"CGMMV"
-],
-"eradicated": false
-},
-"(tobamovirus) hoya necrotic spot virus": {
-"type": "바이러스",
-"hosts": [
-"hoya kerrii"
-],
-"abbr": [
-"HNSV"
-],
-"eradicated": false
-},
-"(tobamovirus) kyuri green mottle mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"lagenaria leucantha",
-"citrullus lanatus",
-"cucumis sativus",
-"cucurbita pepo",
-"cucumis melo",
-"cucurbita moschata"
-],
-"abbr": [
-"KGMMV"
-],
-"eradicated": false
-},
-"(tobamovirus) odontoglossum ringspot virus": {
-"type": "바이러스",
-"hosts": [
-"sedirea japonica",
-"cymbidium goeringii",
-"calanthe discolor",
-"dendrobium sp.",
-"cymbidium spp.",
-"epidendrum sp.",
-"odontoglossum sp.",
-"oncidium sp.",
-"zygopetalum sp.",
-"cattleya spp.",
-"phalaenopsis spp."
-],
-"abbr": [
-"ORSV"
-],
-"eradicated": false
-},
-"(tobamovirus) pepper mild mottle virus": {
-"type": "바이러스",
-"hosts": [
-"rorippa indica",
-"capsicum annuum"
-],
-"abbr": [
-"PMMoV"
-],
-"eradicated": false
-},
-"(tobamovirus) rattail cactus necrosis associated virus": {
-"type": "바이러스",
-"hosts": [
-"aporocactus flagelliformis",
-"disocactus flagelliformis"
-],
-"abbr": [
-"RCNaV"
-],
-"eradicated": false
-},
-"(tobamovirus) rehmannia mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"rehmannia glutinosa"
-],
-"abbr": [
-"ReMV"
-],
-"eradicated": false
-},
-"(tobamovirus) ribgrass mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"brassica rapa"
-],
-"abbr": [
-"RMV"
-],
-"eradicated": false
-},
-"(tobamovirus) tobacco mild green mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"capsicum annuum"
-],
-"abbr": [
-"TMGMV"
-],
-"eradicated": false
-},
-"(tobamovirus) tobacco mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"solanum tuberosum",
-"capsicum annuum",
-"eutrema japonicum",
-"nandina domestica",
-"dahlia pinnata",
-"nicotiana tabacum",
-"vitis coignetiae",
-"fagopyrum esculentum",
-"impatiens balsamina",
-"hosta longipes",
-"petunia x",
-"houttuynia cordata",
-"cymbidium spp.",
-"geranium thunbergii",
-"rehmannia glutinosa",
-"pimpinella brachycarpa",
-"solanum lycopersicum"
-],
-"abbr": [
-"TMV"
-],
-"eradicated": false
-},
-"(tobamovirus) tomato mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"solanum lycopersicum"
-],
-"abbr": [
-"ToMV"
-],
-"eradicated": false
-},
-"(tobamovirus) youcai mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"raphanus sativus",
-"rehmannia glutinosa",
-"trifolium repens"
-],
-"abbr": [
-"YoMV"
-],
-"eradicated": false
-},
-"(tobamovirus) zucchini green mottle mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"lagenaria leucantha",
-"citrullus lanatus",
-"cucumis sativus",
-"cucurbita pepo",
-"cucumis melo",
-"cucurbita moschata"
-],
-"abbr": [
-"ZGMMV"
-],
-"eradicated": false
-},
-"(tobravirus) tobacco rattle virus": {
-"type": "바이러스",
-"hosts": [
-"solanum tuberosum",
-"gladiolus ×",
-"crocus sativus",
-"narcissus tazetta"
-],
-"abbr": [
-"TRV"
-],
-"eradicated": false
-},
-"(tombusvirus) carnation italian ringspot virus": {
-"type": "바이러스",
-"hosts": [
-"erigeron annuus",
-"dendranthema zawadskii"
-],
-"abbr": [
-"CIRV"
-],
-"eradicated": false
-},
-"(tombusvirus) cymbidium ringspot virus": {
-"type": "바이러스",
-"hosts": [
-"cymbidium spp."
-],
-"abbr": [
-"CymRSV"
-],
-"eradicated": false
-},
-"(tombusvirus) petunia asteroid mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"petunia ×"
-],
-"abbr": [
-"PAMV"
-],
-"eradicated": false
-},
-"(tombusvirus) tomato bushy stunt virus": {
-"type": "바이러스",
-"hosts": [
-"solanum lycopersicum"
-],
-"abbr": [
-"TBSV"
-],
-"eradicated": false
-},
-"(trichovirus) apple chlorotic leaf spot virus": {
-"type": "바이러스",
-"hosts": [
-"pyrus pyrifolia",
-"prunus persica",
-"malus pumila"
-],
-"abbr": [
-"ACLSV"
-],
-"eradicated": false
-},
-"(trichovirus) apricot pseudo chlorotic leaf spot virus": {
-"type": "바이러스",
-"hosts": [
-"prunus persica"
-],
-"abbr": [
-"APCLSV"
-],
-"eradicated": false
-},
-"(trichovirus) grapevine pinot gris virus": {
-"type": "바이러스",
-"hosts": [
-"vitis vinifera"
-],
-"abbr": [
-"GPGV"
-],
-"eradicated": false
-},
-"(velarivirus) little cherry virus 1": {
-"type": "바이러스",
-"hosts": [
-"prunus avium"
-],
-"abbr": [
-"LChV1"
-],
-"eradicated": false
-},
-"(velarivirus) malus domestica virus a": {
-"type": "바이러스",
-"hosts": [
-"malus pumila"
-],
-"abbr": [
-"MdoVA"
-],
-"eradicated": false
-},
-"(vitivirus) actinidia virus a": {
-"type": "바이러스",
-"hosts": [
-"actinidia chinensis"
-],
-"abbr": [
-"AcVA"
-],
-"eradicated": false
-},
-"(vitivirus) actinidia virus b": {
-"type": "바이러스",
-"hosts": [
-"actinidia chinensis"
-],
-"abbr": [
-"AcVB"
-],
-"eradicated": false
-},
-"(vitivirus) grapevine virus b": {
-"type": "바이러스",
-"hosts": [
-"vitis vinifera"
-],
-"abbr": [
-"GVB"
-],
-"eradicated": false
-},
-"(vitivirus) grapevine virus e": {
-"type": "바이러스",
-"hosts": [
-"vitis vinifera"
-],
-"abbr": [
-"GVE"
-],
-"eradicated": false
-},
-"(미분류) citrus bent leaf viroid": {
-"type": "바이러스",
-"hosts": [
-"citrus spp."
-],
-"abbr": [
-"CBLVd"
-],
-"eradicated": false
-},
-"(미분류) citrus viroid iii": {
-"type": "바이러스",
-"hosts": [
-"citrus spp."
-],
-"abbr": [
-"CVd-III"
-],
-"eradicated": false
-},
-"(미분류) citrus viroid iv": {
-"type": "바이러스",
-"hosts": [
-"citrus spp."
-],
-"abbr": [
-"CVd-IV"
-],
-"eradicated": false
-},
-"(미분류) citrus viroid os": {
-"type": "바이러스",
-"hosts": [
-"citrus spp."
-],
-"abbr": [
-"CVd-OS"
-],
-"eradicated": false
-},
-"(미분류) cymbidium mottle mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"cymbidium goeringii"
-],
-"abbr": [
-"CymMoMV"
-],
-"eradicated": false
-},
-"(미분류) euonymus vein clear virus": {
-"type": "바이러스",
-"hosts": [
-"euonymus japonicus"
-],
-"abbr": [
-"EVCV"
-],
-"eradicated": false
-},
-"(미분류) garlic yellow mosaic associated virus": {
-"type": "바이러스",
-"hosts": [
-"allium sativum"
-],
-"abbr": [
-"GYMaV"
-],
-"eradicated": false
-},
-"(미분류) goji berry chlorosis virus": {
-"type": "바이러스",
-"hosts": [
-"lycium chinense"
-],
-"abbr": [],
-"eradicated": false
-},
-"(미분류) hop leafroll virus": {
-"type": "바이러스",
-"hosts": [
-"humulus lupulus"
-],
-"abbr": [
-"HpLRV"
-],
-"eradicated": false
-},
-"(미분류) oyster mushroom spherical virus": {
-"type": "바이러스",
-"hosts": [
-"pleurotus ostreatus"
-],
-"abbr": [
-"OMSV"
-],
-"eradicated": false
-},
-"(미분류) persimmon cryptic virus": {
-"type": "바이러스",
-"hosts": [
-"diospyros kaki"
-],
-"abbr": [
-"PeCV"
-],
-"eradicated": false
-},
-"(미분류) pleurotus eryngii spherical virus": {
-"type": "바이러스",
-"hosts": [
-"pleurotus eryngii"
-],
-"abbr": [
-"PESV"
-],
-"eradicated": false
-},
-"(미분류) poinsettia mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"euphorbia pulcherrima"
-],
-"abbr": [
-"PnMV"
-],
-"eradicated": false
-},
-"(미분류) satellite tobacco mosaic virus": {
-"type": "바이러스",
-"hosts": [
-"nicotiana tabacum"
-],
-"abbr": [
-"STMV"
-],
-"eradicated": false
-},
-"(미분류) wheat leaf yellowing associated virus": {
-"type": "바이러스",
-"hosts": [
-"triticum aestivum"
-],
-"abbr": [
-"WLYaV"
-],
-"eradicated": false
-},
-"achlya prolifera": {
-"type": "곰팡이",
-"hosts": [
-"oryza sativa"
-],
-"abbr": [],
 "eradicated": false
 },
 "aciculosporium take": {
@@ -3045,6 +96,26 @@
 "vitis amurensis"
 ],
 "abbr": [],
+"eradicated": false
+},
+"actinidia virus a": {
+"type": "바이러스",
+"hosts": [
+"actinidia chinensis"
+],
+"abbr": [
+"AcVA"
+],
+"eradicated": false
+},
+"actinidia virus b": {
+"type": "바이러스",
+"hosts": [
+"actinidia chinensis"
+],
+"abbr": [
+"AcVB"
+],
 "eradicated": false
 },
 "aecidium ainsliaeae": {
@@ -3278,6 +349,31 @@
 "draba nemorosa"
 ],
 "abbr": [],
+"eradicated": false
+},
+"alfalfa mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"solanum tuberosum",
+"capsicum annuum",
+"nicotiana tabacum",
+"impatiens balsamina",
+"glycine max",
+"vigna angularis"
+],
+"abbr": [
+"AMV"
+],
+"eradicated": false
+},
+"alstroemeria mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"alstroemeria spp."
+],
+"abbr": [
+"AlMV"
+],
 "eradicated": false
 },
 "alternaria acalyphae": {
@@ -3862,6 +958,144 @@
 "abbr": [],
 "eradicated": false
 },
+"apple": {
+"type": "바이러스",
+"hosts": [
+"malus pumila"
+],
+"abbr": [
+"ALV-1"
+],
+"eradicated": false
+},
+"apple chlorotic leaf spot virus": {
+"type": "바이러스",
+"hosts": [
+"pyrus pyrifolia",
+"prunus persica",
+"malus pumila"
+],
+"abbr": [
+"ACLSV"
+],
+"eradicated": false
+},
+"apple green crinkle associated virus": {
+"type": "바이러스",
+"hosts": [
+"pyrus pyrifolia",
+"malus pumila"
+],
+"abbr": [
+"AGCaV"
+],
+"eradicated": false
+},
+"apple hammerhead viroid": {
+"type": "바이러스",
+"hosts": [
+"malus pumila"
+],
+"abbr": [
+"AHVd"
+],
+"eradicated": false
+},
+"apple mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"malus pumila"
+],
+"abbr": [
+"ApMV"
+],
+"eradicated": false
+},
+"apple necrotic mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"malus pumila"
+],
+"abbr": [
+"ApNMV"
+],
+"eradicated": false
+},
+"apple rootstock virus a": {
+"type": "바이러스",
+"hosts": [
+"malus pumila"
+],
+"abbr": [
+"ApRVA"
+],
+"eradicated": false
+},
+"apple rubbery wood virus 1": {
+"type": "바이러스",
+"hosts": [
+"malus pumila"
+],
+"abbr": [
+"ApRWV-1"
+],
+"eradicated": false
+},
+"apple scar skin viroid": {
+"type": "바이러스",
+"hosts": [
+"malus pumila"
+],
+"abbr": [
+"ASSVd"
+],
+"eradicated": false
+},
+"apple stem grooving virus": {
+"type": "바이러스",
+"hosts": [
+"pyrus pyrifolia",
+"prunus persica",
+"malus pumila",
+"averrhoa carambola",
+"cnidium officinale"
+],
+"abbr": [
+"ASGV"
+],
+"eradicated": false
+},
+"apple stem pitting virus": {
+"type": "바이러스",
+"hosts": [
+"pyrus pyrifolia",
+"malus pumila"
+],
+"abbr": [
+"ASPV"
+],
+"eradicated": false
+},
+"apricot latent virus": {
+"type": "바이러스",
+"hosts": [
+"malus pumila"
+],
+"abbr": [
+"ApLV"
+],
+"eradicated": false
+},
+"apricot pseudo chlorotic leaf spot virus": {
+"type": "바이러스",
+"hosts": [
+"prunus persica"
+],
+"abbr": [
+"APCLSV"
+],
+"eradicated": false
+},
 "aristadiplodia pini": {
 "type": "곰팡이",
 "hosts": [
@@ -4016,6 +1250,26 @@
 "abbr": [],
 "eradicated": false
 },
+"asian prunus virus": {
+"type": "바이러스",
+"hosts": [
+"prunus persica"
+],
+"abbr": [
+"APV"
+],
+"eradicated": false
+},
+"asian prunus virus 2": {
+"type": "바이러스",
+"hosts": [
+"prunus mume"
+],
+"abbr": [
+"APV2"
+],
+"eradicated": false
+},
 "aspergillus niger": {
 "type": "곰팡이",
 "hosts": [
@@ -4136,12 +1390,147 @@
 "abbr": [],
 "eradicated": false
 },
+"barley": {
+"type": "바이러스",
+"hosts": [
+"hordeum vulgare"
+],
+"abbr": [
+"BYSMV"
+],
+"eradicated": false
+},
+"barley mild mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"hordeum vulgare"
+],
+"abbr": [
+"BaMMV"
+],
+"eradicated": false
+},
+"barley stripe mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"hordeum vulgare"
+],
+"abbr": [
+"BSMV"
+],
+"eradicated": false
+},
+"barley virus g": {
+"type": "바이러스",
+"hosts": [
+"panicum miliaceum",
+"hordeum vulgare",
+"setaria italica"
+],
+"abbr": [
+"BVG"
+],
+"eradicated": false
+},
+"barley yellow dwarf virus": {
+"type": "바이러스",
+"hosts": [
+"hordeum vulgare"
+],
+"abbr": [
+"BYDV"
+],
+"eradicated": false
+},
+"barley yellow dwarf virus pas": {
+"type": "바이러스",
+"hosts": [
+"avena sativa"
+],
+"abbr": [
+"BYDV-PAS"
+],
+"eradicated": false
+},
+"barley yellow dwarf virus pav": {
+"type": "바이러스",
+"hosts": [
+"avena sativa",
+"hordeum vulgare"
+],
+"abbr": [
+"BYDV-PAV"
+],
+"eradicated": false
+},
 "basidiophora entospora": {
 "type": "곰팡이",
 "hosts": [
 "conyza canadensis"
 ],
 "abbr": [],
+"eradicated": false
+},
+"bean common mosaic necrosis virus": {
+"type": "바이러스",
+"hosts": [
+"glycine max"
+],
+"abbr": [
+"BCMNV"
+],
+"eradicated": false
+},
+"bean common mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"phaseolus vulgaris",
+"cudrania tricuspidata",
+"vigna radiata",
+"arachis hypogaea",
+"dendrobium sp.",
+"vicia faba",
+"glycine max",
+"vigna angularis"
+],
+"abbr": [
+"BCMV"
+],
+"eradicated": false
+},
+"bean yellow mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"gladiolus ×",
+"calanthe discolor",
+"cymbidium spp.",
+"trifolium repens",
+"freesia sp."
+],
+"abbr": [
+"BYMV"
+],
+"eradicated": false
+},
+"beet western yellows virus": {
+"type": "바이러스",
+"hosts": [
+"capsicum annuum",
+"raphanus sativus"
+],
+"abbr": [
+"BWYV"
+],
+"eradicated": false
+},
+"bell pepper mottle virus": {
+"type": "바이러스",
+"hosts": [
+"capsicum annuum"
+],
+"abbr": [
+"BPMV"
+],
 "eradicated": false
 },
 "bipolaris cactivora": {
@@ -4222,6 +1611,16 @@
 "abbr": [],
 "eradicated": false
 },
+"blackberry chlorotic ringspot virus": {
+"type": "바이러스",
+"hosts": [
+"rubus coreanus"
+],
+"abbr": [
+"BCRV"
+],
+"eradicated": false
+},
 "blastospora itoana": {
 "type": "곰팡이",
 "hosts": [
@@ -4236,6 +1635,27 @@
 "prunus armeniaca"
 ],
 "abbr": [],
+"eradicated": false
+},
+"blueberry leaf mottle virus": {
+"type": "바이러스",
+"hosts": [
+"vaccinium corymbosum",
+"vitis vinifera"
+],
+"abbr": [
+"BLMoV"
+],
+"eradicated": false
+},
+"blueberry red ringspot virus": {
+"type": "바이러스",
+"hosts": [
+"vaccinium corymbosum"
+],
+"abbr": [
+"BRRSV"
+],
 "eradicated": false
 },
 "blumeria graminis": {
@@ -4626,6 +2046,46 @@
 "abbr": [],
 "eradicated": false
 },
+"broad bean wilt virus 2": {
+"type": "바이러스",
+"hosts": [
+"capsicum annuum",
+"vigna unguiculata",
+"dioscorea bulbifera",
+"perilla frutescens",
+"digitalis purpurea",
+"dioscorea polystachya",
+"petasites japonicus",
+"fagopyrum esculentum",
+"chenopodium album",
+"gynura procumbens",
+"stellaria media",
+"achyranthes bidentata",
+"spinacia oleracea",
+"linum usitatissimum",
+"gentiana scabra",
+"leonurus japonicus",
+"vicia faba",
+"rehmannia glutinosa",
+"sesamum indicum",
+"plantago lanceolata",
+"petunia spp."
+],
+"abbr": [
+"BBWV2"
+],
+"eradicated": false
+},
+"brugmansia mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"brugmansia sp."
+],
+"abbr": [
+"BruMV"
+],
+"eradicated": false
+},
 "burkholderia andropogonis": {
 "type": "세균",
 "hosts": [
@@ -4734,12 +2194,57 @@
 "abbr": [],
 "eradicated": false
 },
+"butterbur mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"petasites japonicus"
+],
+"abbr": [
+"ButMV"
+],
+"eradicated": false
+},
+"cactus mild mottle virus": {
+"type": "바이러스",
+"hosts": [
+"gymnocalycium mihanovichii",
+"selenicereus triangularis"
+],
+"abbr": [
+"CMMoV"
+],
+"eradicated": false
+},
+"cactus virus x": {
+"type": "바이러스",
+"hosts": [
+"ferocactus sp.",
+"musa ×",
+"gymnocalycium mihanovichii",
+"hylocereus undatus",
+"selenicereus triangularis"
+],
+"abbr": [
+"CVX"
+],
+"eradicated": false
+},
 "caeoma makinoi": {
 "type": "곰팡이",
 "hosts": [
 "prunus mume"
 ],
 "abbr": [],
+"eradicated": false
+},
+"callistephus mottle virus": {
+"type": "바이러스",
+"hosts": [
+"callistephus chinensis"
+],
+"abbr": [
+"CalMV"
+],
 "eradicated": false
 },
 "calonectria ilicicola": {
@@ -4785,6 +2290,48 @@
 "abbr": [],
 "eradicated": false
 },
+"carnation italian ringspot virus": {
+"type": "바이러스",
+"hosts": [
+"erigeron annuus",
+"dendranthema zawadskii"
+],
+"abbr": [
+"CIRV"
+],
+"eradicated": false
+},
+"carnation latent virus": {
+"type": "바이러스",
+"hosts": [
+"dianthus caryophyllus"
+],
+"abbr": [
+"CLV"
+],
+"eradicated": false
+},
+"carnation mottle virus": {
+"type": "바이러스",
+"hosts": [
+"lilium longiflorum",
+"dianthus caryophyllus"
+],
+"abbr": [
+"CarMV"
+],
+"eradicated": false
+},
+"carnation vein mottle virus": {
+"type": "바이러스",
+"hosts": [
+"dianthus caryophyllus"
+],
+"abbr": [
+"CVMV"
+],
+"eradicated": false
+},
 "caryophylloseptoria lychnidis": {
 "type": "곰팡이",
 "hosts": [
@@ -4792,6 +2339,16 @@
 "lychnis wilfordii"
 ],
 "abbr": [],
+"eradicated": false
+},
+"cauliflower mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"raphanus sativus"
+],
+"abbr": [
+"CaMV"
+],
 "eradicated": false
 },
 "cenangium ferruginosum": {
@@ -5645,12 +3202,76 @@
 "abbr": [],
 "eradicated": false
 },
+"cereal yellow dwarf virus": {
+"type": "바이러스",
+"hosts": [
+"panicum miliaceum"
+],
+"abbr": [
+"CYDV"
+],
+"eradicated": false
+},
 "chaetobasis punicae": {
 "type": "곰팡이",
 "hosts": [
 "punica granatum"
 ],
 "abbr": [],
+"eradicated": false
+},
+"cherry green ring mottle virus": {
+"type": "바이러스",
+"hosts": [
+"prunus avium"
+],
+"abbr": [
+"CGRMV"
+],
+"eradicated": false
+},
+"cherry necrotic rusty mottle virus": {
+"type": "바이러스",
+"hosts": [
+"eustoma grandiflorum",
+"prunus avium"
+],
+"abbr": [
+"CNRMV"
+],
+"eradicated": false
+},
+"cherry virus a": {
+"type": "바이러스",
+"hosts": [
+"prunus mume",
+"prunus avium"
+],
+"abbr": [
+"CVA"
+],
+"eradicated": false
+},
+"cherry virus f": {
+"type": "바이러스",
+"hosts": [
+"prunus mume",
+"prunus avium"
+],
+"abbr": [
+"CVF"
+],
+"eradicated": false
+},
+"chinese yam necrotic mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"dioscorea polystachya",
+"dioscorea sp."
+],
+"abbr": [
+"ChYNMV"
+],
 "eradicated": false
 },
 "chloroscypha chamaecyparidis": {
@@ -5695,6 +3316,46 @@
 "abbr": [],
 "eradicated": false
 },
+"chrysanthemum": {
+"type": "바이러스",
+"hosts": [
+"dendranthema morifolium"
+],
+"abbr": [
+"CSNV"
+],
+"eradicated": false
+},
+"chrysanthemum chlorotic mottle viroid": {
+"type": "바이러스",
+"hosts": [
+"dendranthema morifolium"
+],
+"abbr": [
+"CCMVd"
+],
+"eradicated": false
+},
+"chrysanthemum stunt viroid": {
+"type": "바이러스",
+"hosts": [
+"dendranthema morifolium"
+],
+"abbr": [
+"CSVd"
+],
+"eradicated": false
+},
+"chrysanthemum virus b": {
+"type": "바이러스",
+"hosts": [
+"dendranthema morifolium"
+],
+"abbr": [
+"CVB"
+],
+"eradicated": false
+},
 "chrysomyxa komarovii": {
 "type": "곰팡이",
 "hosts": [
@@ -5727,6 +3388,120 @@
 "morus alba"
 ],
 "abbr": [],
+"eradicated": false
+},
+"cirsium virus a": {
+"type": "바이러스",
+"hosts": [
+"cirsium setidens"
+],
+"abbr": [
+"CiVA"
+],
+"eradicated": false
+},
+"citrus bent leaf viroid": {
+"type": "바이러스",
+"hosts": [
+"citrus spp."
+],
+"abbr": [
+"CBLVd"
+],
+"eradicated": false
+},
+"citrus leaf blotch virus": {
+"type": "바이러스",
+"hosts": [
+"citrus spp.",
+"viburnum lentago",
+"averrhoa carambola"
+],
+"abbr": [
+"CLBV"
+],
+"eradicated": false
+},
+"citrus leaf blotch virus 2": {
+"type": "바이러스",
+"hosts": [
+"citrus spp."
+],
+"abbr": [
+"CLBV2"
+],
+"eradicated": false
+},
+"citrus mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"citrus spp."
+],
+"abbr": [
+"CiMV"
+],
+"eradicated": false
+},
+"citrus tatter leaf virus": {
+"type": "바이러스",
+"hosts": [
+"citrus spp."
+],
+"abbr": [
+"CTLV"
+],
+"eradicated": false
+},
+"citrus tristeza virus": {
+"type": "바이러스",
+"hosts": [
+"citrus spp.",
+"citrus junos"
+],
+"abbr": [
+"CTV"
+],
+"eradicated": false
+},
+"citrus vein enation virus": {
+"type": "바이러스",
+"hosts": [
+"citrus spp.",
+"citrus junos"
+],
+"abbr": [
+"CVEV"
+],
+"eradicated": false
+},
+"citrus viroid iii": {
+"type": "바이러스",
+"hosts": [
+"citrus spp."
+],
+"abbr": [
+"CVd-III"
+],
+"eradicated": false
+},
+"citrus viroid iv": {
+"type": "바이러스",
+"hosts": [
+"citrus spp."
+],
+"abbr": [
+"CVd-IV"
+],
+"eradicated": false
+},
+"citrus viroid os": {
+"type": "바이러스",
+"hosts": [
+"citrus spp."
+],
+"abbr": [
+"CVd-OS"
+],
 "eradicated": false
 },
 "cladobotryum dendroides": {
@@ -5932,6 +3707,20 @@
 "gastrodia elata"
 ],
 "abbr": [],
+"eradicated": false
+},
+"clover yellow vein virus": {
+"type": "바이러스",
+"hosts": [
+"gladiolus ×",
+"glycine max",
+"trifolium repens",
+"dendrobium sp.",
+"canavalia ensiformis"
+],
+"abbr": [
+"ClYVV"
+],
 "eradicated": false
 },
 "clyperosphaeria japonica": {
@@ -6147,6 +3936,16 @@
 "zanthoxylum ailanthoides"
 ],
 "abbr": [],
+"eradicated": false
+},
+"coleus blumei viroid": {
+"type": "바이러스",
+"hosts": [
+"plectranthus scutellarioides"
+],
+"abbr": [
+"CBVd"
+],
 "eradicated": false
 },
 "colletotrichum acutatum": {
@@ -6796,6 +4595,16 @@
 "abbr": [],
 "eradicated": false
 },
+"colombian datura virus": {
+"type": "바이러스",
+"hosts": [
+"brugmansia suaveolens"
+],
+"abbr": [
+"CDV"
+],
+"eradicated": false
+},
 "coniella diplodiella": {
 "type": "곰팡이",
 "hosts": [
@@ -6918,6 +4727,27 @@
 "panax ginseng"
 ],
 "abbr": [],
+"eradicated": false
+},
+"cotton leafroll dwarf virus": {
+"type": "바이러스",
+"hosts": [
+"hibiscus syriacus"
+],
+"abbr": [
+"CLRDV"
+],
+"eradicated": false
+},
+"cowpea mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"vigna unguiculata",
+"glycine max"
+],
+"abbr": [
+"CPMV"
+],
 "eradicated": false
 },
 "criconema aberrans": {
@@ -7301,6 +5131,131 @@
 "abbr": [],
 "eradicated": false
 },
+"cucumber green mottle mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"lagenaria leucantha",
+"citrullus lanatus",
+"heracleum moellendorffii",
+"cucumis sativus",
+"cucumis melo",
+"vitis vinifera"
+],
+"abbr": [
+"CGMMV"
+],
+"eradicated": false
+},
+"cucumber mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"rorippa indica",
+"teucrium japonicum",
+"forsythia koreana",
+"celosia argentea",
+"nepeta cataria",
+"capsicum annuum",
+"callistephus chinensis",
+"gladiolus ×",
+"jeffersonia dubia",
+"cudrania tricuspidata",
+"sedirea japonica",
+"ipomoea nil",
+"nandina domestica",
+"dahlia pinnata",
+"commelina communis",
+"daucus carota",
+"xanthium strumarium",
+"vigna unguiculata",
+"arachis hypogaea",
+"allium sativum",
+"dioscorea sp.",
+"celosia cristata",
+"petasites japonicus",
+"fagopyrum esculentum",
+"gynura procumbens",
+"raphanus sativus",
+"bidens frondosa",
+"phytolacca americana",
+"ocimum basilicum",
+"metaplexis japonica",
+"brassica rapa",
+"lilium longiflorum",
+"tetragonia tetragonoides",
+"impatiens balsamina",
+"clematis apiifolia",
+"beta vulgaris",
+"corydalis speciosa",
+"dendranthema boreale",
+"isodon inflexus",
+"salvia officinalis",
+"lactuca sativa",
+"calanthe discolor",
+"vigna angularis",
+"zingiber officinale",
+"dendrobium sp.",
+"perilla frutescens",
+"hydrangea macrophylla",
+"citrullus lanatus",
+"luffa cylindrica",
+"lobelia chinensis",
+"matthiola incana",
+"spinacia oleracea",
+"aster yomena",
+"hippeastrum puniceum",
+"impatiens walleriana",
+"saintpaulia ionantha",
+"houttuynia cordata",
+"cymbidium spp.",
+"momordica charantia",
+"cucumis sativus",
+"zea mays",
+"angelica acutiloba",
+"gentiana scabra",
+"rudbeckia hirta",
+"cucurbita pepo",
+"vinca rosea",
+"carthamus tinctorius",
+"phytolacca acinosa",
+"plantago asiatica",
+"pimpinella brachycarpa",
+"cucumis melo",
+"tagetes erecta",
+"glycine max",
+"atractylodes macrocephala",
+"datura innoxia",
+"farfugium japonicum",
+"trifolium repens",
+"solanum lycopersicum",
+"phryma leptostachya",
+"phaius sp.",
+"petunia spp.",
+"lagenaria leucantha",
+"freesia refracta",
+"lilium tsingtauense",
+"trichosanthes kirilowii",
+"cucurbita moschata",
+"phalaenopsis spp.",
+"canna ×"
+],
+"abbr": [
+"CMV",
+"CMV-wVa"
+],
+"eradicated": false
+},
+"cucurbit aphid borne yellows virus": {
+"type": "바이러스",
+"hosts": [
+"momordica charantia",
+"cucumis sativus",
+"cucumis melo"
+],
+"abbr": [
+"CABYV"
+],
+"eradicated": false
+},
 "curtobacterium flaccumfaciens pv. oortii": {
 "type": "세균",
 "hosts": [
@@ -7350,6 +5305,16 @@
 "abbr": [],
 "eradicated": false
 },
+"cycas necrotic stunt virus": {
+"type": "바이러스",
+"hosts": [
+"daphne odora"
+],
+"abbr": [
+"CNSV"
+],
+"eradicated": false
+},
 "cylindrocladium crotalariae": {
 "type": "곰팡이",
 "hosts": [
@@ -7390,6 +5355,57 @@
 "rhus javanica"
 ],
 "abbr": [],
+"eradicated": false
+},
+"cymbidium chlorotic mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"cymbidium goeringii"
+],
+"abbr": [
+"CyCMV"
+],
+"eradicated": false
+},
+"cymbidium mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"vanda sp.",
+"cymbidium goeringii",
+"calanthe discolor",
+"dendrobium sp.",
+"cymbidium spp.",
+"epidendrum sp.",
+"odontoglossum sp.",
+"oncidium sp.",
+"zygopetalum sp.",
+"cattleya spp.",
+"cymbidium kanran",
+"phalaenopsis spp."
+],
+"abbr": [
+"CymMV"
+],
+"eradicated": false
+},
+"cymbidium mottle mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"cymbidium goeringii"
+],
+"abbr": [
+"CymMoMV"
+],
+"eradicated": false
+},
+"cymbidium ringspot virus": {
+"type": "바이러스",
+"hosts": [
+"cymbidium spp."
+],
+"abbr": [
+"CymRSV"
+],
 "eradicated": false
 },
 "cystotheca lanestris": {
@@ -7444,6 +5460,47 @@
 "populus ×"
 ],
 "abbr": [],
+"eradicated": false
+},
+"daphne mottle virus": {
+"type": "바이러스",
+"hosts": [
+"daphne odora"
+],
+"abbr": [
+"DapMoV"
+],
+"eradicated": false
+},
+"daphne virus s": {
+"type": "바이러스",
+"hosts": [
+"daphne odora"
+],
+"abbr": [
+"DVS"
+],
+"eradicated": false
+},
+"daphne virus y": {
+"type": "바이러스",
+"hosts": [
+"daphne odora"
+],
+"abbr": [
+"DVY"
+],
+"eradicated": false
+},
+"dasheen mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"zantedeschia sp.",
+"colocasia esculenta"
+],
+"abbr": [
+"DsMV"
+],
 "eradicated": false
 },
 "dendrophoma abietis": {
@@ -9117,6 +7174,27 @@
 "abbr": [],
 "eradicated": false
 },
+"euonymus vein clear virus": {
+"type": "바이러스",
+"hosts": [
+"euonymus japonicus"
+],
+"abbr": [
+"EVCV"
+],
+"eradicated": false
+},
+"euphorbia leaf curl virus": {
+"type": "바이러스",
+"hosts": [
+"carica papaya",
+"euphorbia pulcherrima"
+],
+"abbr": [
+"EuLCV"
+],
+"eradicated": false
+},
 "ewingella americana": {
 "type": "세균",
 "hosts": [
@@ -9194,6 +7272,16 @@
 "abbr": [],
 "eradicated": false
 },
+"fagopyrum": {
+"type": "바이러스",
+"hosts": [
+"fagopyrum esculentum"
+],
+"abbr": [
+"FeEV2"
+],
+"eradicated": false
+},
 "flammulina velutipes": {
 "type": "곰팡이",
 "hosts": [
@@ -9248,6 +7336,26 @@
 "abies firma"
 ],
 "abbr": [],
+"eradicated": false
+},
+"freesia mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"freesia refracta"
+],
+"abbr": [
+"FreMV"
+],
+"eradicated": false
+},
+"freesia sneak virus": {
+"type": "바이러스",
+"hosts": [
+"freesia refracta"
+],
+"abbr": [
+"FreSV"
+],
 "eradicated": false
 },
 "fuligo gyrosa": {
@@ -9938,6 +8046,118 @@
 "abbr": [],
 "eradicated": false
 },
+"garlic common latent virus": {
+"type": "바이러스",
+"hosts": [
+"allium ampeloprasum",
+"allium sativum"
+],
+"abbr": [
+"GarCLV"
+],
+"eradicated": false
+},
+"garlic latent virus": {
+"type": "바이러스",
+"hosts": [
+"allium sativum"
+],
+"abbr": [
+"GarLV"
+],
+"eradicated": false
+},
+"garlic mite borne mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"allium sativum"
+],
+"abbr": [
+"GarMbMV"
+],
+"eradicated": false
+},
+"garlic mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"allium sativum"
+],
+"abbr": [
+"GarMV"
+],
+"eradicated": false
+},
+"garlic virus a": {
+"type": "바이러스",
+"hosts": [
+"allium sativum",
+"allium microdictyon"
+],
+"abbr": [
+"GarVA"
+],
+"eradicated": false
+},
+"garlic virus b": {
+"type": "바이러스",
+"hosts": [
+"allium sativum"
+],
+"abbr": [
+"GarVB"
+],
+"eradicated": false
+},
+"garlic virus c": {
+"type": "바이러스",
+"hosts": [
+"allium sativum"
+],
+"abbr": [
+"GarVC"
+],
+"eradicated": false
+},
+"garlic virus d": {
+"type": "바이러스",
+"hosts": [
+"allium sativum"
+],
+"abbr": [
+"GarVD"
+],
+"eradicated": false
+},
+"garlic virus e": {
+"type": "바이러스",
+"hosts": [
+"allium sativum"
+],
+"abbr": [
+"GarVE"
+],
+"eradicated": false
+},
+"garlic virus x": {
+"type": "바이러스",
+"hosts": [
+"allium sativum"
+],
+"abbr": [
+"GarVX"
+],
+"eradicated": false
+},
+"garlic yellow mosaic associated virus": {
+"type": "바이러스",
+"hosts": [
+"allium sativum"
+],
+"abbr": [
+"GYMaV"
+],
+"eradicated": false
+},
 "geocenamus acuminatus": {
 "type": "선충",
 "hosts": [
@@ -10247,6 +8467,14 @@
 "abbr": [],
 "eradicated": false
 },
+"goji berry chlorosis virus": {
+"type": "바이러스",
+"hosts": [
+"lycium chinense"
+],
+"abbr": [],
+"eradicated": false
+},
 "golovinomyces adenophorae": {
 "type": "곰팡이",
 "hosts": [
@@ -10475,6 +8703,138 @@
 "abbr": [],
 "eradicated": false
 },
+"grapevine": {
+"type": "바이러스",
+"hosts": [
+"vitis vinifera",
+"vitis spp."
+],
+"abbr": [
+"GFabV",
+"GGVA"
+],
+"eradicated": false
+},
+"grapevine fleck virus": {
+"type": "바이러스",
+"hosts": [
+"vitis vinifera"
+],
+"abbr": [
+"GFkV"
+],
+"eradicated": false
+},
+"grapevine leafroll associated virus 1": {
+"type": "바이러스",
+"hosts": [
+"vitis vinifera"
+],
+"abbr": [
+"GLRaV-1"
+],
+"eradicated": false
+},
+"grapevine leafroll associated virus 3": {
+"type": "바이러스",
+"hosts": [
+"vitis vinifera"
+],
+"abbr": [
+"GLRaV-3"
+],
+"eradicated": false
+},
+"grapevine leafroll virus": {
+"type": "바이러스",
+"hosts": [
+"vitis vinifera"
+],
+"abbr": [
+"GLRaV"
+],
+"eradicated": false
+},
+"grapevine pinot gris virus": {
+"type": "바이러스",
+"hosts": [
+"vitis vinifera"
+],
+"abbr": [
+"GPGV"
+],
+"eradicated": false
+},
+"grapevine red blotch associated virus": {
+"type": "바이러스",
+"hosts": [
+"vitis vinifera"
+],
+"abbr": [
+"GRBV"
+],
+"eradicated": false
+},
+"grapevine rupestris stem pitting associated virus": {
+"type": "바이러스",
+"hosts": [
+"vitis vinifera"
+],
+"abbr": [
+"GRSPaV"
+],
+"eradicated": false
+},
+"grapevine rupestris vein feathering virus": {
+"type": "바이러스",
+"hosts": [
+"vitis vinifera"
+],
+"abbr": [
+"GRVFV"
+],
+"eradicated": false
+},
+"grapevine syrah virus 1": {
+"type": "바이러스",
+"hosts": [
+"vitis vinifera"
+],
+"abbr": [
+"GSyV1"
+],
+"eradicated": false
+},
+"grapevine virus b": {
+"type": "바이러스",
+"hosts": [
+"vitis vinifera"
+],
+"abbr": [
+"GVB"
+],
+"eradicated": false
+},
+"grapevine virus e": {
+"type": "바이러스",
+"hosts": [
+"vitis vinifera"
+],
+"abbr": [
+"GVE"
+],
+"eradicated": false
+},
+"grapevine yellow speckle viroid 1": {
+"type": "바이러스",
+"hosts": [
+"vitis vinifera"
+],
+"abbr": [
+"GYSVd-1"
+],
+"eradicated": false
+},
 "graphiola phoenicis": {
 "type": "곰팡이",
 "hosts": [
@@ -10616,6 +8976,16 @@
 "juniperus chinensis"
 ],
 "abbr": [],
+"eradicated": false
+},
+"habenaria mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"plantago asiatica"
+],
+"abbr": [
+"HaMV"
+],
 "eradicated": false
 },
 "hainesia lythri": {
@@ -11112,6 +9482,63 @@
 "abbr": [],
 "eradicated": false
 },
+"honeysuckle yellow vein virus": {
+"type": "바이러스",
+"hosts": [
+"solanum lycopersicum"
+],
+"abbr": [
+"HYVV"
+],
+"eradicated": false
+},
+"hop latent viroid": {
+"type": "바이러스",
+"hosts": [
+"humulus lupulus"
+],
+"abbr": [
+"HLVd"
+],
+"eradicated": false
+},
+"hop leafroll virus": {
+"type": "바이러스",
+"hosts": [
+"humulus lupulus"
+],
+"abbr": [
+"HpLRV"
+],
+"eradicated": false
+},
+"hop mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"humulus lupulus"
+],
+"abbr": [
+"HpMV"
+],
+"eradicated": false
+},
+"hop stunt viroid": {
+"type": "바이러스",
+"hosts": [
+"solanum tuberosum",
+"citrus spp.",
+"prunus mume",
+"prunus persica",
+"prunus salicina",
+"vigna angularis",
+"vitis vinifera",
+"humulus lupulus"
+],
+"abbr": [
+"HSVd"
+],
+"eradicated": false
+},
 "hoplolaimus tylenchiformis": {
 "type": "선충",
 "hosts": [
@@ -11123,12 +9550,44 @@
 "abbr": [],
 "eradicated": false
 },
+"hordeum": {
+"type": "바이러스",
+"hosts": [
+"hordeum vulgare"
+],
+"abbr": [
+"HvEV"
+],
+"eradicated": false
+},
 "hormodendrum mori": {
 "type": "곰팡이",
 "hosts": [
 "morus alba"
 ],
 "abbr": [],
+"eradicated": false
+},
+"hosta virus x": {
+"type": "바이러스",
+"hosts": [
+"hosta longipes",
+"hosta plantaginea",
+"hosta minor"
+],
+"abbr": [
+"HVX"
+],
+"eradicated": false
+},
+"hoya necrotic spot virus": {
+"type": "바이러스",
+"hosts": [
+"hoya kerrii"
+],
+"abbr": [
+"HNSV"
+],
 "eradicated": false
 },
 "hyaloperonospora arabidis": {
@@ -11246,6 +9705,28 @@
 "abbr": [],
 "eradicated": false
 },
+"hydrangea chlorotic mottle virus": {
+"type": "바이러스",
+"hosts": [
+"hydrangea serrata",
+"hydrangea macrophylla"
+],
+"abbr": [
+"HdCMV"
+],
+"eradicated": false
+},
+"hydrangea ringspot virus": {
+"type": "바이러스",
+"hosts": [
+"hydrangea serrata",
+"hydrangea macrophylla"
+],
+"abbr": [
+"HdRSV"
+],
+"eradicated": false
+},
 "hymenoscyphus fraxineus": {
 "type": "곰팡이",
 "hosts": [
@@ -11288,12 +9769,75 @@
 "abbr": [],
 "eradicated": false
 },
+"impatiens": {
+"type": "바이러스",
+"hosts": [
+"plantago asiatica",
+"hoya carnosa"
+],
+"abbr": [
+"INSV"
+],
+"eradicated": false
+},
+"impatiens flower break virus": {
+"type": "바이러스",
+"hosts": [
+"impatiens balsamina",
+"impatiens walleriana"
+],
+"abbr": [
+"IFBV"
+],
+"eradicated": false
+},
+"iris severe mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"iris sanguinea"
+],
+"abbr": [
+"ISMV"
+],
+"eradicated": false
+},
 "janibacter melonis": {
 "type": "세균",
 "hosts": [
 "cucumis melo"
 ],
 "abbr": [],
+"eradicated": false
+},
+"japanese yam mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"dioscorea polystachya",
+"dioscorea sp."
+],
+"abbr": [
+"JYMV"
+],
+"eradicated": false
+},
+"jujube yellow mottle associated virus": {
+"type": "바이러스",
+"hosts": [
+"ziziphus jujuba"
+],
+"abbr": [
+"JYMaV"
+],
+"eradicated": false
+},
+"kalanchoe latent virus": {
+"type": "바이러스",
+"hosts": [
+"phaseolus vulgaris"
+],
+"abbr": [
+"KLV"
+],
 "eradicated": false
 },
 "kendrickomyces indicus": {
@@ -11304,12 +9848,32 @@
 "abbr": [],
 "eradicated": false
 },
+"keunjorong mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"cynanchum wilfordii"
+],
+"abbr": [
+"KjMV"
+],
+"eradicated": false
+},
 "kochmania oxalidis": {
 "type": "곰팡이",
 "hosts": [
 "oxalis corniculata"
 ],
 "abbr": [],
+"eradicated": false
+},
+"konjac mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"pimpinella brachycarpa"
+],
+"abbr": [
+"KoMV"
+],
 "eradicated": false
 },
 "kordyana commelinae": {
@@ -11327,6 +9891,21 @@
 "rubus fruticosus"
 ],
 "abbr": [],
+"eradicated": false
+},
+"kyuri green mottle mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"lagenaria leucantha",
+"citrullus lanatus",
+"cucumis sativus",
+"cucurbita pepo",
+"cucumis melo",
+"cucurbita moschata"
+],
+"abbr": [
+"KGMMV"
+],
 "eradicated": false
 },
 "labyrinthula zosterae": {
@@ -11371,6 +9950,16 @@
 "pinus thunbergii"
 ],
 "abbr": [],
+"eradicated": false
+},
+"leek yellow stripe virus": {
+"type": "바이러스",
+"hosts": [
+"allium sativum"
+],
+"abbr": [
+"LYSV"
+],
 "eradicated": false
 },
 "lenzites betulina": {
@@ -11463,6 +10052,16 @@
 "abbr": [],
 "eradicated": false
 },
+"lettuce mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"lactuca sativa"
+],
+"abbr": [
+"LMV"
+],
+"eradicated": false
+},
 "leucostoma persoonii": {
 "type": "곰팡이",
 "hosts": [
@@ -11492,6 +10091,46 @@
 "cucurbita ficifolia"
 ],
 "abbr": [],
+"eradicated": false
+},
+"lily mottle virus": {
+"type": "바이러스",
+"hosts": [
+"lilium longiflorum"
+],
+"abbr": [
+"LMoV"
+],
+"eradicated": false
+},
+"lily symptomless virus": {
+"type": "바이러스",
+"hosts": [
+"lilium longiflorum"
+],
+"abbr": [
+"LSV"
+],
+"eradicated": false
+},
+"little cherry virus 1": {
+"type": "바이러스",
+"hosts": [
+"prunus avium"
+],
+"abbr": [
+"LChV1"
+],
+"eradicated": false
+},
+"little cherry virus 2": {
+"type": "바이러스",
+"hosts": [
+"prunus avium"
+],
+"abbr": [
+"LChV2"
+],
 "eradicated": false
 },
 "longidorus africanus": {
@@ -11714,6 +10353,57 @@
 "poa pratensis"
 ],
 "abbr": [],
+"eradicated": false
+},
+"maize chlorotic mottle virus": {
+"type": "바이러스",
+"hosts": [
+"setaria italica"
+],
+"abbr": [
+"NCMV"
+],
+"eradicated": false
+},
+"maize dwarf mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"zea mays"
+],
+"abbr": [
+"MDMV"
+],
+"eradicated": false
+},
+"maize yellow mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"panicum miliaceum",
+"sorghum bicolor"
+],
+"abbr": [
+"MaYMV"
+],
+"eradicated": false
+},
+"malus domestica virus a": {
+"type": "바이러스",
+"hosts": [
+"malus pumila"
+],
+"abbr": [
+"MdoVA"
+],
+"eradicated": false
+},
+"malva vein clearing virus": {
+"type": "바이러스",
+"hosts": [
+"malva verticillata"
+],
+"abbr": [
+"MVCV"
+],
 "eradicated": false
 },
 "mariannaea samuelsii": {
@@ -12185,6 +10875,17 @@
 "abbr": [],
 "eradicated": false
 },
+"melon necrotic spot virus": {
+"type": "바이러스",
+"hosts": [
+"citrullus lanatus",
+"cucumis melo"
+],
+"abbr": [
+"MNSV"
+],
+"eradicated": false
+},
 "mesocriconema antipolitanum": {
 "type": "선충",
 "hosts": [
@@ -12316,6 +11017,17 @@
 "dryopteris sacrosancta"
 ],
 "abbr": [],
+"eradicated": false
+},
+"milk vetch dwarf virus": {
+"type": "바이러스",
+"hosts": [
+"lilium longiflorum",
+"carica papaya"
+],
+"abbr": [
+"MVDV"
+],
 "eradicated": false
 },
 "miuraea degenerans": {
@@ -12487,6 +11199,16 @@
 "castanea crenata"
 ],
 "abbr": [],
+"eradicated": false
+},
+"mume virus a": {
+"type": "바이러스",
+"hosts": [
+"prunus mume"
+],
+"abbr": [
+"MuVA"
+],
 "eradicated": false
 },
 "mundkurella kalopanacis": {
@@ -12786,6 +11508,36 @@
 "abbr": [],
 "eradicated": false
 },
+"narcissus mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"narcissus tazetta"
+],
+"abbr": [
+"NMV"
+],
+"eradicated": false
+},
+"narcissus yellow stripe virus": {
+"type": "바이러스",
+"hosts": [
+"narcissus pseudonarcissus"
+],
+"abbr": [
+"NYSV"
+],
+"eradicated": false
+},
+"nectarine stem pitting associated virus": {
+"type": "바이러스",
+"hosts": [
+"prunus persica"
+],
+"abbr": [
+"NSPaV"
+],
+"eradicated": false
+},
 "nectria cinnabarina": {
 "type": "곰팡이",
 "hosts": [
@@ -12955,6 +11707,17 @@
 "abbr": [],
 "eradicated": false
 },
+"northern cereal mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"hordeum vulgare",
+"setaria italica"
+],
+"abbr": [
+"NCMV"
+],
+"eradicated": false
+},
 "nothophoma quercina": {
 "type": "곰팡이",
 "hosts": [
@@ -12977,6 +11740,26 @@
 "toona sinensis"
 ],
 "abbr": [],
+"eradicated": false
+},
+"odontoglossum ringspot virus": {
+"type": "바이러스",
+"hosts": [
+"sedirea japonica",
+"cymbidium goeringii",
+"calanthe discolor",
+"dendrobium sp.",
+"cymbidium spp.",
+"epidendrum sp.",
+"odontoglossum sp.",
+"oncidium sp.",
+"zygopetalum sp.",
+"cattleya spp.",
+"phalaenopsis spp."
+],
+"abbr": [
+"ORSV"
+],
 "eradicated": false
 },
 "ogma decalineaturm": {
@@ -13132,6 +11915,28 @@
 "abbr": [],
 "eradicated": false
 },
+"olive mild mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"tulipa gesneriana"
+],
+"abbr": [
+"OMMV"
+],
+"eradicated": false
+},
+"onion yellow dwarf virus": {
+"type": "바이러스",
+"hosts": [
+"allium sativum",
+"allium cepa",
+"allium fistulosum"
+],
+"abbr": [
+"OYDV"
+],
+"eradicated": false
+},
 "onnia orientalis": {
 "type": "곰팡이",
 "hosts": [
@@ -13191,6 +11996,43 @@
 "abbr": [],
 "eradicated": false
 },
+"orchid fleck virus": {
+"type": "바이러스",
+"hosts": [
+"dendrobium sp.",
+"cymbidium spp.",
+"oncidium sp.",
+"zygopetalum sp.",
+"cattleya spp.",
+"phalaenopsis spp."
+],
+"abbr": [
+"OFV"
+],
+"eradicated": false
+},
+"ornithogalum mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"gladiolus ×",
+"ornithogalum sp.",
+"iris sanguinea"
+],
+"abbr": [
+"OrMV"
+],
+"eradicated": false
+},
+"oyster mushroom spherical virus": {
+"type": "바이러스",
+"hosts": [
+"pleurotus ostreatus"
+],
+"abbr": [
+"OMSV"
+],
+"eradicated": false
+},
 "ozonium omnivorum": {
 "type": "곰팡이",
 "hosts": [
@@ -13205,6 +12047,16 @@
 "panax ginseng"
 ],
 "abbr": [],
+"eradicated": false
+},
+"panicum distortion mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"panicum miliaceum"
+],
+"abbr": [
+"PDMV"
+],
 "eradicated": false
 },
 "pantoea agglomerans": {
@@ -13239,6 +12091,40 @@
 "dracaena braunii"
 ],
 "abbr": [],
+"eradicated": false
+},
+"papaya leaf curl guandong virus": {
+"type": "바이러스",
+"hosts": [
+"capsicum annuum"
+],
+"abbr": [
+"PaLCuGdV"
+],
+"eradicated": false
+},
+"papaya leaf curl virus": {
+"type": "바이러스",
+"hosts": [
+"carica papaya"
+],
+"abbr": [
+"PaLCuV"
+],
+"eradicated": false
+},
+"papaya ringspot virus": {
+"type": "바이러스",
+"hosts": [
+"citrullus lanatus",
+"cucumis sativus",
+"cucurbita pepo",
+"cucumis melo",
+"cucurbita moschata"
+],
+"abbr": [
+"PRSV"
+],
 "eradicated": false
 },
 "paraconiothyrium brasiliense": {
@@ -13441,6 +12327,70 @@
 "glycine soja"
 ],
 "abbr": [],
+"eradicated": false
+},
+"passiflora latent virus": {
+"type": "바이러스",
+"hosts": [
+"diospyros kaki"
+],
+"abbr": [
+"PLV"
+],
+"eradicated": true
+},
+"peach latent mosaic viroid": {
+"type": "바이러스",
+"hosts": [
+"prunus mume",
+"prunus persica"
+],
+"abbr": [
+"PLMVd"
+],
+"eradicated": false
+},
+"peach leaf pitting associated virus": {
+"type": "바이러스",
+"hosts": [
+"prunus persica"
+],
+"abbr": [
+"PLPaV"
+],
+"eradicated": false
+},
+"peanut mottle virus": {
+"type": "바이러스",
+"hosts": [
+"glycine max"
+],
+"abbr": [
+"PeMoV"
+],
+"eradicated": false
+},
+"peanut stripe virus": {
+"type": "바이러스",
+"hosts": [
+"arachis hypogaea"
+],
+"abbr": [
+"PStV"
+],
+"eradicated": false
+},
+"peanut stunt virus": {
+"type": "바이러스",
+"hosts": [
+"arachis hypogaea",
+"robinia pseudoacacia",
+"glycine max",
+"trifolium repens"
+],
+"abbr": [
+"PSV"
+],
 "eradicated": false
 },
 "pectobacterium actinidiae": {
@@ -13741,12 +12691,85 @@
 "abbr": [],
 "eradicated": false
 },
+"pepino mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"solanum lycopersicum"
+],
+"abbr": [
+"PepMV"
+],
+"eradicated": false
+},
+"pepper mild mottle virus": {
+"type": "바이러스",
+"hosts": [
+"rorippa indica",
+"capsicum annuum"
+],
+"abbr": [
+"PMMoV"
+],
+"eradicated": false
+},
+"pepper mottle virus": {
+"type": "바이러스",
+"hosts": [
+"solanum tuberosum",
+"capsicum annuum",
+"solanum lycopersicum"
+],
+"abbr": [
+"PepMoV"
+],
+"eradicated": false
+},
+"pepper severe mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"capsicum annuum"
+],
+"abbr": [
+"PSMV"
+],
+"eradicated": false
+},
+"pepper vein chlorosis virus": {
+"type": "바이러스",
+"hosts": [
+"capsicum annuum"
+],
+"abbr": [
+"PVCV"
+],
+"eradicated": false
+},
+"pepper veinal mottle virus": {
+"type": "바이러스",
+"hosts": [
+"capsicum annuum"
+],
+"abbr": [
+"PVMV"
+],
+"eradicated": false
+},
 "peridermium pini": {
 "type": "곰팡이",
 "hosts": [
 "pinus thunbergii"
 ],
 "abbr": [],
+"eradicated": false
+},
+"perilla mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"perilla frutescens"
+],
+"abbr": [
+"PerMV"
+],
 "eradicated": false
 },
 "perofascia lepidii": {
@@ -14093,6 +13116,26 @@
 "abbr": [],
 "eradicated": false
 },
+"persimmon cryptic virus": {
+"type": "바이러스",
+"hosts": [
+"diospyros kaki"
+],
+"abbr": [
+"PeCV"
+],
+"eradicated": false
+},
+"persimmon virus a": {
+"type": "바이러스",
+"hosts": [
+"diospyros kaki"
+],
+"abbr": [
+"PeVA"
+],
+"eradicated": false
+},
 "pestalotia aceris": {
 "type": "곰팡이",
 "hosts": [
@@ -14337,6 +13380,16 @@
 "diospyros kaki"
 ],
 "abbr": [],
+"eradicated": false
+},
+"petunia asteroid mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"petunia ×"
+],
+"abbr": [
+"PAMV"
+],
 "eradicated": false
 },
 "phacellium alangii": {
@@ -15806,6 +14859,27 @@
 "abbr": [],
 "eradicated": false
 },
+"pitaya virus x": {
+"type": "바이러스",
+"hosts": [
+"selenicereus undatus"
+],
+"abbr": [
+"PiVX"
+],
+"eradicated": false
+},
+"plantago asiatica mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"rehmannia glutinosa",
+"plantago asiatica"
+],
+"abbr": [
+"PlAMV"
+],
+"eradicated": false
+},
 "plasmodiophora brassicae": {
 "type": "곰팡이",
 "hosts": [
@@ -15991,6 +15065,16 @@
 "abbr": [],
 "eradicated": false
 },
+"pleurotus eryngii spherical virus": {
+"type": "바이러스",
+"hosts": [
+"pleurotus eryngii"
+],
+"abbr": [
+"PESV"
+],
+"eradicated": false
+},
 "pleurotus ostreatus": {
 "type": "곰팡이",
 "hosts": [
@@ -16001,6 +15085,37 @@
 "populus ×"
 ],
 "abbr": [],
+"eradicated": false
+},
+"pleurotus ostreatus virus 1": {
+"type": "바이러스",
+"hosts": [
+"pleurotus ostreatus"
+],
+"abbr": [
+"POV1"
+],
+"eradicated": false
+},
+"plum bark necrosis stem pitting associated virus": {
+"type": "바이러스",
+"hosts": [
+"prunus persica",
+"prunus salicina"
+],
+"abbr": [
+"PBNSPaV"
+],
+"eradicated": false
+},
+"plum pox virus": {
+"type": "바이러스",
+"hosts": [
+"prunus persica"
+],
+"abbr": [
+"PPV"
+],
 "eradicated": false
 },
 "podosphaera aphanis": {
@@ -16370,6 +15485,16 @@
 "abbr": [],
 "eradicated": false
 },
+"poinsettia mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"euphorbia pulcherrima"
+],
+"abbr": [
+"PnMV"
+],
+"eradicated": false
+},
 "polyporus betulinus": {
 "type": "곰팡이",
 "hosts": [
@@ -16418,6 +15543,120 @@
 "trifolium repens"
 ],
 "abbr": [],
+"eradicated": false
+},
+"poplar mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"populus deltoides"
+],
+"abbr": [
+"PopMV"
+],
+"eradicated": false
+},
+"potato leafroll virus": {
+"type": "바이러스",
+"hosts": [
+"solanum tuberosum"
+],
+"abbr": [
+"PLRV"
+],
+"eradicated": false
+},
+"potato mop top virus": {
+"type": "바이러스",
+"hosts": [
+"solanum tuberosum"
+],
+"abbr": [
+"PMTV"
+],
+"eradicated": false
+},
+"potato spindle tuber viroid": {
+"type": "바이러스",
+"hosts": [
+"solanum tuberosum"
+],
+"abbr": [
+"PSTVd"
+],
+"eradicated": true
+},
+"potato virus a": {
+"type": "바이러스",
+"hosts": [
+"solanum tuberosum"
+],
+"abbr": [
+"PVA"
+],
+"eradicated": false
+},
+"potato virus m": {
+"type": "바이러스",
+"hosts": [
+"solanum tuberosum"
+],
+"abbr": [
+"PVM"
+],
+"eradicated": false
+},
+"potato virus s": {
+"type": "바이러스",
+"hosts": [
+"solanum tuberosum"
+],
+"abbr": [
+"PVS"
+],
+"eradicated": false
+},
+"potato virus t": {
+"type": "바이러스",
+"hosts": [
+"solanum tuberosum"
+],
+"abbr": [
+"PVT"
+],
+"eradicated": false
+},
+"potato virus x": {
+"type": "바이러스",
+"hosts": [
+"solanum tuberosum",
+"capsicum annuum",
+"nicotiana tabacum",
+"rehmannia glutinosa",
+"plantago asiatica",
+"fritillaria ussuriensis"
+],
+"abbr": [
+"PVX"
+],
+"eradicated": false
+},
+"potato virus y": {
+"type": "바이러스",
+"hosts": [
+"solanum tuberosum",
+"capsicum annuum",
+"lamium amplexicaule",
+"cudrania tricuspidata",
+"capsella bursa",
+"nicotiana tabacum",
+"pisum sativum",
+"allium ×",
+"veronica persica",
+"solanum lycopersicum"
+],
+"abbr": [
+"PVY"
+],
 "eradicated": false
 },
 "pratylenchoides clavicauda": {
@@ -16685,6 +15924,16 @@
 "juglans regia"
 ],
 "abbr": [],
+"eradicated": false
+},
+"prunus necrotic ringspot virus": {
+"type": "바이러스",
+"hosts": [
+"prunus persica"
+],
+"abbr": [
+"PNRSV"
+],
 "eradicated": false
 },
 "pseudocercospora abelmoschi": {
@@ -18866,6 +18115,16 @@
 "abbr": [],
 "eradicated": false
 },
+"pyrus pyrifolia cryptic virus": {
+"type": "바이러스",
+"hosts": [
+"pyrus pyrifolia"
+],
+"abbr": [
+"PpCV"
+],
+"eradicated": false
+},
 "pythium aphanidermatum": {
 "type": "곰팡이",
 "hosts": [
@@ -19034,6 +18293,26 @@
 "abies koreana"
 ],
 "abbr": [],
+"eradicated": false
+},
+"radish mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"raphanus sativus"
+],
+"abbr": [
+"RaMV"
+],
+"eradicated": false
+},
+"radish vein clearing virus": {
+"type": "바이러스",
+"hosts": [
+"raphanus sativus"
+],
+"abbr": [
+"RaVCV"
+],
 "eradicated": false
 },
 "raffaelea quercus": {
@@ -19224,6 +18503,37 @@
 "sorghum bicolor"
 ],
 "abbr": [],
+"eradicated": false
+},
+"rattail cactus necrosis associated virus": {
+"type": "바이러스",
+"hosts": [
+"aporocactus flagelliformis",
+"disocactus flagelliformis"
+],
+"abbr": [
+"RCNaV"
+],
+"eradicated": false
+},
+"rehmannia mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"rehmannia glutinosa"
+],
+"abbr": [
+"ReMV"
+],
+"eradicated": false
+},
+"rehmannia virus 1": {
+"type": "바이러스",
+"hosts": [
+"rehmannia glutinosa"
+],
+"abbr": [
+"ReV1"
+],
 "eradicated": false
 },
 "rhizina undulata": {
@@ -19522,6 +18832,55 @@
 "abbr": [],
 "eradicated": false
 },
+"ribgrass mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"brassica rapa"
+],
+"abbr": [
+"RMV"
+],
+"eradicated": false
+},
+"rice black streaked dwarf virus": {
+"type": "바이러스",
+"hosts": [
+"avena sativa",
+"panicum miliaceum",
+"triticum aestivum",
+"oryza sativa",
+"sorghum bicolor",
+"zea mays",
+"setaria italica"
+],
+"abbr": [
+"RBSDV"
+],
+"eradicated": false
+},
+"rice dwarf virus": {
+"type": "바이러스",
+"hosts": [
+"oryza sativa"
+],
+"abbr": [
+"RDV"
+],
+"eradicated": false
+},
+"rice stripe virus": {
+"type": "바이러스",
+"hosts": [
+"panicum miliaceum",
+"oryza sativa",
+"hordeum vulgare",
+"setaria italica"
+],
+"abbr": [
+"RSV"
+],
+"eradicated": false
+},
 "rosellinia necatrix": {
 "type": "곰팡이",
 "hosts": [
@@ -19676,6 +19035,26 @@
 "oryza sativa"
 ],
 "abbr": [],
+"eradicated": false
+},
+"satellite tobacco mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"nicotiana tabacum"
+],
+"abbr": [
+"STMV"
+],
+"eradicated": false
+},
+"satsuma dwarf virus": {
+"type": "바이러스",
+"hosts": [
+"citrus spp."
+],
+"abbr": [
+"SDV"
+],
 "eradicated": false
 },
 "sawadaea bicornis": {
@@ -20955,6 +20334,36 @@
 "abbr": [],
 "eradicated": false
 },
+"setaria yellow dwarf virus": {
+"type": "바이러스",
+"hosts": [
+"setaria italica"
+],
+"abbr": [
+"SeYDV"
+],
+"eradicated": false
+},
+"shallot latent virus": {
+"type": "바이러스",
+"hosts": [
+"allium microdictyon"
+],
+"abbr": [
+"SLV"
+],
+"eradicated": false
+},
+"shallot virus x": {
+"type": "바이러스",
+"hosts": [
+"allium sativum"
+],
+"abbr": [
+"ShVX"
+],
+"eradicated": false
+},
 "shiraia bambusicola": {
 "type": "곰팡이",
 "hosts": [
@@ -20971,12 +20380,86 @@
 "abbr": [],
 "eradicated": false
 },
+"snowdrop virus y": {
+"type": "바이러스",
+"hosts": [
+"narcissus tazetta"
+],
+"abbr": [
+"SVY"
+],
+"eradicated": false
+},
+"soil borne wheat mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"triticum aestivum",
+"hordeum vulgare"
+],
+"abbr": [
+"SBWMV"
+],
+"eradicated": false
+},
 "sorosporium arundinellae": {
 "type": "곰팡이",
 "hosts": [
 "arundinella hirta"
 ],
 "abbr": [],
+"eradicated": false
+},
+"southern tomato virus": {
+"type": "바이러스",
+"hosts": [
+"solanum lycopersicum"
+],
+"abbr": [
+"STV"
+],
+"eradicated": false
+},
+"soybean dwarf virus": {
+"type": "바이러스",
+"hosts": [
+"glycine max"
+],
+"abbr": [
+"SDV"
+],
+"eradicated": false
+},
+"soybean mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"canavalia gladiata",
+"vigna angularis",
+"glycine max"
+],
+"abbr": [
+"SMV"
+],
+"eradicated": false
+},
+"soybean yellow common mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"glycine max"
+],
+"abbr": [
+"SYCMV"
+],
+"eradicated": false
+},
+"soybean yellow mottle mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"vigna angularis",
+"glycine max"
+],
+"abbr": [
+"SYMMV"
+],
 "eradicated": false
 },
 "sparassis crispa": {
@@ -21139,6 +20622,16 @@
 "quercus variabilis"
 ],
 "abbr": [],
+"eradicated": false
+},
+"squash mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"cucurbita moschata"
+],
+"abbr": [
+"SqMV"
+],
 "eradicated": false
 },
 "stagonospora arenaria": {
@@ -21343,6 +20836,56 @@
 "abbr": [],
 "eradicated": false
 },
+"strawberry": {
+"type": "바이러스",
+"hosts": [
+"fragaria ×"
+],
+"abbr": [
+"SPV1"
+],
+"eradicated": false
+},
+"strawberry mild yellow edge virus": {
+"type": "바이러스",
+"hosts": [
+"fragaria ×"
+],
+"abbr": [
+"SMYEV"
+],
+"eradicated": false
+},
+"strawberry mottle virus": {
+"type": "바이러스",
+"hosts": [
+"fragaria ×"
+],
+"abbr": [
+"SMoV"
+],
+"eradicated": false
+},
+"strawberry pallidosis associated virus": {
+"type": "바이러스",
+"hosts": [
+"fragaria ×"
+],
+"abbr": [
+"SPaV"
+],
+"eradicated": false
+},
+"strawberry vein bending virus": {
+"type": "바이러스",
+"hosts": [
+"fragaria ×"
+],
+"abbr": [
+"SVBV"
+],
+"eradicated": false
+},
 "streptobotrys caulophylli": {
 "type": "곰팡이",
 "hosts": [
@@ -21422,6 +20965,136 @@
 "allium monanthum"
 ],
 "abbr": [],
+"eradicated": false
+},
+"sugarcane yellow leaf virus": {
+"type": "바이러스",
+"hosts": [
+"triticum aestivum"
+],
+"abbr": [
+"ScYLV"
+],
+"eradicated": false
+},
+"sweet": {
+"type": "바이러스",
+"hosts": [
+"ipomoea batatas"
+],
+"abbr": [
+"SPSMV-1"
+],
+"eradicated": false
+},
+"sweet potato chlorotic stunt virus": {
+"type": "바이러스",
+"hosts": [
+"ipomoea batatas"
+],
+"abbr": [
+"SPCSV"
+],
+"eradicated": false
+},
+"sweet potato feathery mottle virus": {
+"type": "바이러스",
+"hosts": [
+"ipomoea batatas"
+],
+"abbr": [
+"SPFMV"
+],
+"eradicated": false
+},
+"sweet potato golden vein associated virus": {
+"type": "바이러스",
+"hosts": [
+"ipomoea batatas"
+],
+"abbr": [
+"SPGVaV"
+],
+"eradicated": false
+},
+"sweet potato latent virus": {
+"type": "바이러스",
+"hosts": [
+"ipomoea batatas"
+],
+"abbr": [
+"SwPLV"
+],
+"eradicated": false
+},
+"sweet potato leaf curl virus": {
+"type": "바이러스",
+"hosts": [
+"ipomoea batatas"
+],
+"abbr": [
+"SPLCV"
+],
+"eradicated": false
+},
+"sweet potato mild mottle virus": {
+"type": "바이러스",
+"hosts": [
+"ipomoea batatas"
+],
+"abbr": [
+"SPMMV"
+],
+"eradicated": false
+},
+"sweet potato virus 2": {
+"type": "바이러스",
+"hosts": [
+"ipomoea batatas"
+],
+"abbr": [
+"SPV2"
+],
+"eradicated": false
+},
+"sweet potato virus c": {
+"type": "바이러스",
+"hosts": [
+"ipomoea batatas"
+],
+"abbr": [
+"SPVC"
+],
+"eradicated": false
+},
+"sweet potato virus e": {
+"type": "바이러스",
+"hosts": [
+"ipomoea batatas"
+],
+"abbr": [
+"SPVE"
+],
+"eradicated": false
+},
+"sweet potato virus f": {
+"type": "바이러스",
+"hosts": [
+"ipomoea batatas"
+],
+"abbr": [
+"SPVF"
+],
+"eradicated": false
+},
+"sweet potato virus g": {
+"type": "바이러스",
+"hosts": [
+"ipomoea batatas"
+],
+"abbr": [
+"SPGV"
+],
 "eradicated": false
 },
 "synchytrium minutum": {
@@ -21588,6 +21261,171 @@
 "equisetum arvense"
 ],
 "abbr": [],
+"eradicated": false
+},
+"tobacco leaf curl virus": {
+"type": "바이러스",
+"hosts": [
+"solanum lycopersicum"
+],
+"abbr": [
+"TLCV"
+],
+"eradicated": false
+},
+"tobacco mild green mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"capsicum annuum"
+],
+"abbr": [
+"TMGMV"
+],
+"eradicated": false
+},
+"tobacco mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"solanum tuberosum",
+"capsicum annuum",
+"eutrema japonicum",
+"nandina domestica",
+"dahlia pinnata",
+"nicotiana tabacum",
+"vitis coignetiae",
+"fagopyrum esculentum",
+"impatiens balsamina",
+"hosta longipes",
+"petunia x",
+"houttuynia cordata",
+"cymbidium spp.",
+"geranium thunbergii",
+"rehmannia glutinosa",
+"pimpinella brachycarpa",
+"solanum lycopersicum"
+],
+"abbr": [
+"TMV"
+],
+"eradicated": false
+},
+"tobacco rattle virus": {
+"type": "바이러스",
+"hosts": [
+"solanum tuberosum",
+"gladiolus ×",
+"crocus sativus",
+"narcissus tazetta"
+],
+"abbr": [
+"TRV"
+],
+"eradicated": false
+},
+"tomato aspermy virus": {
+"type": "바이러스",
+"hosts": [
+"dendranthema zawadskii",
+"dendranthema morifolium"
+],
+"abbr": [
+"TAV"
+],
+"eradicated": false
+},
+"tomato bushy stunt virus": {
+"type": "바이러스",
+"hosts": [
+"solanum lycopersicum"
+],
+"abbr": [
+"TBSV"
+],
+"eradicated": false
+},
+"tomato chlorosis virus": {
+"type": "바이러스",
+"hosts": [
+"chenopodium album",
+"phytolacca americana",
+"stellaria media",
+"rorippa palustris"
+],
+"abbr": [
+"ToCV"
+],
+"eradicated": false
+},
+"tomato mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"solanum lycopersicum"
+],
+"abbr": [
+"ToMV"
+],
+"eradicated": false
+},
+"tomato spotted wilt virus": {
+"type": "바이러스",
+"hosts": [
+"solanum tuberosum",
+"brassica juncea",
+"capsicum annuum",
+"eutrema japonicum",
+"callistephus chinensis",
+"dendranthema morifolium",
+"dahlia pinnata",
+"perilla frutescens",
+"arachis hypogaea",
+"celosia cristata",
+"petasites japonicus",
+"metaplexis japonica",
+"zinnia violacea",
+"stellaria media",
+"impatiens balsamina",
+"iris sanguinea",
+"lactuca sativa",
+"brassica sp.",
+"chrysanthemum coronarium",
+"ixeridium dentatum",
+"cucumis sativus",
+"peperomia obtusifolia",
+"pisum sativum",
+"lactuca indica",
+"arctium lappa",
+"allium ×",
+"sesamum indicum",
+"cucumis melo",
+"brugmansia suaveolens",
+"cichorium intybus",
+"glycine max",
+"solanum lycopersicum",
+"trichosanthes kirilowii",
+"cucurbita moschata",
+"hoya carnosa",
+"humulus japonicus"
+],
+"abbr": [
+"TSWV"
+],
+"eradicated": false
+},
+"tomato yellow leaf curl virus": {
+"type": "바이러스",
+"hosts": [
+"capsicum annuum",
+"lamium amplexicaule",
+"eustoma grandiflorum",
+"petasites japonicus",
+"lagenaria leucantha",
+"aster yomena",
+"glycine max",
+"solanum lycopersicum"
+],
+"abbr": [
+"TYLCV"
+],
 "eradicated": false
 },
 "trametes dickinsii": {
@@ -21834,6 +21672,37 @@
 "allium cepa"
 ],
 "abbr": [],
+"eradicated": false
+},
+"tulip virus x": {
+"type": "바이러스",
+"hosts": [
+"tulipa gesneriana"
+],
+"abbr": [
+"TVX"
+],
+"eradicated": false
+},
+"turnip mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"brassica juncea",
+"rorippa indica",
+"capsella bursa",
+"perilla frutescens",
+"raphanus sativus",
+"brassica rapa",
+"rorippa palustris",
+"matthiola incana",
+"spinacia oleracea",
+"chrysanthemum coronarium",
+"brassica napus",
+"sesamum indicum"
+],
+"abbr": [
+"TuMV"
+],
 "eradicated": false
 },
 "tylenchorhynchus annulatus": {
@@ -22705,6 +22574,44 @@
 "abbr": [],
 "eradicated": false
 },
+"watermelon mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"lagenaria leucantha",
+"citrullus lanatus",
+"luffa cylindrica",
+"malva verticillata",
+"cucumis sativus",
+"panax ginseng",
+"sesamum indicum",
+"cucumis melo",
+"cucurbita moschata"
+],
+"abbr": [
+"WMV"
+],
+"eradicated": false
+},
+"wheat leaf yellowing associated virus": {
+"type": "바이러스",
+"hosts": [
+"triticum aestivum"
+],
+"abbr": [
+"WLYaV"
+],
+"eradicated": false
+},
+"white clover mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"trifolium repens"
+],
+"abbr": [
+"WClMV"
+],
+"eradicated": false
+},
 "wilsoniana achyranthis": {
 "type": "곰팡이",
 "hosts": [
@@ -23184,12 +23091,86 @@
 "abbr": [],
 "eradicated": false
 },
+"yam mild mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"dioscorea sp."
+],
+"abbr": [
+"YMMV"
+],
+"eradicated": false
+},
+"youcai mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"raphanus sativus",
+"rehmannia glutinosa",
+"trifolium repens"
+],
+"abbr": [
+"YoMV"
+],
+"eradicated": false
+},
+"zantedeschia mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"zantedeschia sp."
+],
+"abbr": [
+"ZaMV"
+],
+"eradicated": false
+},
 "zasmidium lythri": {
 "type": "곰팡이",
 "hosts": [
 "lythrum salicaria"
 ],
 "abbr": [],
+"eradicated": false
+},
+"zucchini green mottle mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"lagenaria leucantha",
+"citrullus lanatus",
+"cucumis sativus",
+"cucurbita pepo",
+"cucumis melo",
+"cucurbita moschata"
+],
+"abbr": [
+"ZGMMV"
+],
+"eradicated": false
+},
+"zucchini yellow mosaic virus": {
+"type": "바이러스",
+"hosts": [
+"begonia semperflorens",
+"citrullus lanatus",
+"momordica charantia",
+"cucumis sativus",
+"althaea rosea",
+"sechium edule",
+"cucumis melo",
+"cucurbita moschata"
+],
+"abbr": [
+"ZYMV"
+],
+"eradicated": false
+},
+"zygocactus virus x": {
+"type": "바이러스",
+"hosts": [
+"selenicereus undatus"
+],
+"abbr": [
+"ZyVX"
+],
 "eradicated": false
 },
 "zygophiala jamaicensis": {
@@ -23391,13 +23372,12 @@
 }
 },
 "synonyms": {
-"(유성세대) thanatephorus": "rhizoctonia solani",
 "acidovorax avenae": "acidovorax citrulli",
-"aclsv": "(trichovirus) apple chlorotic leaf spot virus",
+"aclsv": "apple chlorotic leaf spot virus",
 "acremonium strictum": "sarocladium strictum",
 "actinomyces scabies": "streptomyces scabies",
-"acva": "(vitivirus) actinidia virus a",
-"acvb": "(vitivirus) actinidia virus b",
+"acva": "actinidia virus a",
+"acvb": "actinidia virus b",
 "aecidium adenocauli": "puccinia adenocauli",
 "aecidium atractylidis": "puccinia aomoriensis",
 "aecidium elaeagni": "puccinia velutina",
@@ -23407,14 +23387,14 @@
 "aecidium meliosmae": "neophysopella meliosmae",
 "aecidium sedi": "puccinia stipae",
 "aecidium trifolii": "uromyces trifolii",
-"agcav": "(foveavirus) apple green crinkle associated virus",
-"ahvd": "(pelamoviroid) apple hammerhead viroid",
+"agcav": "apple green crinkle associated virus",
+"ahvd": "apple hammerhead viroid",
 "albifimbria verrucaria": "myrothecium verrucaria",
 "albugo achyranthis": "wilsoniana achyranthis",
 "albugo bliti": "wilsoniana bliti",
 "albugo macrospora": "albugo candida",
 "albugo portulacae": "wilsoniana portulacae",
-"almv": "(potyvirus) alstroemeria mosaic virus",
+"almv": "alstroemeria mosaic virus",
 "alternaria embellisia": "embellisia allii",
 "alternaria kikuchiana": "alternaria gaisen",
 "alternaria nobilis": "alternaria dianthi",
@@ -23425,20 +23405,20 @@
 "alternaria tabacina": "alternaria longipes",
 "alternaria vanuatuensis": "alternaria porri",
 "alternariaster helianthi": "alternaria helianthi",
-"alv-1": "(luteovirus) apple",
-"amv": "(alfamovirus) alfalfa mosaic virus",
+"alv-1": "apple",
+"amv": "alfalfa mosaic virus",
 "antherospora vaillantii": "vankya vaillantii",
-"apclsv": "(trichovirus) apricot pseudo chlorotic leaf spot virus",
+"apclsv": "apricot pseudo chlorotic leaf spot virus",
 "apiognomonia erythrostoma": "gnomonia erythrostoma",
 "apiospora arundinis": "arthrinium arundinis",
 "apiosporium salicinum": "capnodium salicinum",
-"aplv": "(foveavirus) apricot latent virus",
-"apmv": "(ilarvirus) apple mosaic virus",
-"apnmv": "(ilarvirus) apple necrotic mosaic virus",
-"aprva": "(nucleorhabdovirus) apple rootstock virus a",
-"aprwv-1": "(rubodvirus) apple rubbery wood virus 1",
-"apv": "(foveavirus) asian prunus virus",
-"apv2": "(foveavirus) asian prunus virus 2",
+"aplv": "apricot latent virus",
+"apmv": "apple mosaic virus",
+"apnmv": "apple necrotic mosaic virus",
+"aprva": "apple rootstock virus a",
+"aprwv-1": "apple rubbery wood virus 1",
+"apv": "asian prunus virus",
+"apv2": "asian prunus virus 2",
 "armillaria tabescens": "desarmillaria tabescens",
 "armillariella mellea": "armillaria mellea",
 "ascochyta bresadolae": "ascochyta fagopyri",
@@ -23447,15 +23427,15 @@
 "ascochyta linicola": "boeremia linicola",
 "ascochyta nymphaeae": "colletotrichum nymphaeae",
 "ascochyta ricinella": "mycosphaerella ricinicola",
-"asgv": "(capillovirus) apple stem grooving virus",
-"aspv": "(capillovirus) apple stem pitting virus",
-"assvd": "(apscaviroid) apple scar skin viroid",
+"asgv": "apple stem grooving virus",
+"aspv": "apple stem pitting virus",
+"assvd": "apple scar skin viroid",
 "asteromella acanthopanacis": "phyllosticta acanthopanacis",
 "asteromella platanoidis": "phyllosticta platanoides",
 "asteromella pyricola": "phyllosticta pyricola",
 "asterula chamaecyparissi": "asterula chamaecyparidis",
 "aureobasidium apocryptum": "gloeosporium apocryptum",
-"azuki bean": "(potyvirus) bean common mosaic virus",
+"azuki bean": "bean common mosaic virus",
 "bacillus amylovora": "erwinia amylovora",
 "bacterium aptatum": "pseudomonas syringae pv. aptata",
 "bacterium mori": "pseudomonas syringae pv. mori",
@@ -23465,16 +23445,16 @@
 "bacterium sesami": "pseudomonas syringae pv. sesami",
 "bacterium tumefaciens": "agrobacterium tumefaciens",
 "bambusiomyces shiraianus": "ustilago shiraiana",
-"bammv": "(bymovirus) barley mild mosaic virus",
-"barley yellow": "(bymovirus) barley mild mosaic virus",
-"bbwv2": "(fabavirus) broad bean wilt virus 2",
-"bcmnv": "(potyvirus) bean common mosaic necrosis virus",
-"bcmv": "(potyvirus) bean common mosaic virus",
-"bcrv": "(ilarvirus) blackberry chlorotic ringspot virus",
+"bammv": "barley mild mosaic virus",
+"barley yellow": "barley mild mosaic virus",
+"bbwv2": "broad bean wilt virus 2",
+"bcmnv": "bean common mosaic necrosis virus",
+"bcmv": "bean common mosaic virus",
+"bcrv": "blackberry chlorotic ringspot virus",
 "berkeleyomyces basicola": "thielaviopsis basicola",
 "bipolaris bicolor": "drechslera bicolor",
 "bipolaris maydis": "cochliobolus heterostrophus",
-"blmov": "(nepovirus) blueberry leaf mottle virus",
+"blmov": "blueberry leaf mottle virus",
 "botryobasidium vagum": "corticium vagum",
 "botryodiplodia malorum": "sphaeropsis malorum",
 "botryosphaeria berengeriana": "botryosphaeria dothidea",
@@ -23483,34 +23463,34 @@
 "botrytis aclada": "botrytis allii",
 "botrytis fuckeliana": "botrytis cinerea",
 "botrytis viticola": "plasmopara viticola",
-"bpmv": "(tobamovirus) bell pepper mottle virus",
-"brrsv": "(soymovirus) blueberry red ringspot virus",
-"brumv": "(potyvirus) brugmansia mosaic virus",
-"bsmv": "(hordeivirus) barley stripe mosaic virus",
+"bpmv": "bell pepper mottle virus",
+"brrsv": "blueberry red ringspot virus",
+"brumv": "brugmansia mosaic virus",
+"bsmv": "barley stripe mosaic virus",
 "bullaria tumidipes": "puccinia tumidipes",
 "burkholderia solanacearum": "ralstonia solanacearum",
-"butmv": "(carlavirus) butterbur mosaic virus",
-"bvg": "(polerovirus) barley virus g",
-"bwyv": "(polerovirus) beet western yellows virus",
-"bydv": "(luteovirus) barley yellow dwarf virus",
-"bydv-pas": "(luteovirus) barley yellow dwarf virus pas",
-"bydv-pav": "(luteovirus) barley yellow dwarf virus pav",
-"bymv": "(potyvirus) bean yellow mosaic virus",
-"bysmv": "(cytorhabdovirus) barley",
-"cabyv": "(polerovirus) cucurbit aphid borne yellows virus",
+"butmv": "butterbur mosaic virus",
+"bvg": "barley virus g",
+"bwyv": "beet western yellows virus",
+"bydv": "barley yellow dwarf virus",
+"bydv-pas": "barley yellow dwarf virus pas",
+"bydv-pav": "barley yellow dwarf virus pav",
+"bymv": "bean yellow mosaic virus",
+"bysmv": "barley",
+"cabyv": "cucurbit aphid borne yellows virus",
 "caeoma minuta": "synchytrium minutum",
-"calmv": "(potyvirus) callistephus mottle virus",
+"calmv": "callistephus mottle virus",
 "calonectria crotalariae": "calonectria ilicicola",
 "calonectria cylindrospora": "cylindrocladium scoparium",
-"camv": "(caulimovirus) cauliflower mosaic virus",
-"carmv": "(alphacarmovirus) carnation mottle virus",
+"camv": "cauliflower mosaic virus",
+"carmv": "carnation mottle virus",
 "catenulocercospora fusimaculans": "cercospora fusimaculans",
 "caumadothis dothidea": "botryosphaeria dothidea",
-"cblvd": "(미분류) citrus bent leaf viroid",
-"cbvd": "(coleviroid) coleus blumei viroid",
-"ccmvd": "(pelamoviroid) chrysanthemum chlorotic mottle viroid",
+"cblvd": "citrus bent leaf viroid",
+"cbvd": "coleus blumei viroid",
+"ccmvd": "chrysanthemum chlorotic mottle viroid",
 "ccyv": "crinivirus cucurbit chlorotic yellows virus",
-"cdv": "(potyvirus) colombian datura virus",
+"cdv": "colombian datura virus",
 "cephalosporium proliferatum": "fusarium proliferatum",
 "cephalothecium roseum": "trichothecium roseum",
 "cephalotrichum gorgonifer": "trichurus spiralis",
@@ -23550,19 +23530,19 @@
 "cercosporina setariae": "cercospora setariae",
 "cercosporina sojina": "cercospora sojina",
 "cerrena zonata": "coriolus consors",
-"cgmmv": "(tobamovirus) cucumber green mottle mosaic virus",
-"cgrmv": "(robigovirus) cherry green ring mottle virus",
+"cgmmv": "cucumber green mottle mosaic virus",
+"cgrmv": "cherry green ring mottle virus",
 "charrinia diplodiella": "coniella diplodiella",
-"chrysanthemum mild": "(cucumovirus) tomato aspermy virus",
+"chrysanthemum mild": "tomato aspermy virus",
 "chrysomyxa expansa": "chrysomyxa succinea",
 "chrysomyxa ledi": "chrysomyxa rhododendri",
 "chuppomyces handelii": "cercospora rhododendri",
-"chynmv": "(macluravirus) chinese yam necrotic mosaic virus",
+"chynmv": "chinese yam necrotic mosaic virus",
 "cicinobolus quercinus": "nothophoma quercina",
-"cimv": "(satsumavirus) citrus mosaic virus",
-"cirv": "(tombusvirus) carnation italian ringspot virus",
-"citrus tatter": "(capillovirus) citrus tatter leaf virus",
-"civa": "(fabavirus) cirsium virus a",
+"cimv": "citrus mosaic virus",
+"cirv": "carnation italian ringspot virus",
+"citrus tatter": "citrus tatter leaf virus",
+"civa": "cirsium virus a",
 "cladosporium alliicola": "cladosporium victorialis",
 "cladosporium fulvum": "fulvia fulva",
 "cladosporium paeoniae": "graphiopsis chlorocephala",
@@ -23572,16 +23552,16 @@
 "clasterosporium mori": "sirosporium mori",
 "clasterosporium persicum": "miuraea persicae",
 "clavibacter michiganense": "clavibacter michiganensis subsp. sepedonicus",
-"clbv": "(citrivirus) citrus leaf blotch virus",
-"clbv2": "(citrivirus) citrus leaf blotch virus 2",
-"clrdv": "(polerovirus) cotton leafroll dwarf virus",
-"clv": "(carlavirus) carnation latent virus",
-"clyvv": "(enamovirus) clover yellow vein virus",
-"cmmov": "(tobamovirus) cactus mild mottle virus",
-"cmv": "(cucumovirus) cucumber mosaic virus",
-"cmv-wva": "(cucumovirus) cucumber mosaic virus",
-"cnrmv": "(robigovirus) cherry necrotic rusty mottle virus",
-"cnsv": "(nepovirus) cycas necrotic stunt virus",
+"clbv": "citrus leaf blotch virus",
+"clbv2": "citrus leaf blotch virus 2",
+"clrdv": "cotton leafroll dwarf virus",
+"clv": "carnation latent virus",
+"clyvv": "clover yellow vein virus",
+"cmmov": "cactus mild mottle virus",
+"cmv": "cucumber mosaic virus",
+"cmv-wva": "cucumber mosaic virus",
+"cnrmv": "cherry necrotic rusty mottle virus",
+"cnsv": "cycas necrotic stunt virus",
 "coccinonectria pachysandricola": "pseudonectria pachysandricola",
 "cochliobolus miyabeanus": "bipolaris oryzae",
 "cochliobolus sativus": "bipolaris sorokiniana",
@@ -23603,42 +23583,42 @@
 "corynespora melonis": "corynespora cassiicola",
 "corynespora sesamum": "corynespora cassiicola",
 "coryneum castaneae": "pseudovalsa modonia",
-"cpmv": "(comovirus) cowpea mosaic virus",
+"cpmv": "cowpea mosaic virus",
 "cronartium kamtschaticum": "cronartium ribicola",
-"csnv": "(orthotospovirus) chrysanthemum",
-"csvd": "(pospiviroid) chrysanthemum stunt viroid",
-"ctlv": "(capillovirus) citrus tatter leaf virus",
-"ctv": "(closterovirus) citrus tristeza virus",
+"csnv": "chrysanthemum",
+"csvd": "chrysanthemum stunt viroid",
+"ctlv": "citrus tatter leaf virus",
+"ctv": "citrus tristeza virus",
 "curvularia cactivora": "bipolaris cactivora",
 "curvularia coicis": "bipolaris coicis",
-"cva": "(capillovirus) cherry virus a",
-"cvb": "(carlavirus) chrysanthemum virus b",
-"cvd-iii": "(미분류) citrus viroid iii",
-"cvd-iv": "(미분류) citrus viroid iv",
-"cvd-os": "(미분류) citrus viroid os",
-"cvev": "(enamovirus) citrus vein enation virus",
-"cvf": "(fabavirus) cherry virus f",
-"cvmv": "(potyvirus) carnation vein mottle virus",
-"cvx": "(potexvirus) cactus virus x",
-"cycmv": "(sobemovirus) cymbidium chlorotic mosaic virus",
-"cydv": "(polerovirus) cereal yellow dwarf virus",
+"cva": "cherry virus a",
+"cvb": "chrysanthemum virus b",
+"cvd-iii": "citrus viroid iii",
+"cvd-iv": "citrus viroid iv",
+"cvd-os": "citrus viroid os",
+"cvev": "citrus vein enation virus",
+"cvf": "cherry virus f",
+"cvmv": "carnation vein mottle virus",
+"cvx": "cactus virus x",
+"cycmv": "cymbidium chlorotic mosaic virus",
+"cydv": "cereal yellow dwarf virus",
 "cylindrocarpon destructans": "ilyonectria destructans",
 "cylindrosporium pomi": "mycosphaerella pomi",
 "cylindrosporium setariae": "ephelis japonica",
 "cylindrosporium spiraeicola": "phloeospora spiraeicola",
-"cymbidium mild": "(cucumovirus) cucumber mosaic virus",
-"cymmomv": "(미분류) cymbidium mottle mosaic virus",
-"cymmv": "(potexvirus) cymbidium mosaic virus",
-"cymrsv": "(tombusvirus) cymbidium ringspot virus",
+"cymbidium mild": "cucumber mosaic virus",
+"cymmomv": "cymbidium mottle mosaic virus",
+"cymmv": "cymbidium mosaic virus",
+"cymrsv": "cymbidium ringspot virus",
 "cytospora abietis": "valsa abietis",
 "cytospora leucostoma": "leucostoma persoonii",
 "cytospora mali": "valsa mali",
 "cytospora pinastri": "valsa abietis",
 "cytospora populina": "valsa ambiens",
 "daedalea dickinsii": "trametes dickinsii",
-"dapmov": "(potyvirus) daphne mottle virus",
+"dapmov": "daphne mottle virus",
 "dematophora necatrix": "rosellinia necatrix",
-"dendrobium mosaic": "(potyvirus) bean common mosaic virus",
+"dendrobium mosaic": "bean common mosaic virus",
 "dendrophoma obscurans": "phomopsis obscurans",
 "dendrostoma castaneum": "cryptodiaporthe castanea",
 "diapleella coniothyrium": "coniothyrium fuckelii",
@@ -23659,9 +23639,9 @@
 "drechslera siccans": "helminthosporium siccans",
 "drepanopeziza brunnea": "marssonina brunnea",
 "drepanopeziza ribis": "gloeosporium ribis",
-"dsmv": "(potyvirus) dasheen mosaic virus",
-"dvs": "(carlavirus) daphne virus s",
-"dvy": "(potyvirus) daphne virus y",
+"dsmv": "dasheen mosaic virus",
+"dvs": "daphne virus s",
+"dvy": "daphne virus y",
 "eballistra oryzae": "entyloma oryzae",
 "elsinoë caricae": "sphaceloma caricae",
 "elsinoë euonymi": "fusicladium euonymi",
@@ -23696,15 +23676,15 @@
 "erysiphe trifolii": "erysiphe trifoliorum",
 "erysiphe valerianae": "golovinomyces valerianae",
 "erysiphe xanthii": "podosphaera xanthii",
-"eulcv": "(begomovirus) euphorbia leaf curl virus",
-"evcv": "(미분류) euonymus vein clear virus",
+"eulcv": "euphorbia leaf curl virus",
+"evcv": "euonymus vein clear virus",
 "exoascus japonicus": "taphrina japonica",
-"feev2": "(alphaendornavirus) fagopyrum",
+"feev2": "fagopyrum",
 "fomes igniarius": "phellinus igniarius",
 "fomitopsis betulina": "polyporus betulinus",
 "fomitopsis cytisina": "pycnoporus coccineus",
-"fremv": "(potyvirus) freesia mosaic virus",
-"fresv": "(ophiovirus) freesia sneak virus",
+"fremv": "freesia mosaic virus",
+"fresv": "freesia sneak virus",
 "fusarium bostrycoides": "neocosmospora bostrycoides",
 "fusarium incarnatum": "fusarium semitectum",
 "fusicladium carpophilum": "cladosporium carpophilum",
@@ -23713,19 +23693,19 @@
 "fusoidiella depressa": "passalora depressa",
 "fusoma parasitica": "fusarium oxysporum",
 "ganoderma lipsiense": "ganoderma applanatum",
-"garclv": "(carlavirus) garlic common latent virus",
-"garlv": "(carlavirus) garlic latent virus",
-"garmbmv": "(allexivirus) garlic mite borne mosaic virus",
-"garmv": "(potyvirus) garlic mosaic virus",
-"garva": "(acarallexivirus) garlic virus a",
-"garvb": "(acarallexivirus) garlic virus b",
-"garvc": "(acarallexivirus) garlic virus c",
-"garvd": "(acarallexivirus) garlic virus d",
-"garve": "(acarallexivirus) garlic virus e",
-"garvx": "(acarallexivirus) garlic virus x",
-"gfabv": "(fabavirus) grapevine",
-"gfkv": "(maculavirus) grapevine fleck virus",
-"ggva": "(maldovirus) grapevine",
+"garclv": "garlic common latent virus",
+"garlv": "garlic latent virus",
+"garmbmv": "garlic mite borne mosaic virus",
+"garmv": "garlic mosaic virus",
+"garva": "garlic virus a",
+"garvb": "garlic virus b",
+"garvc": "garlic virus c",
+"garvd": "garlic virus d",
+"garve": "garlic virus e",
+"garvx": "garlic virus x",
+"gfabv": "grapevine",
+"gfkv": "grapevine fleck virus",
+"ggva": "grapevine",
 "gibberella baccata": "fusarium lateritium",
 "gibberella fujikuroi": "fusarium fujikuroi",
 "gibberella moniliformis": "fusarium verticillioides",
@@ -23749,31 +23729,31 @@
 "glomerella gossypii": "colletotrichum gossypii",
 "glomerella mume": "colletotrichum mume",
 "glomerella musarum": "colletotrichum musae",
-"glrav": "(ampelovirus) grapevine leafroll virus",
-"glrav-1": "(ampelovirus) grapevine leafroll associated virus 1",
-"glrav-3": "(ampelovirus) grapevine leafroll associated virus 3",
+"glrav": "grapevine leafroll virus",
+"glrav-1": "grapevine leafroll associated virus 1",
+"glrav-3": "grapevine leafroll associated virus 3",
 "gnomonia oharana": "stegophora oharana",
 "gnomonia veneta": "apiognomonia veneta",
 "golovinomyces tabaci": "golovinomyces rubiae",
-"gpgv": "(trichovirus) grapevine pinot gris virus",
+"gpgv": "grapevine pinot gris virus",
 "graminopassalora graminis": "scolicotrichum graminis",
-"grapevine leafroll": "(ampelovirus) grapevine leafroll virus",
-"grbv": "(grablovirus) grapevine red blotch associated virus",
-"grspav": "(foveavirus) grapevine rupestris stem pitting associated virus",
-"grvfv": "(marafivirus) grapevine rupestris vein feathering virus",
-"gsyv1": "(marafivirus) grapevine syrah virus 1",
+"grapevine leafroll": "grapevine leafroll virus",
+"grbv": "grapevine red blotch associated virus",
+"grspav": "grapevine rupestris stem pitting associated virus",
+"grvfv": "grapevine rupestris vein feathering virus",
+"gsyv1": "grapevine syrah virus 1",
 "guignardia baccae": "botryosphaeria dothidea",
 "guignardia citricarpa": "phyllosticta citricarpa",
 "guignardia robiniae": "colletotrichum gloeosporioides",
-"gvb": "(vitivirus) grapevine virus b",
-"gve": "(vitivirus) grapevine virus e",
-"gymav": "(미분류) garlic yellow mosaic associated virus",
+"gvb": "grapevine virus b",
+"gve": "grapevine virus e",
+"gymav": "garlic yellow mosaic associated virus",
 "gymnosporangium haraeanum": "gymnosporangium asiaticum",
-"gysvd-1": "(apscaviroid) grapevine yellow speckle viroid 1",
+"gysvd-1": "grapevine yellow speckle viroid 1",
 "haematonectria haematococca": "nectria haematococca",
-"hamv": "(potyvirus) habenaria mosaic virus",
-"hdcmv": "(carlavirus) hydrangea chlorotic mottle virus",
-"hdrsv": "(potexvirus) hydrangea ringspot virus",
+"hamv": "habenaria mosaic virus",
+"hdcmv": "hydrangea chlorotic mottle virus",
+"hdrsv": "hydrangea ringspot virus",
 "helicobasidium tanakae": "septobasidium tanakae",
 "helminthosporium coicis": "bipolaris coicis",
 "helminthosporium dactylidis": "drechslera dactylidis",
@@ -23784,33 +23764,33 @@
 "helminthosporium turcicum": "exserohilum turcicum",
 "heterophoma poolensis": "phyllosticta antirrhini",
 "heterosphaeria sublineolata": "pseudocercosporella sublineolata",
-"hlvd": "(cocadviroid) hop latent viroid",
-"hnsv": "(tobamovirus) hoya necrotic spot virus",
-"hplrv": "(미분류) hop leafroll virus",
-"hpmv": "(carlavirus) hop mosaic virus",
-"hsvd": "(hostuviroid) hop stunt viroid",
-"hvev": "(alphaendornavirus) hordeum",
-"hvx": "(potexvirus) hosta virus x",
+"hlvd": "hop latent viroid",
+"hnsv": "hoya necrotic spot virus",
+"hplrv": "hop leafroll virus",
+"hpmv": "hop mosaic virus",
+"hsvd": "hop stunt viroid",
+"hvev": "hordeum",
+"hvx": "hosta virus x",
 "hymenula cerealis": "cephalosporium gramineum",
 "hypochnus centrifugus": "athelia rolfsii",
 "hypocrea nigricans": "trichoderma lixii",
 "hypomyces perniciosus": "mycogone perniciosa",
 "hypomyces rosellus": "cladobotryum dendroides",
-"hyvv": "(begomovirus) honeysuckle yellow vein virus",
-"ifbv": "(potyvirus) impatiens flower break virus",
+"hyvv": "honeysuckle yellow vein virus",
+"ifbv": "impatiens flower break virus",
 "inonotus vallatus": "onnia orientalis",
-"insv": "(orthotospovirus) impatiens",
+"insv": "impatiens",
 "involutiscutellula rubra": "tubakia rubra",
-"ismv": "(potyvirus) iris severe mosaic virus",
+"ismv": "iris severe mosaic virus",
 "juglanconis oblonga": "melanconis juglandis",
-"jymav": "(emaravirus) jujube yellow mottle associated virus",
-"jymv": "(potyvirus) japanese yam mosaic virus",
-"kgmmv": "(tobamovirus) kyuri green mottle mosaic virus",
-"kjmv": "(potyvirus) keunjorong mosaic virus",
-"klv": "(carlavirus) kalanchoe latent virus",
-"komv": "(potyvirus) konjac mosaic virus",
-"lchv1": "(velarivirus) little cherry virus 1",
-"lchv2": "(ampelovirus) little cherry virus 2",
+"jymav": "jujube yellow mottle associated virus",
+"jymv": "japanese yam mosaic virus",
+"kgmmv": "kyuri green mottle mosaic virus",
+"kjmv": "keunjorong mosaic virus",
+"klv": "kalanchoe latent virus",
+"komv": "konjac mosaic virus",
+"lchv1": "little cherry virus 1",
+"lchv2": "little cherry virus 2",
 "lecanicillium fungicola": "verticillium fungicola",
 "leptopuccinia xanthii": "puccinia xanthii",
 "leptosphaeria nashi": "phaeospora nashi",
@@ -23818,10 +23798,10 @@
 "leptothyrium pomi": "schizothyrium pomi",
 "limacinia spinigera": "triposporiopsis spinigera",
 "lirula nervisequa": "lophodermium nervisequium",
-"lmov": "(potyvirus) lily mottle virus",
-"lmv": "(potyvirus) lettuce mosaic virus",
-"lsv": "(carlavirus) lily symptomless virus",
-"lysv": "(potyvirus) leek yellow stripe virus",
+"lmov": "lily mottle virus",
+"lmv": "lettuce mosaic virus",
+"lsv": "lily symptomless virus",
+"lysv": "leek yellow stripe virus",
 "macrophoma kuwatsukai": "botryosphaeria dothidea",
 "macrophoma thujana": "phoma thujana",
 "macrophomina phaseoli": "macrophomina phaseolina",
@@ -23833,9 +23813,9 @@
 "marssonina fragariae": "diplocarpon earlianum",
 "marssonina rosae": "diplocarpon rosae",
 "marssonina sennenii": "marssonina sennenis",
-"maymv": "(polerovirus) maize yellow mosaic virus",
-"mdmv": "(potyvirus) maize dwarf mosaic virus",
-"mdova": "(velarivirus) malus domestica virus a",
+"maymv": "maize yellow mosaic virus",
+"mdmv": "maize dwarf mosaic virus",
+"mdova": "malus domestica virus a",
 "melampsora balsamifera": "melampsora larici",
 "melanconis modonia": "pseudovalsa modonia",
 "melasmia rhododendri": "rhytisma shiraianum",
@@ -23879,13 +23859,13 @@
 "microsphaera viciae": "erysiphe viciae",
 "microsphaera yamadai": "erysiphe juglandis",
 "milesina carpatica": "milesina carpatorum",
-"mnsv": "(gammacarmovirus) melon necrotic spot virus",
+"mnsv": "melon necrotic spot virus",
 "monochaetia unicornis": "seiridium unicorne",
 "monostichella salicis": "gloeosporium salicis",
 "monotospora oryzae": "nigrospora oryzae",
-"muva": "(capillovirus) mume virus a",
-"mvcv": "(potyvirus) malva vein clearing virus",
-"mvdv": "(nanovirus) milk vetch dwarf virus",
+"muva": "mume virus a",
+"mvcv": "malva vein clearing virus",
+"mvdv": "milk vetch dwarf virus",
 "mycosphaerella berkeleyi": "passalora personata",
 "mycosphaerella caricae": "stagonosporopsis caricae",
 "mycosphaerella chrysanthemi": "didymella chrysanthemi",
@@ -23898,7 +23878,7 @@
 "mycosphaerella zingiberis": "mycosphaerella zingiberi",
 "naemaspora rhois": "myxosporium rhois",
 "nalanthamala vermoesenii": "gliocladium vermoesenii",
-"ncmv": "(cytorhabdovirus) northern cereal mosaic virus",
+"ncmv": "northern cereal mosaic virus",
 "nematospora coryli": "eremothecium coryli",
 "neocercopora carotae": "cercospora carotae",
 "neocosmospora falciformis": "fusarium falciforme",
@@ -23912,12 +23892,12 @@
 "neopseudocercosporella capsellae": "cercospora albomaculans",
 "neopyricularia commelinicola": "pyricularia commelinicola",
 "neovossia horrida": "tilletia barclayana",
-"nmv": "(potexvirus) narcissus mosaic virus",
+"nmv": "narcissus mosaic virus",
 "nothopassalora personata": "passalora personata",
 "nozemia nicotianae": "phytophthora nicotianae",
-"nspav": "(luteovirus) nectarine stem pitting associated virus",
-"nysv": "(potyvirus) narcissus yellow stripe virus",
-"ofv": "(dichorhavirus) orchid fleck virus",
+"nspav": "nectarine stem pitting associated virus",
+"nysv": "narcissus yellow stripe virus",
+"ofv": "orchid fleck virus",
 "oidiopsis haplophylli": "leveillula rutae",
 "oidiopsis taurica": "leveillula taurica",
 "oidium euonymi": "erysiphe euonymi",
@@ -23926,20 +23906,20 @@
 "oidium nyctaginacearum": "pseudoidium nyctaginacearum",
 "oidium oxalidis": "erysiphe russellii",
 "oidium sesami": "erysiphe pedaliacearum",
-"ommv": "(alphanecrovirus) olive mild mosaic virus",
-"omsv": "(미분류) oyster mushroom spherical virus",
+"ommv": "olive mild mosaic virus",
+"omsv": "oyster mushroom spherical virus",
 "oospora citri": "geotrichum candidum var. citri",
 "ophiobolus graminis": "gaeumannomyces graminis var. graminis",
 "ophiobolus heterostrophus": "cochliobolus heterostrophus",
 "ophiognomonia leptostyla": "gnomonia leptostyla",
 "ophiognomonia setacea": "gnomonia setacea",
 "ophiostoma minus": "ceratocystis minor",
-"ormv": "(potyvirus) ornithogalum mosaic virus",
-"orsv": "(tobamovirus) odontoglossum ringspot virus",
-"oydv": "(potyvirus) onion yellow dwarf virus",
-"palcugdv": "(begomovirus) papaya leaf curl guandong virus",
-"palcuv": "(begomovirus) papaya leaf curl virus",
-"pamv": "(tombusvirus) petunia asteroid mosaic virus",
+"ormv": "ornithogalum mosaic virus",
+"orsv": "odontoglossum ringspot virus",
+"oydv": "onion yellow dwarf virus",
+"palcugdv": "papaya leaf curl guandong virus",
+"palcuv": "papaya leaf curl virus",
+"pamv": "petunia asteroid mosaic virus",
 "paraconiothyrium fuckelii": "coniothyrium fuckelii",
 "paramyrothecium roridum": "myrothecium roridum",
 "paraphomopsis obscurans": "phomopsis obscurans",
@@ -23950,19 +23930,19 @@
 "passalora robiniae": "phaeoisariopsis robiniae",
 "passalora sequoiae": "cercospora sequoiae",
 "passalora valerianicola": "phaeoramularia valerianicola",
-"pbnspav": "(ampelovirus) plum bark necrosis stem pitting associated virus",
-"pdmv": "(polerovirus) panicum distortion mosaic virus",
+"pbnspav": "plum bark necrosis stem pitting associated virus",
+"pdmv": "panicum distortion mosaic virus",
 "pectobacterium chrysanthemi": "dickeya chrysanthemi",
-"pecv": "(미분류) persimmon cryptic virus",
+"pecv": "persimmon cryptic virus",
 "pellicularia filamentosa": "rhizoctonia solani",
 "pellicularia rolfsii": "athelia rolfsii",
 "pellicularia solani": "rhizoctonia solani",
-"pemov": "(potyvirus) peanut mottle virus",
+"pemov": "peanut mottle virus",
 "penicillium verrucosum": "penicillium cyclopium",
-"pepmov": "(potyvirus) pepper mottle virus",
-"pepmv": "(potexvirus) pepino mosaic virus",
+"pepmov": "pepper mottle virus",
+"pepmv": "pepino mosaic virus",
 "peridiopsora mori": "aecidium mori",
-"permv": "(emaravirus) perilla mosaic virus",
+"permv": "perilla mosaic virus",
 "peronospora brassicae": "hyaloperonospora brassicae",
 "peronospora chrysanthemi": "paraperonospora chrysanthemi",
 "peronospora cubensis": "pseudoperonospora cubensis",
@@ -23979,8 +23959,8 @@
 "pestalotia menezesiana": "pestalotiopsis menezesiana",
 "pestalotia sydowiana": "pestalotia macrotricha",
 "pestalotia theae": "pestalotiopsis theae",
-"pesv": "(미분류) pleurotus eryngii spherical virus",
-"peva": "(cytorhabdovirus) persimmon virus a",
+"pesv": "pleurotus eryngii spherical virus",
+"peva": "persimmon virus a",
 "peyronellaea pinodes": "mycosphaerella pinodes",
 "peziza sclerotiorum": "sclerotinia sclerotiorum",
 "phaeoisariopsis vitis": "pseudocercospora vitis",
@@ -24026,35 +24006,35 @@
 "phytophthora castaneae": "phytophthora katsurae",
 "phytophthora parasitica": "phytophthora nicotianae",
 "pilidium lythri": "hainesia lythri",
-"pivx": "(potexvirus) pitaya virus x",
-"plamv": "(potexvirus) plantago asiatica mosaic virus",
+"pivx": "pitaya virus x",
+"plamv": "plantago asiatica mosaic virus",
 "plenodomus biglobosus": "leptosphaeria biglobosa",
 "plenodomus lingam": "leptosphaeria maculans",
 "plenodomus wasabiae": "phoma wasabiae",
 "pleosphaerulina sojicola": "phyllosticta sojicola",
 "pleospora herbarum": "stemphylium vesicarium",
 "pleospora mali": "hendersonia mali",
-"plmvd": "(pelamoviroid) peach latent mosaic viroid",
-"plpav": "(fabavirus) peach leaf pitting associated virus",
-"plrv": "(polerovirus) potato leafroll virus",
+"plmvd": "peach latent mosaic viroid",
+"plpav": "peach leaf pitting associated virus",
+"plrv": "potato leafroll virus",
 "plurivorosphaerella nawae": "mycosphaerella nawae",
-"plv": "(carlavirus) passiflora latent virus",
-"pmmov": "(tobamovirus) pepper mild mottle virus",
-"pmtv": "(pomovirus) potato mop top virus",
-"pnmv": "(미분류) poinsettia mosaic virus",
-"pnrsv": "(ilarvirus) prunus necrotic ringspot virus",
+"plv": "passiflora latent virus",
+"pmmov": "pepper mild mottle virus",
+"pmtv": "potato mop top virus",
+"pnmv": "poinsettia mosaic virus",
+"pnrsv": "prunus necrotic ringspot virus",
 "polyporus balsameus": "oligoporus balsameus",
 "polyporus orientalis": "onnia orientalis",
 "polyporus sulphureus": "laetiporus sulphureus",
 "polystigma rubrum": "polystigma rubrum subsp. rubrum",
-"popmv": "(carlavirus) poplar mosaic virus",
+"popmv": "poplar mosaic virus",
 "postia balsamea": "oligoporus balsameus",
-"pov1": "(betapartitivirus) pleurotus ostreatus virus 1",
-"ppcv": "(deltapartitivirus) pyrus pyrifolia cryptic virus",
-"ppv": "(potyvirus) plum pox virus",
+"pov1": "pleurotus ostreatus virus 1",
+"ppcv": "pyrus pyrifolia cryptic virus",
+"ppv": "plum pox virus",
 "prathoda longissima": "alternaria longissima",
 "proxipyricularia zingiberis": "pyricularia zingiberi",
-"prsv": "(potyvirus) papaya ringspot virus",
+"prsv": "papaya ringspot virus",
 "pruniphilomyces circumscissus": "cercospora circumscissa",
 "pseudocercospora castaneae": "cercospora castaneae",
 "pseudocercospora cladrastidis": "cercospora cladrastidis",
@@ -24080,10 +24060,10 @@
 "pseudopyrenochaeta lycopersici": "pyrenochaeta lycopersici",
 "pseudoseptoria donacis": "selenophoma donacis",
 "pseudosplanchnonema phorcioides": "massaria phorcioides",
-"psmv": "(potyvirus) pepper severe mosaic virus",
-"pstv": "(potyvirus) peanut stripe virus",
-"pstvd": "(pospiviroid) potato spindle tuber viroid",
-"psv": "(cucumovirus) peanut stunt virus",
+"psmv": "pepper severe mosaic virus",
+"pstv": "peanut stripe virus",
+"pstvd": "potato spindle tuber viroid",
+"psv": "peanut stunt virus",
 "puccinia absinthii": "puccinia tanaceti var. tanaceti",
 "puccinia agrostidis": "puccinia recondita",
 "puccinia anomala": "puccinia hordei",
@@ -24108,14 +24088,14 @@
 "puccinia sonchi": "miyagia pseudosphaeria",
 "puccinia tranzschelii": "puccinia glomerata",
 "pucciniastrum brachybotrydis": "thekopsora brachybotrydis",
-"pva": "(potyvirus) potato virus a",
-"pvcv": "(polerovirus) pepper vein chlorosis virus",
-"pvm": "(carlavirus) potato virus m",
-"pvmv": "(potyvirus) pepper veinal mottle virus",
-"pvs": "(carlavirus) potato virus s",
-"pvt": "(tepovirus) potato virus t",
-"pvx": "(potexvirus) potato virus x",
-"pvy": "(potyvirus) potato virus y",
+"pva": "potato virus a",
+"pvcv": "pepper vein chlorosis virus",
+"pvm": "potato virus m",
+"pvmv": "pepper veinal mottle virus",
+"pvs": "potato virus s",
+"pvt": "potato virus t",
+"pvx": "potato virus x",
+"pvy": "potato virus y",
 "pyrenophora grahamii": "drechslera phlei",
 "pyrenophora graminea": "pyrenophora teres",
 "pyricularia setariae": "pyricularia oryzae",
@@ -24135,16 +24115,16 @@
 "ramularia rhabdospora": "ramularia plantaginis",
 "ramularia variegata": "ramularia major",
 "ramulariopsis gossypii": "septocylindrium areola",
-"ramv": "(comovirus) radish mosaic virus",
-"ravcv": "(potyvirus) radish vein clearing virus",
+"ramv": "radish mosaic virus",
+"ravcv": "radish vein clearing virus",
 "ravenelia japonica": "haploravenelia japonica",
-"rbsdv": "(fijivirus) rice black streaked dwarf virus",
-"rcnav": "(tobamovirus) rattail cactus necrosis associated virus",
-"rdv": "(phytoreovirus) rice dwarf virus",
+"rbsdv": "rice black streaked dwarf virus",
+"rcnav": "rattail cactus necrosis associated virus",
+"rdv": "rice dwarf virus",
 "remotididymella capsici": "ascochyta capsici",
 "remotididymella destructiva": "phoma destructiva",
-"remv": "(tobamovirus) rehmannia mosaic virus",
-"rev1": "(closterovirus) rehmannia virus 1",
+"remv": "rehmannia mosaic virus",
+"rev1": "rehmannia virus 1",
 "rhabdospora clinopodii": "septoria clinopodii",
 "rheosporangium aphanidermatum": "pythium aphanidermatum",
 "rhizobium larrymoorei": "agrobacterium larrymoorei",
@@ -24156,10 +24136,10 @@
 "rhizopus nigricans": "rhizopus stolonifer",
 "rhynchobrunnera orthospora": "rhynchosporium orthosporum",
 "rhynchosporium oryzae": "microdochium oryzae",
-"rmv": "(tobamovirus) ribgrass mosaic virus",
+"rmv": "ribgrass mosaic virus",
 "rostrupia dioscoreae": "puccinia dioscoreae",
-"rsv": "(tenuivirus) rice stripe virus",
-"sbwmv": "(furovirus) soil borne wheat mosaic virus",
+"rsv": "rice stripe virus",
+"sbwmv": "soil borne wheat mosaic virus",
 "schizothyrium jamaicense": "zygophiala jamaicensis",
 "sclerotinia fructicola": "monilinia fructicola",
 "sclerotinia fructigena": "monilinia fructigena",
@@ -24172,9 +24152,9 @@
 "sclerotium hydrophilum": "ceratorhiza hydrophila",
 "sclerotium oryzae": "ceratorhiza oryzae",
 "sclerotium rolfsii": "athelia rolfsii",
-"scylv": "(polerovirus) sugarcane yellow leaf virus",
+"scylv": "sugarcane yellow leaf virus",
 "scytalidium cuboideum": "arthrographis cuboidea",
-"sdv": "(satsumavirus) satsuma dwarf virus",
+"sdv": "satsuma dwarf virus",
 "selenosporium equiseti": "fusarium equiseti",
 "septobasidium pedicellatum": "septobasidium bogoriense",
 "septoria acicola": "scirrhia acicola",
@@ -24192,20 +24172,20 @@
 "setophoma sacchari": "pyrenochaeta setariae",
 "setophoma terrestris": "pyrenochaeta terrestris",
 "setosphaeria turcica": "exserohilum turcicum",
-"seydv": "(polerovirus) setaria yellow dwarf virus",
-"shvx": "(allexivirus) shallot virus x",
-"slv": "(carlavirus) shallot latent virus",
-"smov": "(sadwavirus) strawberry mottle virus",
-"smv": "(potyvirus) soybean mosaic virus",
-"smyev": "(potexvirus) strawberry mild yellow edge virus",
+"seydv": "setaria yellow dwarf virus",
+"shvx": "shallot virus x",
+"slv": "shallot latent virus",
+"smov": "strawberry mottle virus",
+"smv": "soybean mosaic virus",
+"smyev": "strawberry mild yellow edge virus",
 "solenodonta coronata": "puccinia coronata",
 "sorosporium reilianum": "sphacelotheca reiliana",
-"soybean stunt": "(cucumovirus) cucumber mosaic virus",
-"spav": "(crinivirus) strawberry pallidosis associated virus",
-"spcsv": "(crinivirus) sweet potato chlorotic stunt virus",
-"spfmv": "(potyvirus) sweet potato feathery mottle virus",
-"spgv": "(potyvirus) sweet potato virus g",
-"spgvav": "(begomovirus) sweet potato golden vein associated virus",
+"soybean stunt": "cucumber mosaic virus",
+"spav": "strawberry pallidosis associated virus",
+"spcsv": "sweet potato chlorotic stunt virus",
+"spfmv": "sweet potato feathery mottle virus",
+"spgv": "sweet potato virus g",
+"spgvav": "sweet potato golden vein associated virus",
 "sphaceloma ampelinum": "elsinoë ampelina",
 "sphaceloma fawcettii": "elsinoë fawcettii",
 "sphaeria dothidea": "botryosphaeria dothidea",
@@ -24228,41 +24208,42 @@
 "sphaerulina juglandis": "pseudocercosporella juglandis",
 "sphaerulina oryzina": "cercospora oryzae",
 "spilocaea pomi": "venturia inaequalis",
-"splcv": "(begomovirus) sweet potato leaf curl virus",
-"spmmv": "(ipomovirus) sweet potato mild mottle virus",
+"splcv": "sweet potato leaf curl virus",
+"spmmv": "sweet potato mild mottle virus",
 "sporidesmium folliculatum": "helminthosporium folliculatum",
 "sporisorium cruentum": "sphacelotheca cruenta",
 "sporisorium sorghi": "sphacelotheca sorghi",
-"spsmv-1": "(mastrevirus) sweet",
-"spv1": "(polerovirus) strawberry",
-"spv2": "(potyvirus) sweet potato virus 2",
-"spvc": "(potyvirus) sweet potato virus c",
-"spve": "(potyvirus) sweet potato virus e",
-"spvf": "(potyvirus) sweet potato virus f",
-"sqmv": "(comovirus) squash mosaic virus",
+"spsmv-1": "sweet",
+"spv1": "strawberry",
+"spv2": "sweet potato virus 2",
+"spvc": "sweet potato virus c",
+"spve": "sweet potato virus e",
+"spvf": "sweet potato virus f",
+"sqmv": "squash mosaic virus",
 "stagonosporopsis cucurbitacearum": "phoma cucurbitacearum",
 "stereostratum corticioides": "puccinia corticioides",
 "stereum purpureum": "chondrostereum purpureum",
 "stilbospora uredo": "septoria ulmi",
-"stmv": "(미분류) satellite tobacco mosaic virus",
-"stv": "(amalgavirus) southern tomato virus",
-"svbv": "(caulimovirus) strawberry vein bending virus",
-"svy": "(potyvirus) snowdrop virus y",
-"swplv": "(potyvirus) sweet potato latent virus",
-"sycmv": "(sobemovirus) soybean yellow common mosaic virus",
-"symmv": "(gammacarmovirus) soybean yellow mottle mosaic virus",
-"tav": "(cucumovirus) tomato aspermy virus",
-"tbsv": "(tombusvirus) tomato bushy stunt virus",
+"stmv": "satellite tobacco mosaic virus",
+"stv": "southern tomato virus",
+"svbv": "strawberry vein bending virus",
+"svy": "snowdrop virus y",
+"swplv": "sweet potato latent virus",
+"sycmv": "soybean yellow common mosaic virus",
+"symmv": "soybean yellow mottle mosaic virus",
+"tav": "tomato aspermy virus",
+"tbsv": "tomato bushy stunt virus",
 "teleconia kamtschatkae": "phragmidium kamtschatkae",
 "teloconia kamtschatkae": "phragmidium kamtschatkae",
+"thanatephorus": "rhizoctonia solani",
 "thanatephorus cucumeris": "rhizoctonia solani",
 "thekopsora quttata": "pucciniastrum guttatum",
 "tilletia tritici": "tilletia caries",
-"tlcv": "(begomovirus) tobacco leaf curl virus",
-"tmgmv": "(tobamovirus) tobacco mild green mosaic virus",
-"tmv": "(tobamovirus) tobacco mosaic virus",
-"tocv": "(crinivirus) tomato chlorosis virus",
-"tomv": "(tobamovirus) tomato mosaic virus",
+"tlcv": "tobacco leaf curl virus",
+"tmgmv": "tobacco mild green mosaic virus",
+"tmv": "tobacco mosaic virus",
+"tocv": "tomato chlorosis virus",
+"tomv": "tomato mosaic virus",
 "torula alternata": "alternaria alternata",
 "toruloidea tobaica": "epicoccum tobaicum",
 "trametes coccinea": "pycnoporus coccineus",
@@ -24271,12 +24252,12 @@
 "triphragmium cedrelae": "nyssopsora cedrelae",
 "trochophora fasciculata": "trochophora simplex",
 "truncatella angustata": "truncatella hartigii",
-"trv": "(tobravirus) tobacco rattle virus",
-"tswv": "(orthotospovirus) tomato spotted wilt virus",
+"trv": "tobacco rattle virus",
+"tswv": "tomato spotted wilt virus",
 "tubercularia buxi": "pseudonectria buxi",
-"tumv": "(potyvirus) turnip mosaic virus",
-"tvx": "(potexvirus) tulip virus x",
-"tylcv": "(begomovirus) tomato yellow leaf curl virus",
+"tumv": "turnip mosaic virus",
+"tvx": "tulip virus x",
+"tylcv": "tomato yellow leaf curl virus",
 "uncinula aceris": "sawadaea negundinis",
 "uncinula actinidiae": "erysiphe actinidiae",
 "uncinula adunca": "erysiphe adunca",
@@ -24331,21 +24312,21 @@
 "vermicularia spaethiana": "colletotrichum spaethianum",
 "vernicularia gloeosporioides": "colletotrichum gloeosporioides",
 "verticillium ovatum": "verticillium dahliae",
-"wclmv": "(potexvirus) white clover mosaic virus",
+"wclmv": "white clover mosaic virus",
 "whetzelinia sclerotiorum": "sclerotinia sclerotiorum",
-"wlyav": "(미분류) wheat leaf yellowing associated virus",
-"wmv": "(potyvirus) watermelon mosaic virus",
+"wlyav": "wheat leaf yellowing associated virus",
+"wmv": "watermelon mosaic virus",
 "xanthomonas axonopodis": "xanthomonas vesicatoria",
 "xanthomonas phaseoli": "xanthomonas axonopodis pv. phaseoli",
 "xyloma carpineum": "septoria carpinea",
-"ymmv": "(potyvirus) yam mild mosaic virus",
-"yomv": "(tobamovirus) youcai mosaic virus",
-"zamv": "(potyvirus) zantedeschia mosaic virus",
+"ymmv": "yam mild mosaic virus",
+"yomv": "youcai mosaic virus",
+"zamv": "zantedeschia mosaic virus",
 "zasmidium citri": "mycosphaerella citri",
-"zgmmv": "(tobamovirus) zucchini green mottle mosaic virus",
+"zgmmv": "zucchini green mottle mosaic virus",
 "zygophiala emperorae": "schizothyrium emperorae",
-"zymv": "(potyvirus) zucchini yellow mosaic virus",
-"zyvx": "(potexvirus) zygocactus virus x",
+"zymv": "zucchini yellow mosaic virus",
+"zyvx": "zygocactus virus x",
 "무성세대": "apiognomonia veneta",
 "유성세대": "gnomonia erythrostoma"
 }

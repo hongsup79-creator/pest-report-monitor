@@ -102,3 +102,30 @@ def test_real_judgements():
 def test_recent_domestic_report_counts_as_recorded():
     idx = KrIndex(REC, recent={"tomato brown rugose fruit virus"})
     assert idx.judge(["Tomato Brown Rugose Fruit Virus"], ["Solanum lycopersicum"]) == "recorded_recent"
+
+
+# ---------------- 1년치 표본 점검에서 나온 오판 (2026-12-07) ----------------
+def test_normalize_strips_virus_genus_prefix():
+    assert normalize_name("(Ilarvirus) Prunus necrotic ringspot virus") == "prunus necrotic ringspot virus"
+
+
+def test_normalize_forma_specialis():
+    assert normalize_name("Fusarium oxysporum f. sp. cubense") == "fusarium oxysporum f.sp. cubense"
+
+
+INFRA = build_records([
+    {"PTHGOGAN_GEUNM": "Xanthomonas", "PTHGOGAN_SPNM": "oryzae", "PTHGOGAN_CLSS_NM": "pv.", "PTHGOGAN_SBSP_NM": "oryzae",
+     "PATHOG_KND": "세균", "HSTF_GEUNM": "Oryza", "HSTF_SPNM": "sativa"},
+    {"PTHGOGAN_GEUNM": "Fusarium", "PTHGOGAN_SPNM": "oxysporum", "PTHGOGAN_CLSS_NM": "f.sp.", "PTHGOGAN_SBSP_NM": "cepae",
+     "PATHOG_KND": "곰팡이", "HSTF_GEUNM": "Allium", "HSTF_SPNM": "cepa"},
+    {"PTHGOGAN_GEUNM": "Fusarium", "PTHGOGAN_SPNM": "oxysporum", "PATHOG_KND": "곰팡이",
+     "HSTF_GEUNM": "Allium", "HSTF_SPNM": "cepa"},
+], "t", "t")
+
+
+def test_species_recorded_only_as_pathovar():
+    assert KrIndex(INFRA).judge(["Xanthomonas oryzae"], []) == "recorded"
+
+
+def test_unrecorded_forma_specialis_of_recorded_species():
+    assert KrIndex(INFRA).judge(["Fusarium oxysporum f.sp. cubense"], []) == "pathogen_unrecorded"

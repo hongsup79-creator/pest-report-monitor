@@ -7,6 +7,8 @@ from tagger import Tagger, strip_tags
 ITALIC = re.compile(r"<i>\s*([A-Z][a-z-]+(?:\s+[a-z][a-z-]+)+)\s*</i>")
 VIRUS = re.compile(r"\b(virus|viroid)\b", re.I)
 PHYTOPLASMA = re.compile(r"phytoplasma", re.I)
+INFRA_AFTER = re.compile(r"^\s*(f\.\s?sp\.|pv\.?|subsp\.?)\s*(?:<i>)?\s*([a-z][a-z-]+)")
+VIRUS_SUFFIX = re.compile(r"^\s+([A-Z]{1,2}\d{0,2}|\d{1,2})\b(?![a-z])")
 HOST_PREP = re.compile(r"\b(on|infecting|affecting|of)\s*(?:\(\s*)?$", re.I)
 _TAGGERS = {}
 
@@ -47,6 +49,11 @@ def split_names(title_html, kr, cfg):
     for m in ITALIC.finditer(title_html or ""):
         name = " ".join(m.group(1).split()[:2])
         genus = name.split()[0]
+        inf = INFRA_AFTER.match(title_html[m.end():])
+        if inf:
+            rank = inf.group(1).replace(" ", "").replace("f.sp.", "f. sp.")
+            rank = rank if rank.endswith(".") else rank + "."
+            name += f" {rank} {inf.group(2)}"
         before = strip_tags(title_html[:m.start()])
         if _kr_name(name, kr) or _genus_type(genus, cfg) or genus in cfg.get("pathogen_genera", []):
             pathogens.append(name)
@@ -60,6 +67,12 @@ def split_names(title_html, kr, cfg):
         if nn in have or any(h.startswith(nn + " ") for h in have):
             continue
         if VIRUS.search(n) or PHYTOPLASMA.search(n) or n.endswith((" sp.", " spp.")) or len(n.split()) == 1:
+            if VIRUS.search(n):   # 'Cactus virus X', 'Potato virus Y', 'Grapevine leafroll-associated virus 3'
+                plain = strip_tags(title_html)
+                i = plain.find(n)
+                suf = VIRUS_SUFFIX.match(plain[i + len(n):]) if i >= 0 else None
+                if suf:
+                    n = f"{n} {suf.group(1)}"
             pathogens.append(n)
             have.add(nn)
     return list(dict.fromkeys(pathogens)), list(dict.fromkeys(hosts))

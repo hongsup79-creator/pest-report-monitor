@@ -763,7 +763,21 @@
     "Eucalyptus",
     "Pinus",
     "Quercus",
-    "Juglans"
+    "Juglans",
+    "Phallus",
+    "Morchella",
+    "Hypsizygus",
+    "Pholiota",
+    "Auricularia",
+    "Tremella",
+    "Cordyceps",
+    "Hericium",
+    "Grifola",
+    "Volvariella",
+    "Stropharia",
+    "Dictyophora",
+    "Camelina",
+    "Thlaspi"
   ],
   "_note_pest": "해충(곤충·응애) 보고 제외. 단 제목에 바이러스·매개 문맥이 있으면 유지",
   "pest_patterns": [
@@ -914,7 +928,18 @@
       "Ganoderma",
       "Hevea",
       "Elaeis",
-      "Cocos"
+      "Cocos",
+      "Phallus",
+      "Morchella",
+      "Hypsizygus",
+      "Pholiota",
+      "Auricularia",
+      "Tremella",
+      "Cordyceps",
+      "Hericium",
+      "Grifola",
+      "Volvariella",
+      "Stropharia"
     ]
   }
 }

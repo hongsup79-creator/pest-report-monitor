@@ -48,3 +48,26 @@ def test_type_from_cache():
 
 def test_unknown_type():
     assert pathogen_type("Zzzz yyyy", KR, CFG, {}) == "미분류"
+
+
+def test_split_virus_letter_suffix():
+    p, _ = split_names("First Report of Cactus Virus X Infecting <i>Selenicereus polyrhizus</i> in Argentina", KR, CFG)
+    assert p == ["Cactus Virus X"]
+
+
+def test_split_forma_specialis():
+    p, _ = split_names("First Report of <i>Fusarium oxysporum</i> f. sp. <i>cubense</i> Tropical Race 4 "
+                       "Causing Fusarium Wilt to Bananas in Ecuador", KR, CFG)
+    assert p == ["Fusarium oxysporum f. sp. cubense"]
+
+
+def test_split_pathovar_without_dot():
+    p, h = split_names("First Report of Bacterial Blight of Camelina ( <i>Camelina sativa</i> ) Caused by "
+                       "<i>Pseudomonas syringae</i> pv <i>maculicola</i> in USA", KR, CFG)
+    assert p == ["Pseudomonas syringae pv. maculicola"] and h == ["Camelina sativa"]
+
+
+def test_split_mushroom_host():
+    p, h = split_names("First Report of <i>Stemonitis</i> sp. Causing Rot Disease of Cultivated "
+                       "<i>Phallus indusiatus</i> in China", KR, CFG)
+    assert h == ["Phallus indusiatus"] and "Phallus indusiatus" not in p

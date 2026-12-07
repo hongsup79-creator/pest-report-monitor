@@ -3,7 +3,7 @@ import re
 
 HYPHENS = "-‐‑‒–—"
 TYPE_MAP = {"바이러스(바이로이드)": "바이러스", "파이토플라즈마": "파이토플라스마", "유사균류": "난균"}
-RANK = r"(?:subsp\.|pv\.|f\.\s?sp\.|var\.)"
+RANK = r"(?:subsp\.?|pv\.?|f\.\s?sp\.|var\.)"
 ERADICATED = re.compile(r"제거|근절|박멸")
 
 
@@ -14,6 +14,7 @@ def normalize_name(name):
     s = re.sub(r"<[^>]+>", " ", name)
     s = s.translate({ord(h): " " for h in HYPHENS})
     s = re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"^\([^)]*\)\s*", "", s)   # 병명목록 바이러스명 앞의 '(Ilarvirus)' 같은 속 표기
     if re.search(r"\b(virus|viroid)\b", s, re.I):
         return s.lower()
     words = s.split(" ")
@@ -21,7 +22,8 @@ def normalize_name(name):
     rest = " ".join(words[2:])
     m = re.match(rf"({RANK})\s*([a-z][a-z-]+)", rest)
     if m:
-        keep += [m.group(1).replace(" ", ""), m.group(2)]
+        rank = m.group(1).replace(" ", "")
+        keep += [rank if rank.endswith(".") else rank + ".", m.group(2)]
     return " ".join(keep).lower()
 
 
@@ -96,12 +98,25 @@ class KrIndex:
         self.fetched = records.get("fetched")
         self.verified = set(verified or ())
         self.recent = set(recent or ())   # 수집 문헌 중 국내 보고에 나온 병원체(목록 미반영분)
+        self.species = {}                  # 종 → 그 종의 아종·병원형 기록(종 자체 기록이 없을 때 대표)
+        for k in self.pathogens:
+            w = k.split()
+            if len(w) > 2 and "virus" not in k:
+                self.species.setdefault(" ".join(w[:2]), k)
 
     def resolve(self, name):
         n = normalize_name(name)
         if n in self.pathogens:
             return n
-        return self.synonyms.get(n)
+        if n in self.synonyms:
+            return self.synonyms[n]
+        # 종명만 있는데 목록에는 병원형·아종으로만 있는 경우(예: Xanthomonas oryzae → pv. oryzae)
+        return self.species.get(n)
+
+    def species_known(self, name):
+        """아종·병원형 이름의 종 자체는 국내 기록이 있는지(학명 확인 용도)."""
+        w = normalize_name(name).split()
+        return len(w) > 2 and self.resolve(" ".join(w[:2])) is not None
 
     def judge(self, pathogens, hosts):
         names = [normalize_name(p) for p in pathogens]
@@ -119,6 +134,6 @@ class KrIndex:
             return "recorded"
         if any(n in self.recent for n in species):
             return "recorded_recent"
-        if any(n in self.verified for n in species):
+        if any(n in self.verified or self.species_known(n) for n in species):
             return "pathogen_unrecorded"
         return "pathogen_unrecorded_unverified"
