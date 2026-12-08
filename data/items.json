@@ -1,9 +1,490 @@
 {
- "updated": "2026-12-07T06:46:58+00:00",
- "count": 1025,
+ "updated": "2026-12-08T07:11:03+00:00",
+ "count": 1037,
  "kr_edition": "6.2판(2024)",
  "kr_fetched": "2026-12-07",
  "items": [
+  {
+   "id": "10.1094/php-07-26-0151-sc",
+   "doi": "10.1094/php-07-26-0151-sc",
+   "pmid": null,
+   "title": "First Report of Red Crown Rot Caused by Calonectria ilicicola on Soybean in Ohio and Associated Yield and Yield Component Losses",
+   "title_html": "First Report of Red Crown Rot Caused by <i>Calonectria ilicicola</i> on Soybean in Ohio and Associated Yield and Yield Component Losses",
+   "title_alt": null,
+   "journal": "Plant Health Progress",
+   "date": "2026-12-07",
+   "authors": "Calderon-Delgado et al.",
+   "url": "https://doi.org/10.1094/php-07-26-0151-sc",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [
+    "콩"
+   ],
+   "pathogens": [
+    "Calonectria ilicicola"
+   ],
+   "countries": [
+    "USA"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [],
+   "crop_group": "식량",
+   "prohibited": false,
+   "domestic_status": "recorded",
+   "hosts_ko": [],
+   "disease_ko": [
+    "검은뿌리썩음병"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "10.1094/pdis-10-26-2057-pdn",
+   "doi": "10.1094/pdis-10-26-2057-pdn",
+   "pmid": null,
+   "title": "First Report of Leaf Spot on Curculigo orchioides Caused by Curvularia curculiginis in Kunming, China",
+   "title_html": "First Report of Leaf Spot on <i>Curculigo orchioides</i> Caused by <i>Curvularia curculiginis</i> in Kunming, China",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-07",
+   "authors": "Liao et al.",
+   "url": "https://doi.org/10.1094/pdis-10-26-2057-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Curvularia curculiginis"
+   ],
+   "countries": [
+    "China"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": true,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [
+    "Curculigo orchioides"
+   ],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "pathogen_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "10.1094/pdis-10-26-1956-pdn",
+   "doi": "10.1094/pdis-10-26-1956-pdn",
+   "pmid": null,
+   "title": "First Report of Powdery Mildew Caused by Blumeria graminis on Elymus ciliaris in Anhui Province China",
+   "title_html": "First Report of Powdery Mildew Caused by <i>Blumeria graminis</i> on <i>Elymus ciliaris</i> in Anhui Province China",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-07",
+   "authors": "Wang et al.",
+   "url": "https://doi.org/10.1094/pdis-10-26-1956-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Blumeria graminis"
+   ],
+   "countries": [
+    "China"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": true,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [
+    "Elymus ciliaris"
+   ],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "host_unrecorded",
+   "hosts_ko": [
+    "속털개밀"
+   ],
+   "disease_ko": [],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "10.1094/pdis-08-26-1516-pdn",
+   "doi": "10.1094/pdis-08-26-1516-pdn",
+   "pmid": null,
+   "title": "First Report of Sirococcus mengyinensis Causing Castanea crenata Postharvest Nut Rot in China",
+   "title_html": "First Report of <i>Sirococcus mengyinensis</i> Causing <i>Castanea crenata</i> Postharvest Nut Rot in China",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-07",
+   "authors": "Liu et al.",
+   "url": "https://doi.org/10.1094/pdis-08-26-1516-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [],
+   "countries": [
+    "China"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": true,
+   "domestic_source": false,
+   "pathogen_types": [],
+   "hosts": [
+    "Sirococcus mengyinensis",
+    "Castanea crenata"
+   ],
+   "crop_group": "과수",
+   "prohibited": false,
+   "domestic_status": "undetermined",
+   "hosts_ko": [
+    "밤나무"
+   ],
+   "disease_ko": [],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "10.1007/s42161-026-02354-1",
+   "doi": "10.1007/s42161-026-02354-1",
+   "pmid": null,
+   "title": "Occurrence and molecular characterization of citrus concave gum-associated virus isolated from apple in Northern China",
+   "title_html": "Occurrence and molecular characterization of citrus concave gum-associated virus isolated from apple in Northern China",
+   "title_alt": null,
+   "journal": "Journal of Plant Pathology",
+   "date": "2026-12-07",
+   "authors": "Li et al.",
+   "url": "https://doi.org/10.1007/s42161-026-02354-1",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "citrus concave gum-associated virus"
+   ],
+   "countries": [
+    "China"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": true,
+   "domestic_source": false,
+   "pathogen_types": [
+    "바이러스"
+   ],
+   "hosts": [],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "pathogen_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "10.1002/ndr2.70162",
+   "doi": "10.1002/ndr2.70162",
+   "pmid": null,
+   "title": "First Report of Lasiodiplodia brasiliensis Causing Dieback of Citrus sinensis in Costa Rica",
+   "title_html": "First Report of <i>Lasiodiplodia brasiliensis</i> Causing Dieback of <i>Citrus sinensis</i> in Costa Rica",
+   "title_alt": null,
+   "journal": "New Disease Reports",
+   "date": "2026-12-07",
+   "authors": "Salas‐Montero et al.",
+   "url": "https://doi.org/10.1002/ndr2.70162",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Lasiodiplodia brasiliensis"
+   ],
+   "countries": [],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [
+    "Citrus sinensis"
+   ],
+   "crop_group": "과수",
+   "prohibited": false,
+   "domestic_status": "pathogen_unrecorded",
+   "hosts_ko": [
+    "당귤나무"
+   ],
+   "disease_ko": [],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "10.1002/ndr2.70160",
+   "doi": "10.1002/ndr2.70160",
+   "pmid": null,
+   "title": "First Report of Phytophthora pseudosyringae Associated With Root Rot, Canker, Shoot and Foliar Blight of Silver Fir ( Abies alba ) in Italy",
+   "title_html": "First Report of <i>Phytophthora pseudosyringae</i> Associated With Root Rot, Canker, Shoot and Foliar Blight of Silver Fir ( <i>Abies alba</i> ) in Italy",
+   "title_alt": null,
+   "journal": "New Disease Reports",
+   "date": "2026-12-07",
+   "authors": "Bregant et al.",
+   "url": "https://doi.org/10.1002/ndr2.70160",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Phytophthora pseudosyringae"
+   ],
+   "countries": [
+    "Italy"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "난균"
+   ],
+   "hosts": [
+    "Abies alba"
+   ],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "pathogen_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "10.1002/ndr2.70158",
+   "doi": "10.1002/ndr2.70158",
+   "pmid": null,
+   "title": "First Report of Potato Spindle Tuber Viroid on Tomato in Botswana",
+   "title_html": "First Report of Potato Spindle Tuber Viroid on Tomato in Botswana",
+   "title_alt": null,
+   "journal": "New Disease Reports",
+   "date": "2026-12-07",
+   "authors": "Abraham et al.",
+   "url": "https://doi.org/10.1002/ndr2.70158",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Potato Spindle Tuber Viroid"
+   ],
+   "countries": [],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "바이러스"
+   ],
+   "hosts": [],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "recorded_eradicated",
+   "hosts_ko": [],
+   "disease_ko": [
+    "바이로이드병"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "10.1094/pdis-10-26-2101-pdn",
+   "doi": "10.1094/pdis-10-26-2101-pdn",
+   "pmid": null,
+   "title": "First Report of Leaf Spot Disease Caused by Pseudocercospora rizhaoensis on Ilex cornuta in China",
+   "title_html": "First Report of Leaf Spot Disease Caused by <i>Pseudocercospora rizhaoensis</i> on <i>Ilex cornuta</i> in China",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-06",
+   "authors": "Long et al.",
+   "url": "https://doi.org/10.1094/pdis-10-26-2101-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Pseudocercospora rizhaoensis"
+   ],
+   "countries": [
+    "China"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": true,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [
+    "Ilex cornuta"
+   ],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "pathogen_unrecorded",
+   "hosts_ko": [
+    "호랑가시나무"
+   ],
+   "disease_ko": [],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "10.1094/pdis-09-26-1809-pdn",
+   "doi": "10.1094/pdis-09-26-1809-pdn",
+   "pmid": null,
+   "title": "First Report of Colletotrichum pandanicola Causing Fruit Black Rot on Artocarpus integer in China",
+   "title_html": "First Report of <i>Colletotrichum pandanicola</i> Causing Fruit Black Rot on <i>Artocarpus integer</i> in China",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-06",
+   "authors": "Li et al.",
+   "url": "https://doi.org/10.1094/pdis-09-26-1809-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Colletotrichum pandanicola"
+   ],
+   "countries": [
+    "China"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": true,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [
+    "Artocarpus integer"
+   ],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "pathogen_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "10.1094/pdis-07-26-1480-pdn",
+   "doi": "10.1094/pdis-07-26-1480-pdn",
+   "pmid": null,
+   "title": "First Report of Ustilago kolleri Causing Covered Smut on Hulless Oat ( Avena sativa subsp. nudisativa ) in Hebei Province, China",
+   "title_html": "First Report of <i>Ustilago kolleri</i> Causing Covered Smut on Hulless Oat ( <i>Avena sativa</i> subsp. <i>nudisativa</i> ) in Hebei Province, China",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-06",
+   "authors": "Dang et al.",
+   "url": "https://doi.org/10.1094/pdis-07-26-1480-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Ustilago kolleri"
+   ],
+   "countries": [
+    "China"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": true,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [
+    "Avena sativa subsp. nudisativa"
+   ],
+   "crop_group": "식량",
+   "prohibited": false,
+   "domestic_status": "pathogen_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "10.1094/pdis-04-26-0754-pdn",
+   "doi": "10.1094/pdis-04-26-0754-pdn",
+   "pmid": null,
+   "title": "First report of leaf spot caused by Colletotrichum siamense on Chimonanthus praecox (L.) Link in China",
+   "title_html": "First report of leaf spot caused by <i>Colletotrichum siamense</i> on <i>Chimonanthus praecox</i> (L.) Link in China",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-06",
+   "authors": "Jiang et al.",
+   "url": "https://doi.org/10.1094/pdis-04-26-0754-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Colletotrichum siamense"
+   ],
+   "countries": [
+    "China"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": true,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [
+    "Chimonanthus praecox"
+   ],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "host_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-08"
+  },
   {
    "id": "10.1094/pdis-08-26-1630-pdn",
    "doi": "10.1094/pdis-08-26-1630-pdn",

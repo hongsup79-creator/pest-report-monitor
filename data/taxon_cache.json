@@ -219,6 +219,11 @@
 "found": true,
 "accepted": null
 },
+"colletotrichum pandanicola": {
+"type": "곰팡이",
+"found": true,
+"accepted": null
+},
 "colletotrichum plurivorum": {
 "type": "곰팡이",
 "found": true,
@@ -290,6 +295,11 @@
 "accepted": null
 },
 "curvularia asiatica": {
+"type": "곰팡이",
+"found": true,
+"accepted": null
+},
+"curvularia curculiginis": {
 "type": "곰팡이",
 "found": true,
 "accepted": null
@@ -949,6 +959,11 @@
 "found": false,
 "accepted": null
 },
+"phytophthora pseudosyringae": {
+"type": "난균",
+"found": true,
+"accepted": null
+},
 "phytophthora ramorum": {
 "type": "난균",
 "found": true,
@@ -980,6 +995,11 @@
 "accepted": null
 },
 "pseudocercospora punicae": {
+"type": "곰팡이",
+"found": true,
+"accepted": null
+},
+"pseudocercospora rizhaoensis": {
 "type": "곰팡이",
 "found": true,
 "accepted": null
@@ -1135,6 +1155,11 @@
 "accepted": null
 },
 "trichoderma polysporum": {
+"type": "곰팡이",
+"found": true,
+"accepted": null
+},
+"ustilago kolleri": {
 "type": "곰팡이",
 "found": true,
 "accepted": null

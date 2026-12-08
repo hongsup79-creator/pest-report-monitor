@@ -3,15 +3,25 @@
  "missing_report_type": [
   {
    "date": "2026-12-06",
+   "journal": "Plant Disease",
+   "title": "Genome analysis of Bacillus halotolerans HNb54-7 and its Biocontrol efficacy against Fusarium pseudograminearum causing Wheat crown rot"
+  },
+  {
+   "date": "2026-12-06",
    "journal": "Plant Pathology",
    "title": "Aggressiveness and Pathogenicity of Bipolaris sorokiniana Isolates Causing Common Root Rot in Wheat and Barley in Australia"
+  },
+  {
+   "date": "2026-12-07",
+   "journal": "Phytopathology",
+   "title": "Discovery of Common Lilac as a Host of Xanthomonas prunicola and Evidence of Reciprocal Infectivity with Wheat."
   }
  ],
  "undetermined": [
   {
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "journal": "Plant Disease",
-   "title": "Diversity, Pathogenicity, and Mycotoxin Potential of Fusarium Species Associated with Maize Ear Rot in Mexico"
+   "title": "First Report of Sirococcus mengyinensis Causing Castanea crenata Postharvest Nut Rot in China"
   }
  ],
  "unverified": []
