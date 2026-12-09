@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T07:11:03+00:00",
- "count": 1037,
+ "updated": "2026-12-09T05:54:39+00:00",
+ "count": 1039,
  "kr_edition": "6.2판(2024)",
  "kr_fetched": "2026-12-07",
  "items": [
@@ -206,6 +206,46 @@
    "first_seen": "2026-12-08"
   },
   {
+   "id": "10.1002/ndr2.70163",
+   "doi": "10.1002/ndr2.70163",
+   "pmid": null,
+   "title": "First Report of Curtobacterium flaccumfaciens pv. flaccumfaciens Causing Bacterial Wilt of Vigna radiata in Pakistan",
+   "title_html": "First Report of <i>Curtobacterium flaccumfaciens pv. flaccumfaciens</i> Causing Bacterial Wilt of Vigna radiata in Pakistan",
+   "title_alt": null,
+   "journal": "New Disease Reports",
+   "date": "2026-12-07",
+   "authors": "Khan et al.",
+   "url": "https://doi.org/10.1002/ndr2.70163",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Curtobacterium flaccumfaciens"
+   ],
+   "countries": [
+    "Pakistan"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "세균"
+   ],
+   "hosts": [],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "recorded",
+   "hosts_ko": [],
+   "disease_ko": [
+    "잎쪼김병"
+   ],
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "10.1002/ndr2.70162",
    "doi": "10.1002/ndr2.70162",
    "pmid": null,
@@ -244,6 +284,42 @@
    ],
    "disease_ko": [],
    "first_seen": "2026-12-08"
+  },
+  {
+   "id": "10.1002/ndr2.70161",
+   "doi": "10.1002/ndr2.70161",
+   "pmid": null,
+   "title": "First Report of the Neofusicoccum parvum–ribis Species Complex Causing Twig Dieback of Canarium ovatum in the Philippines",
+   "title_html": "First Report of the <i>Neofusicoccum parvum–ribis</i> Species Complex Causing Twig Dieback of <i>Canarium ovatum</i> in the Philippines",
+   "title_alt": null,
+   "journal": "New Disease Reports",
+   "date": "2026-12-07",
+   "authors": "Layos et al.",
+   "url": "https://doi.org/10.1002/ndr2.70161",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [],
+   "countries": [
+    "Philippines"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [],
+   "hosts": [
+    "Canarium ovatum"
+   ],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "undetermined",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-09"
   },
   {
    "id": "10.1002/ndr2.70160",
