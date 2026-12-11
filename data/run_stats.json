@@ -1,53 +1,53 @@
 {
  "fetched": {
-  "Plant Disease": 18,
+  "Plant Disease": 19,
   "New Disease Reports": 5,
-  "Plant Pathology": 6,
-  "Journal of Plant Pathology": 7,
+  "Plant Pathology": 7,
+  "Journal of Plant Pathology": 4,
   "European Journal of Plant Pathology": 3,
-  "Journal of Phytopathology": 4,
+  "Journal of Phytopathology": 3,
   "Australasian Plant Disease Notes": 0,
   "The Plant Pathology Journal": 3,
   "Plant Health Progress": 2,
   "식물병연구": 0,
-  "Mycobiology": 2,
-  "PubMed": 3
+  "Mycobiology": 3,
+  "PubMed": 5
  },
  "crossref_total": {
-  "Plant Disease (0191-2917)": 18,
-  "Plant Disease (1943-7692)": 18,
+  "Plant Disease (0191-2917)": 19,
+  "Plant Disease (1943-7692)": 19,
   "New Disease Reports (2044-0588)": 5,
-  "Plant Pathology (0032-0862)": 6,
-  "Plant Pathology (1365-3059)": 6,
-  "Journal of Plant Pathology (1125-4718)": 2,
-  "Journal of Plant Pathology (2239-7264)": 5,
+  "Plant Pathology (0032-0862)": 7,
+  "Plant Pathology (1365-3059)": 7,
+  "Journal of Plant Pathology (1125-4718)": 1,
+  "Journal of Plant Pathology (2239-7264)": 3,
   "European Journal of Plant Pathology (0929-1873)": 3,
   "European Journal of Plant Pathology (1573-8469)": 3,
-  "Journal of Phytopathology (0931-1785)": 4,
-  "Journal of Phytopathology (1439-0434)": 4,
+  "Journal of Phytopathology (0931-1785)": 3,
+  "Journal of Phytopathology (1439-0434)": 3,
   "Australasian Plant Disease Notes (1833-928X)": 0,
   "The Plant Pathology Journal (1598-2254)": 0,
   "The Plant Pathology Journal (2093-9280)": 3,
   "Plant Health Progress (1535-1025)": 2,
   "식물병연구 (1598-2262)": 0,
   "식물병연구 (2233-9191)": 0,
-  "Mycobiology (1229-8093)": 2,
-  "Mycobiology (2092-9323)": 2
+  "Mycobiology (1229-8093)": 3,
+  "Mycobiology (2092-9323)": 3
  },
  "errors": [],
- "updated": "2026-12-10T09:46:49+00:00",
+ "updated": "2026-12-11T10:57:21+00:00",
  "period": [
-  "2026-12-03",
-  "2026-12-10"
+  "2026-12-04",
+  "2026-12-11"
  ],
- "raw": 53,
- "relevant": 18,
- "added": 0,
- "total": 1039,
+ "raw": 54,
+ "relevant": 20,
+ "added": 3,
+ "total": 1042,
  "review_counts": {
   "missing_crop": 0,
-  "missing_report_type": 6,
-  "undetermined": 2,
+  "missing_report_type": 7,
+  "undetermined": 4,
   "unverified": 0
  }
 }

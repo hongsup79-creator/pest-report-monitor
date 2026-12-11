@@ -679,9 +679,19 @@
 "found": false,
 "accepted": null
 },
+"ilyonectria changbaiensis": {
+"type": "곰팡이",
+"found": true,
+"accepted": null
+},
 "ilyonectria ilicicola": {
 "type": "곰팡이",
 "found": true,
+"accepted": null
+},
+"ilyonectria punctatae": {
+"type": "곰팡이",
+"found": false,
 "accepted": null
 },
 "klebsiella variicola": {
