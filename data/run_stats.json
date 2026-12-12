@@ -11,7 +11,7 @@
   "Plant Health Progress": 2,
   "식물병연구": 0,
   "Mycobiology": 3,
-  "PubMed": 5
+  "PubMed": 6
  },
  "crossref_total": {
   "Plant Disease (0191-2917)": 19,
@@ -35,14 +35,14 @@
   "Mycobiology (2092-9323)": 3
  },
  "errors": [],
- "updated": "2026-12-11T10:57:21+00:00",
+ "updated": "2026-12-12T11:13:24+00:00",
  "period": [
-  "2026-12-04",
-  "2026-12-11"
+  "2026-12-05",
+  "2026-12-12"
  ],
- "raw": 54,
- "relevant": 20,
- "added": 3,
+ "raw": 55,
+ "relevant": 18,
+ "added": 0,
  "total": 1042,
  "review_counts": {
   "missing_crop": 0,
