@@ -8,7 +8,7 @@
   "Journal of Phytopathology": 3,
   "Australasian Plant Disease Notes": 0,
   "The Plant Pathology Journal": 3,
-  "Plant Health Progress": 2,
+  "Plant Health Progress": 3,
   "식물병연구": 0,
   "Mycobiology": 3,
   "PubMed": 6
@@ -28,19 +28,19 @@
   "Australasian Plant Disease Notes (1833-928X)": 0,
   "The Plant Pathology Journal (1598-2254)": 0,
   "The Plant Pathology Journal (2093-9280)": 3,
-  "Plant Health Progress (1535-1025)": 2,
+  "Plant Health Progress (1535-1025)": 3,
   "식물병연구 (1598-2262)": 0,
   "식물병연구 (2233-9191)": 0,
   "Mycobiology (1229-8093)": 3,
   "Mycobiology (2092-9323)": 3
  },
  "errors": [],
- "updated": "2026-12-12T11:13:24+00:00",
+ "updated": "2026-12-13T09:10:17+00:00",
  "period": [
-  "2026-12-05",
-  "2026-12-12"
+  "2026-12-06",
+  "2026-12-13"
  ],
- "raw": 55,
+ "raw": 56,
  "relevant": 18,
  "added": 0,
  "total": 1042,
