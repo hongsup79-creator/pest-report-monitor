@@ -2,19 +2,9 @@
  "missing_crop": [],
  "missing_report_type": [
   {
-   "date": "2026-12-06",
-   "journal": "Plant Disease",
-   "title": "Genome analysis of Bacillus halotolerans HNb54-7 and its Biocontrol efficacy against Fusarium pseudograminearum causing Wheat crown rot"
-  },
-  {
    "date": "2026-12-10",
    "journal": "Plant Disease",
    "title": "Sensitivity Analysis of Magnaporthe oryzae to Azoxystrobin in Major Rice-Growing Regions of Hunan Province"
-  },
-  {
-   "date": "2026-12-06",
-   "journal": "Plant Pathology",
-   "title": "Aggressiveness and Pathogenicity of Bipolaris sorokiniana Isolates Causing Common Root Rot in Wheat and Barley in Australia"
   },
   {
    "date": "2026-12-10",
@@ -30,19 +20,9 @@
    "date": "2026-12-10",
    "journal": "The Plant Pathology Journal",
    "title": "Molecular Characterization of Two Effector Genes, MoHTR17 and MoIEC1 , in the Rice Blast Fungus, Magnaporthe oryzae"
-  },
-  {
-   "date": "2026-12-07",
-   "journal": "Phytopathology",
-   "title": "Discovery of Common Lilac as a Host of Xanthomonas prunicola and Evidence of Reciprocal Infectivity with Wheat."
   }
  ],
  "undetermined": [
-  {
-   "date": "2026-12-07",
-   "journal": "Plant Disease",
-   "title": "First Report of Sirococcus mengyinensis Causing Castanea crenata Postharvest Nut Rot in China"
-  },
   {
    "date": "2026-12-07",
    "journal": "New Disease Reports",
@@ -52,6 +32,21 @@
    "date": "2026-12-10",
    "journal": "Plant Pathology",
    "title": "Isolation, Molecular Identification and Genetic Characterization of Pectobacterium and Dickeya Species Associated With Taro Soft Rot in Turkey"
+  },
+  {
+   "date": "2026-12-14",
+   "journal": "Journal of Plant Pathology",
+   "title": "First report of pogostemon alphacytorhabdovirus 1 in pepper in Indonesia"
+  },
+  {
+   "date": "2026-12-14",
+   "journal": "Journal of Plant Pathology",
+   "title": "Colletotrichum species associated with anthracnose of Capsicum chinense in Amazonas State, Brazil"
+  },
+  {
+   "date": "2026-12-14",
+   "journal": "European Journal of Plant Pathology",
+   "title": "First report and integrative characterisation of Paratylenchus projectus Jenkins, 1956 (Nematoda: Paratylenchinae) from Argentina"
   },
   {
    "date": "2026-12-11",

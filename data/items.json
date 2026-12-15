@@ -1,9 +1,362 @@
 {
- "updated": "2026-12-14T09:35:31+00:00",
- "count": 1042,
+ "updated": "2026-12-15T15:30:47+00:00",
+ "count": 1051,
  "kr_edition": "6.2판(2024)",
  "kr_fetched": "2026-12-07",
  "items": [
+  {
+   "id": "10.1094/pdis-10-26-2018-pdn",
+   "doi": "10.1094/pdis-10-26-2018-pdn",
+   "pmid": null,
+   "title": "First report of Damping-off caused by Rhizoctonia solani AG-1 in multiple oilseed Brassica species ( Brassica juncea , Brassica napus and Brassica carinata ) in India",
+   "title_html": "First report of Damping-off caused by <i>Rhizoctonia solani</i> AG-1 in multiple oilseed Brassica species ( <i>Brassica juncea</i> , <i>Brassica napus</i> and <i>Brassica carinata</i> ) in India",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-14",
+   "authors": "Bhardwaj et al.",
+   "url": "https://doi.org/10.1094/pdis-10-26-2018-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Rhizoctonia solani"
+   ],
+   "countries": [
+    "India"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [
+    "Brassica juncea",
+    "Brassica napus",
+    "Brassica carinata"
+   ],
+   "crop_group": "채소",
+   "prohibited": false,
+   "domestic_status": "recorded",
+   "hosts_ko": [
+    "갓",
+    "유채"
+   ],
+   "disease_ko": [
+    "잘록병",
+    "뿌리썩음병"
+   ],
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "10.1094/pdis-10-26-2002-pdn",
+   "doi": "10.1094/pdis-10-26-2002-pdn",
+   "pmid": null,
+   "title": "First Report of Stem Rot Caused by Globisporangium ultimum on Euphorbia neriifolia in China",
+   "title_html": "First Report of Stem Rot Caused by <i>Globisporangium ultimum</i> on <i>Euphorbia neriifolia</i> in China",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-14",
+   "authors": "Liu et al.",
+   "url": "https://doi.org/10.1094/pdis-10-26-2002-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Globisporangium ultimum"
+   ],
+   "countries": [
+    "China"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": true,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [
+    "Euphorbia neriifolia"
+   ],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "host_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "10.1094/pdis-08-26-1671-pdn",
+   "doi": "10.1094/pdis-08-26-1671-pdn",
+   "pmid": null,
+   "title": "First report of strawberry root rot caused by Mucor circinelloides",
+   "title_html": "First report of strawberry root rot caused by <i>Mucor circinelloides</i>",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-14",
+   "authors": "Shen et al.",
+   "url": "https://doi.org/10.1094/pdis-08-26-1671-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Mucor circinelloides"
+   ],
+   "countries": [],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "pathogen_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "10.1094/pdis-08-26-1628-pdn",
+   "doi": "10.1094/pdis-08-26-1628-pdn",
+   "pmid": null,
+   "title": "First Report of Puccinia modiolae Causing Rust Disease on Malva sinensis in China",
+   "title_html": "First Report of <i>Puccinia modiolae</i> Causing Rust Disease on <i>Malva sinensis</i> in China",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-14",
+   "authors": "Liu et al.",
+   "url": "https://doi.org/10.1094/pdis-08-26-1628-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Puccinia modiolae"
+   ],
+   "countries": [
+    "China"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": true,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [
+    "Malva sinensis"
+   ],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "host_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "10.1007/s42161-026-02390-x",
+   "doi": "10.1007/s42161-026-02390-x",
+   "pmid": null,
+   "title": "First report of cucumber green mottle mosaic virus infecting lettuce (Lactuca sativa L.) in Korea",
+   "title_html": "First report of cucumber green mottle mosaic virus infecting lettuce (Lactuca sativa L.) in Korea",
+   "title_alt": null,
+   "journal": "Journal of Plant Pathology",
+   "date": "2026-12-14",
+   "authors": "Yeom et al.",
+   "url": "https://doi.org/10.1007/s42161-026-02390-x",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "cucumber green mottle mosaic virus"
+   ],
+   "countries": [
+    "Korea"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": true,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "바이러스"
+   ],
+   "hosts": [],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "recorded",
+   "hosts_ko": [],
+   "disease_ko": [
+    "바이러스병"
+   ],
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "10.1007/s42161-026-02383-w",
+   "doi": "10.1007/s42161-026-02383-w",
+   "pmid": null,
+   "title": "First report of pogostemon alphacytorhabdovirus 1 in pepper in Indonesia",
+   "title_html": "First report of pogostemon alphacytorhabdovirus 1 in pepper in Indonesia",
+   "title_alt": null,
+   "journal": "Journal of Plant Pathology",
+   "date": "2026-12-14",
+   "authors": "Suryaningsih et al.",
+   "url": "https://doi.org/10.1007/s42161-026-02383-w",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [],
+   "countries": [
+    "Indonesia"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [],
+   "hosts": [],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "undetermined",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "10.1007/s42161-026-02382-x",
+   "doi": "10.1007/s42161-026-02382-x",
+   "pmid": null,
+   "title": "First report of Alternaria tenuissima causing leaf spot on strawberry in Pakistan",
+   "title_html": "First report of Alternaria tenuissima causing leaf spot on strawberry in Pakistan",
+   "title_alt": null,
+   "journal": "Journal of Plant Pathology",
+   "date": "2026-12-14",
+   "authors": "Ahmad et al.",
+   "url": "https://doi.org/10.1007/s42161-026-02382-x",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Alternaria tenuissima"
+   ],
+   "countries": [
+    "Pakistan"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "recorded",
+   "hosts_ko": [],
+   "disease_ko": [
+    "검은곰팡이병",
+    "열매썩음병",
+    "잎마름병",
+    "점무늬병"
+   ],
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "10.1007/s42161-026-02359-w",
+   "doi": "10.1007/s42161-026-02359-w",
+   "pmid": null,
+   "title": "Colletotrichum species associated with anthracnose of Capsicum chinense in Amazonas State, Brazil",
+   "title_html": "Colletotrichum species associated with anthracnose of Capsicum chinense in Amazonas State, Brazil",
+   "title_alt": null,
+   "journal": "Journal of Plant Pathology",
+   "date": "2026-12-14",
+   "authors": "Barbosa et al.",
+   "url": "https://doi.org/10.1007/s42161-026-02359-w",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Colletotrichum"
+   ],
+   "countries": [
+    "Brazil"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "undetermined",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "10.1007/s10658-026-03349-5",
+   "doi": "10.1007/s10658-026-03349-5",
+   "pmid": null,
+   "title": "First report and integrative characterisation of Paratylenchus projectus Jenkins, 1956 (Nematoda: Paratylenchinae) from Argentina",
+   "title_html": "First report and integrative characterisation of Paratylenchus projectus Jenkins, 1956 (Nematoda: Paratylenchinae) from Argentina",
+   "title_alt": null,
+   "journal": "European Journal of Plant Pathology",
+   "date": "2026-12-14",
+   "authors": "Turuelo et al.",
+   "url": "https://doi.org/10.1007/s10658-026-03349-5",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [],
+   "countries": [
+    "Argentina"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [],
+   "hosts": [],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "undetermined",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-15"
+  },
   {
    "id": "10.1080/12298093.2026.2768417",
    "doi": "10.1080/12298093.2026.2768417",
