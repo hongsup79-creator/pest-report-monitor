@@ -1,28 +1,28 @@
 {
  "fetched": {
-  "Plant Disease": 12,
-  "New Disease Reports": 5,
-  "Plant Pathology": 6,
+  "Plant Disease": 13,
+  "New Disease Reports": 0,
+  "Plant Pathology": 5,
   "Journal of Plant Pathology": 7,
-  "European Journal of Plant Pathology": 4,
+  "European Journal of Plant Pathology": 3,
   "Journal of Phytopathology": 2,
   "Australasian Plant Disease Notes": 0,
   "The Plant Pathology Journal": 3,
   "Plant Health Progress": 1,
   "식물병연구": 0,
-  "Mycobiology": 6,
+  "Mycobiology": 4,
   "PubMed": 3
  },
  "crossref_total": {
-  "Plant Disease (0191-2917)": 12,
-  "Plant Disease (1943-7692)": 12,
-  "New Disease Reports (2044-0588)": 5,
-  "Plant Pathology (0032-0862)": 6,
-  "Plant Pathology (1365-3059)": 6,
+  "Plant Disease (0191-2917)": 13,
+  "Plant Disease (1943-7692)": 13,
+  "New Disease Reports (2044-0588)": 0,
+  "Plant Pathology (0032-0862)": 5,
+  "Plant Pathology (1365-3059)": 5,
   "Journal of Plant Pathology (1125-4718)": 0,
   "Journal of Plant Pathology (2239-7264)": 7,
-  "European Journal of Plant Pathology (0929-1873)": 4,
-  "European Journal of Plant Pathology (1573-8469)": 4,
+  "European Journal of Plant Pathology (0929-1873)": 3,
+  "European Journal of Plant Pathology (1573-8469)": 3,
   "Journal of Phytopathology (0931-1785)": 2,
   "Journal of Phytopathology (1439-0434)": 2,
   "Australasian Plant Disease Notes (1833-928X)": 0,
@@ -31,23 +31,23 @@
   "Plant Health Progress (1535-1025)": 1,
   "식물병연구 (1598-2262)": 0,
   "식물병연구 (2233-9191)": 0,
-  "Mycobiology (1229-8093)": 6,
-  "Mycobiology (2092-9323)": 6
+  "Mycobiology (1229-8093)": 4,
+  "Mycobiology (2092-9323)": 4
  },
  "errors": [],
- "updated": "2026-12-15T15:30:47+00:00",
+ "updated": "2026-12-16T09:33:04+00:00",
  "period": [
-  "2026-12-08",
-  "2026-12-15"
+  "2026-12-09",
+  "2026-12-16"
  ],
- "raw": 49,
- "relevant": 17,
- "added": 9,
+ "raw": 41,
+ "relevant": 12,
+ "added": 0,
  "total": 1051,
  "review_counts": {
   "missing_crop": 0,
   "missing_report_type": 4,
-  "undetermined": 6,
+  "undetermined": 5,
   "unverified": 0
  }
 }
