@@ -1,9 +1,255 @@
 {
- "updated": "2026-12-16T09:33:04+00:00",
- "count": 1051,
+ "updated": "2026-12-17T01:49:56+00:00",
+ "count": 1057,
  "kr_edition": "6.2판(2024)",
  "kr_fetched": "2026-12-07",
  "items": [
+  {
+   "id": "10.1094/pdis-10-26-2097-pdn",
+   "doi": "10.1094/pdis-10-26-2097-pdn",
+   "pmid": null,
+   "title": "First report of crown rot of beargrass ( Xerophyllum tenax ) caused by Phytophthora cinnamomi in the United States",
+   "title_html": "First report of crown rot of beargrass ( <i>Xerophyllum tenax</i> ) caused by <i>Phytophthora cinnamomi</i> in the United States",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-16",
+   "authors": "Belisle et al.",
+   "url": "https://doi.org/10.1094/pdis-10-26-2097-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Phytophthora cinnamomi"
+   ],
+   "countries": [
+    "USA"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [
+    "Xerophyllum tenax"
+   ],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "host_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "10.1094/pdis-09-26-1776-pdn",
+   "doi": "10.1094/pdis-09-26-1776-pdn",
+   "pmid": null,
+   "title": "First Report of Leaf Anthracnose on Osmanthus fragrans Caused by Colletotrichum fructicola , C. siamense , and C. aeschynomenes in Guangxi, China",
+   "title_html": "First Report of Leaf Anthracnose on <i>Osmanthus fragrans</i> Caused by <i>Colletotrichum fructicola</i> , <i>C. siamense</i> , and <i>C. aeschynomenes</i> in Guangxi, China",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-16",
+   "authors": "Che et al.",
+   "url": "https://doi.org/10.1094/pdis-09-26-1776-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Colletotrichum fructicola"
+   ],
+   "countries": [
+    "China"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": true,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [
+    "Osmanthus fragrans"
+   ],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "host_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "10.1094/pdis-08-26-1604-pdn",
+   "doi": "10.1094/pdis-08-26-1604-pdn",
+   "pmid": null,
+   "title": "First Report of Neocosmospora solani Causing Root Rot of Cnidium officinale in Korea",
+   "title_html": "First Report of <i>Neocosmospora solani</i> Causing Root Rot of <i>Cnidium officinale</i> in Korea",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-16",
+   "authors": "Yun et al.",
+   "url": "https://doi.org/10.1094/pdis-08-26-1604-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Neocosmospora solani"
+   ],
+   "countries": [
+    "Korea"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": true,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [
+    "Cnidium officinale"
+   ],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "recorded",
+   "hosts_ko": [
+    "천궁"
+   ],
+   "disease_ko": [
+    "시들음병"
+   ],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "10.1094/pdis-08-26-1589-pdn",
+   "doi": "10.1094/pdis-08-26-1589-pdn",
+   "pmid": null,
+   "title": "First Report of Hydrangea Phyllody Associated with a ‘ Candidatus Phytoplasma asteris’-Related Strain (16SrI-B) in Hydrangea macrophylla 'Ever Blooming' and H . serrata (Thunb.) Ser. in Korea",
+   "title_html": "First Report of Hydrangea Phyllody Associated with a ‘ <i>Candidatus</i> Phytoplasma asteris’-Related Strain (16SrI-B) in <i>Hydrangea macrophylla</i> 'Ever Blooming' and <i>H</i> . <i>serrata</i> (Thunb.) Ser. in Korea",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-16",
+   "authors": "Lee et al.",
+   "url": "https://doi.org/10.1094/pdis-08-26-1589-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Candidatus Phytoplasma asteris"
+   ],
+   "countries": [
+    "Korea"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": true,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "파이토플라스마"
+   ],
+   "hosts": [
+    "Hydrangea macrophylla"
+   ],
+   "crop_group": "화훼",
+   "prohibited": false,
+   "domestic_status": "undetermined",
+   "hosts_ko": [
+    "수국"
+   ],
+   "disease_ko": [],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "10.1094/pdis-07-26-1488-pdn",
+   "doi": "10.1094/pdis-07-26-1488-pdn",
+   "pmid": null,
+   "title": "First Report of Wilt Disease Caused by Fusarium libertatis on Crassula ovata in China",
+   "title_html": "First Report of Wilt Disease Caused by <i>Fusarium libertatis</i> on <i>Crassula ovata</i> in China",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-16",
+   "authors": "Chen et al.",
+   "url": "https://doi.org/10.1094/pdis-07-26-1488-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Fusarium libertatis"
+   ],
+   "countries": [
+    "China"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": true,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [
+    "Crassula ovata"
+   ],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "pathogen_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "10.1094/pdis-07-26-1457-pdn",
+   "doi": "10.1094/pdis-07-26-1457-pdn",
+   "pmid": null,
+   "title": "First Report of Serratia plymuthica , a bacterial pathogen causing Panax notoginseng root rot disease in China",
+   "title_html": "First Report of <i>Serratia plymuthica</i> , a bacterial pathogen causing <i>Panax notoginseng</i> root rot disease in China",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-16",
+   "authors": "Zhao et al.",
+   "url": "https://doi.org/10.1094/pdis-07-26-1457-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Serratia plymuthica"
+   ],
+   "countries": [
+    "China"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": true,
+   "domestic_source": false,
+   "pathogen_types": [
+    "세균"
+   ],
+   "hosts": [
+    "Panax notoginseng"
+   ],
+   "crop_group": "특용",
+   "prohibited": false,
+   "domestic_status": "host_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-17"
+  },
   {
    "id": "10.1094/pdis-10-26-2018-pdn",
    "doi": "10.1094/pdis-10-26-2018-pdn",

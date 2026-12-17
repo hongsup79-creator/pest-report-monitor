@@ -554,6 +554,11 @@
 "found": false,
 "accepted": null
 },
+"fusarium libertatis": {
+"type": "곰팡이",
+"found": true,
+"accepted": null
+},
 "fusarium luffae": {
 "type": "곰팡이",
 "found": true,
