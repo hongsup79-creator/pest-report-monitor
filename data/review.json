@@ -2,29 +2,9 @@
  "missing_crop": [],
  "missing_report_type": [
   {
-   "date": "2026-12-10",
-   "journal": "Plant Disease",
-   "title": "Sensitivity Analysis of Magnaporthe oryzae to Azoxystrobin in Major Rice-Growing Regions of Hunan Province"
-  },
-  {
    "date": "2026-12-16",
    "journal": "Plant Disease",
    "title": "Cultivar-dependent interactions between Heterodera glycines and Fusarium graminearum during coinfection in soybean"
-  },
-  {
-   "date": "2026-12-10",
-   "journal": "Plant Pathology",
-   "title": "The First Transfer of Resistance to Root‐Lesion Nematode ( Pratylenchus thornei ) From Diploid Einkorn ( Triticum monococcum ) to Hexaploid Wheat ( T. aestivum )"
-  },
-  {
-   "date": "2026-12-10",
-   "journal": "Journal of Phytopathology",
-   "title": "Projected Climatic Suitability for the Occurrence of Fusarium Head Blight in Barley Under Climate Change Scenarios in the Argentine Pampas"
-  },
-  {
-   "date": "2026-12-10",
-   "journal": "The Plant Pathology Journal",
-   "title": "Molecular Characterization of Two Effector Genes, MoHTR17 and MoIEC1 , in the Rice Blast Fungus, Magnaporthe oryzae"
   }
  ],
  "undetermined": [
@@ -32,11 +12,6 @@
    "date": "2026-12-16",
    "journal": "Plant Disease",
    "title": "First Report of Hydrangea Phyllody Associated with a ‘ Candidatus Phytoplasma asteris’-Related Strain (16SrI-B) in Hydrangea macrophylla 'Ever Blooming' and H . serrata (Thunb.) Ser. in Korea"
-  },
-  {
-   "date": "2026-12-10",
-   "journal": "Plant Pathology",
-   "title": "Isolation, Molecular Identification and Genetic Characterization of Pectobacterium and Dickeya Species Associated With Taro Soft Rot in Turkey"
   },
   {
    "date": "2026-12-14",
@@ -52,11 +27,6 @@
    "date": "2026-12-14",
    "journal": "European Journal of Plant Pathology",
    "title": "First report and integrative characterisation of Paratylenchus projectus Jenkins, 1956 (Nematoda: Paratylenchinae) from Argentina"
-  },
-  {
-   "date": "2026-12-11",
-   "journal": "Journal of agricultural and food chemistry",
-   "title": "MIL-101(Fe)-Based Multifunctional Seed Coating for Rapid NIR-Triggered Pre-Sowing Disinfection and Long-Lasting Post-Sowing Pest Control."
   }
  ],
  "unverified": []

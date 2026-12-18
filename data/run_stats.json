@@ -1,33 +1,33 @@
 {
  "fetched": {
-  "Plant Disease": 20,
+  "Plant Disease": 19,
   "New Disease Reports": 0,
-  "Plant Pathology": 5,
-  "Journal of Plant Pathology": 7,
-  "European Journal of Plant Pathology": 2,
-  "Journal of Phytopathology": 1,
+  "Plant Pathology": 2,
+  "Journal of Plant Pathology": 8,
+  "European Journal of Plant Pathology": 1,
+  "Journal of Phytopathology": 2,
   "Australasian Plant Disease Notes": 0,
-  "The Plant Pathology Journal": 3,
+  "The Plant Pathology Journal": 0,
   "Plant Health Progress": 1,
   "식물병연구": 0,
   "Mycobiology": 4,
-  "PubMed": 3
+  "PubMed": 1
  },
  "crossref_total": {
-  "Plant Disease (0191-2917)": 20,
-  "Plant Disease (1943-7692)": 20,
+  "Plant Disease (0191-2917)": 19,
+  "Plant Disease (1943-7692)": 19,
   "New Disease Reports (2044-0588)": 0,
-  "Plant Pathology (0032-0862)": 5,
-  "Plant Pathology (1365-3059)": 5,
-  "Journal of Plant Pathology (1125-4718)": 1,
+  "Plant Pathology (0032-0862)": 2,
+  "Plant Pathology (1365-3059)": 2,
+  "Journal of Plant Pathology (1125-4718)": 2,
   "Journal of Plant Pathology (2239-7264)": 6,
-  "European Journal of Plant Pathology (0929-1873)": 2,
-  "European Journal of Plant Pathology (1573-8469)": 2,
-  "Journal of Phytopathology (0931-1785)": 1,
-  "Journal of Phytopathology (1439-0434)": 1,
+  "European Journal of Plant Pathology (0929-1873)": 1,
+  "European Journal of Plant Pathology (1573-8469)": 1,
+  "Journal of Phytopathology (0931-1785)": 2,
+  "Journal of Phytopathology (1439-0434)": 2,
   "Australasian Plant Disease Notes (1833-928X)": 0,
   "The Plant Pathology Journal (1598-2254)": 0,
-  "The Plant Pathology Journal (2093-9280)": 3,
+  "The Plant Pathology Journal (2093-9280)": 0,
   "Plant Health Progress (1535-1025)": 1,
   "식물병연구 (1598-2262)": 0,
   "식물병연구 (2233-9191)": 0,
@@ -35,19 +35,19 @@
   "Mycobiology (2092-9323)": 4
  },
  "errors": [],
- "updated": "2026-12-17T01:49:56+00:00",
+ "updated": "2026-12-18T00:45:37+00:00",
  "period": [
-  "2026-12-10",
-  "2026-12-17"
+  "2026-12-11",
+  "2026-12-18"
  ],
- "raw": 46,
- "relevant": 18,
- "added": 6,
+ "raw": 38,
+ "relevant": 16,
+ "added": 0,
  "total": 1057,
  "review_counts": {
   "missing_crop": 0,
-  "missing_report_type": 5,
-  "undetermined": 6,
+  "missing_report_type": 1,
+  "undetermined": 4,
   "unverified": 0
  }
 }
