@@ -3,7 +3,7 @@
   "Plant Disease": 18,
   "New Disease Reports": 1,
   "Plant Pathology": 1,
-  "Journal of Plant Pathology": 8,
+  "Journal of Plant Pathology": 9,
   "European Journal of Plant Pathology": 1,
   "Journal of Phytopathology": 3,
   "Australasian Plant Disease Notes": 0,
@@ -19,7 +19,7 @@
   "New Disease Reports (2044-0588)": 1,
   "Plant Pathology (0032-0862)": 1,
   "Plant Pathology (1365-3059)": 1,
-  "Journal of Plant Pathology (1125-4718)": 2,
+  "Journal of Plant Pathology (1125-4718)": 3,
   "Journal of Plant Pathology (2239-7264)": 6,
   "European Journal of Plant Pathology (0929-1873)": 1,
   "European Journal of Plant Pathology (1573-8469)": 1,
@@ -35,14 +35,14 @@
   "Mycobiology (2092-9323)": 3
  },
  "errors": [],
- "updated": "2026-12-19T00:39:48+00:00",
+ "updated": "2026-12-19T23:55:49+00:00",
  "period": [
   "2026-12-12",
   "2026-12-19"
  ],
- "raw": 38,
+ "raw": 39,
  "relevant": 16,
- "added": 1,
+ "added": 0,
  "total": 1058,
  "review_counts": {
   "missing_crop": 0,
