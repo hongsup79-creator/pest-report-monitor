@@ -1,9 +1,47 @@
 {
- "updated": "2026-12-18T00:45:37+00:00",
- "count": 1057,
+ "updated": "2026-12-19T00:39:48+00:00",
+ "count": 1058,
  "kr_edition": "6.2판(2024)",
  "kr_fetched": "2026-12-07",
  "items": [
+  {
+   "id": "10.1002/ndr2.70159",
+   "doi": "10.1002/ndr2.70159",
+   "pmid": null,
+   "title": "First Report of a ‘ Candidatus Phytoplasma citri’‐Related Strain Associated With Eucalyptus Witches’ Broom in Iran",
+   "title_html": "First Report of a ‘ <i>Candidatus</i> Phytoplasma citri’‐Related Strain Associated With Eucalyptus Witches’ Broom in Iran",
+   "title_alt": null,
+   "journal": "New Disease Reports",
+   "date": "2026-12-17",
+   "authors": "Goudarzi",
+   "url": "https://doi.org/10.1002/ndr2.70159",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Candidatus Phytoplasma citri"
+   ],
+   "countries": [
+    "Iran"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "파이토플라스마"
+   ],
+   "hosts": [],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "undetermined",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-19"
+  },
   {
    "id": "10.1094/pdis-10-26-2097-pdn",
    "doi": "10.1094/pdis-10-26-2097-pdn",
