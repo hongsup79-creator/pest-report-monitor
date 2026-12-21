@@ -5,13 +5,13 @@
   "Plant Pathology": 1,
   "Journal of Plant Pathology": 9,
   "European Journal of Plant Pathology": 1,
-  "Journal of Phytopathology": 3,
+  "Journal of Phytopathology": 4,
   "Australasian Plant Disease Notes": 0,
   "The Plant Pathology Journal": 0,
-  "Plant Health Progress": 2,
+  "Plant Health Progress": 1,
   "식물병연구": 0,
   "Mycobiology": 3,
-  "PubMed": 1
+  "PubMed": 0
  },
  "crossref_total": {
   "Plant Disease (0191-2917)": 18,
@@ -23,30 +23,30 @@
   "Journal of Plant Pathology (2239-7264)": 6,
   "European Journal of Plant Pathology (0929-1873)": 1,
   "European Journal of Plant Pathology (1573-8469)": 1,
-  "Journal of Phytopathology (0931-1785)": 3,
-  "Journal of Phytopathology (1439-0434)": 3,
+  "Journal of Phytopathology (0931-1785)": 4,
+  "Journal of Phytopathology (1439-0434)": 4,
   "Australasian Plant Disease Notes (1833-928X)": 0,
   "The Plant Pathology Journal (1598-2254)": 0,
   "The Plant Pathology Journal (2093-9280)": 0,
-  "Plant Health Progress (1535-1025)": 2,
+  "Plant Health Progress (1535-1025)": 1,
   "식물병연구 (1598-2262)": 0,
   "식물병연구 (2233-9191)": 0,
   "Mycobiology (1229-8093)": 3,
   "Mycobiology (2092-9323)": 3
  },
  "errors": [],
- "updated": "2026-12-19T23:55:49+00:00",
+ "updated": "2026-12-21T00:30:02+00:00",
  "period": [
-  "2026-12-12",
-  "2026-12-19"
+  "2026-12-14",
+  "2026-12-21"
  ],
- "raw": 39,
+ "raw": 38,
  "relevant": 16,
  "added": 0,
  "total": 1058,
  "review_counts": {
   "missing_crop": 0,
-  "missing_report_type": 1,
+  "missing_report_type": 2,
   "undetermined": 5,
   "unverified": 0
  }
