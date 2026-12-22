@@ -1,9 +1,241 @@
 {
- "updated": "2026-12-21T00:30:02+00:00",
- "count": 1058,
+ "updated": "2026-12-22T02:47:10+00:00",
+ "count": 1064,
  "kr_edition": "6.2판(2024)",
  "kr_fetched": "2026-12-07",
  "items": [
+  {
+   "id": "10.1094/pdis-10-26-2119-pdn",
+   "doi": "10.1094/pdis-10-26-2119-pdn",
+   "pmid": null,
+   "title": "First report of Fusarium head blight of highland barley (qingke) caused by Fusarium gamsii in China",
+   "title_html": "First report of Fusarium head blight of highland barley (qingke) caused by <i>Fusarium gamsii</i> in China",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-21",
+   "authors": "Yu et al.",
+   "url": "https://doi.org/10.1094/pdis-10-26-2119-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [
+    "보리"
+   ],
+   "pathogens": [
+    "Fusarium gamsii"
+   ],
+   "countries": [
+    "China"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": true,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [],
+   "crop_group": "식량",
+   "prohibited": false,
+   "domestic_status": "pathogen_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "10.1094/pdis-10-26-1988-pdn",
+   "doi": "10.1094/pdis-10-26-1988-pdn",
+   "pmid": null,
+   "title": "First Report of Alternaria alternata Causing Black Leaf Spot Disease on Inula japonica in Tianjin, China",
+   "title_html": "First Report of <i>Alternaria alternata</i> Causing Black Leaf Spot Disease on <i>Inula japonica</i> in Tianjin, China",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-21",
+   "authors": "Shui et al.",
+   "url": "https://doi.org/10.1094/pdis-10-26-1988-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Alternaria alternata"
+   ],
+   "countries": [
+    "China"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": true,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [
+    "Inula japonica"
+   ],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "host_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "10.1094/pdis-09-26-1826-pdn",
+   "doi": "10.1094/pdis-09-26-1826-pdn",
+   "pmid": null,
+   "title": "First Report of Root Rot of Tobacco caused by Fusarium andiyazi in China",
+   "title_html": "First Report of Root Rot of Tobacco caused by <i>Fusarium andiyazi</i> in China",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-21",
+   "authors": "Liao et al.",
+   "url": "https://doi.org/10.1094/pdis-09-26-1826-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": true,
+   "crops": [],
+   "pathogens": [
+    "Fusarium andiyazi"
+   ],
+   "countries": [
+    "China"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": true,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "pathogen_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "10.1094/pdis-09-26-1778-pdn",
+   "doi": "10.1094/pdis-09-26-1778-pdn",
+   "pmid": null,
+   "title": "First report of Grapevine Cabernet Sauvignon reovirus in Vitis vinifera in Belgium",
+   "title_html": "First report of Grapevine Cabernet Sauvignon reovirus in <i>Vitis vinifera</i> in Belgium",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-21",
+   "authors": "Van Cranenbroeck et al.",
+   "url": "https://doi.org/10.1094/pdis-09-26-1778-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [],
+   "countries": [],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [],
+   "hosts": [
+    "Vitis vinifera"
+   ],
+   "crop_group": "과수",
+   "prohibited": false,
+   "domestic_status": "undetermined",
+   "hosts_ko": [
+    "포도"
+   ],
+   "disease_ko": [],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "10.1094/pdis-09-26-1738-pdn",
+   "doi": "10.1094/pdis-09-26-1738-pdn",
+   "pmid": null,
+   "title": "First Report of Anthracnose Caused by Colletotrichum fioriniae and C. godetiae on Schisandra sphenanthera in China",
+   "title_html": "First Report of Anthracnose Caused by <i>Colletotrichum fioriniae</i> and <i>C. godetiae</i> on <i>Schisandra sphenanthera</i> in China",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-21",
+   "authors": "Shi et al.",
+   "url": "https://doi.org/10.1094/pdis-09-26-1738-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Colletotrichum fioriniae"
+   ],
+   "countries": [
+    "China"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": true,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [
+    "Schisandra sphenanthera"
+   ],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "host_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "10.1094/pdis-08-26-1570-pdn",
+   "doi": "10.1094/pdis-08-26-1570-pdn",
+   "pmid": null,
+   "title": "First report of a novel virus, millet vein swelling mosaic virus, on foxtail millet in China",
+   "title_html": "First report of a novel virus, millet vein swelling mosaic virus, on foxtail millet in China",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-21",
+   "authors": "Li et al.",
+   "url": "https://doi.org/10.1094/pdis-08-26-1570-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "millet vein swelling mosaic virus"
+   ],
+   "countries": [
+    "China"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": true,
+   "domestic_source": false,
+   "pathogen_types": [
+    "바이러스"
+   ],
+   "hosts": [],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "pathogen_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-22"
+  },
   {
    "id": "10.1002/ndr2.70159",
    "doi": "10.1002/ndr2.70159",

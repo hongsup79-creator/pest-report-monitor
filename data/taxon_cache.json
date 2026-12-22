@@ -484,6 +484,11 @@
 "found": true,
 "accepted": null
 },
+"fusarium andiyazi": {
+"type": "곰팡이",
+"found": true,
+"accepted": null
+},
 "fusarium annulatum": {
 "type": "곰팡이",
 "found": true,
@@ -540,6 +545,11 @@
 "accepted": null
 },
 "fusarium elaeidis": {
+"type": "곰팡이",
+"found": true,
+"accepted": null
+},
+"fusarium gamsii": {
 "type": "곰팡이",
 "found": true,
 "accepted": null
