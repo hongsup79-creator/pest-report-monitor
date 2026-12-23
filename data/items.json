@@ -1,9 +1,129 @@
 {
- "updated": "2026-12-22T02:47:10+00:00",
- "count": 1064,
+ "updated": "2026-12-23T01:31:05+00:00",
+ "count": 1068,
  "kr_edition": "6.2판(2024)",
  "kr_fetched": "2026-12-07",
  "items": [
+  {
+   "id": "10.1094/pdis-08-26-1547-pdn",
+   "doi": "10.1094/pdis-08-26-1547-pdn",
+   "pmid": null,
+   "title": "First Report of Powdery Mildew Caused by Erysiphe polygoni on Fagopyrum tatari-cymosum in China",
+   "title_html": "First Report of Powdery Mildew Caused by <i>Erysiphe polygoni</i> on <i>Fagopyrum tatari-cymosum</i> in China",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-22",
+   "authors": "Chen et al.",
+   "url": "https://doi.org/10.1094/pdis-08-26-1547-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Erysiphe polygoni"
+   ],
+   "countries": [
+    "China"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": true,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [
+    "Fagopyrum tatari-cymosum"
+   ],
+   "crop_group": "식량",
+   "prohibited": false,
+   "domestic_status": "host_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "10.1094/pdis-07-26-1328-pdn",
+   "doi": "10.1094/pdis-07-26-1328-pdn",
+   "pmid": null,
+   "title": "First Report of Yam Bean Mosaic Virus Infecting Pigeon Pea in Taiwan",
+   "title_html": "First Report of Yam Bean Mosaic Virus Infecting Pigeon Pea in Taiwan",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-22",
+   "authors": "Lin et al.",
+   "url": "https://doi.org/10.1094/pdis-07-26-1328-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Yam Bean Mosaic Virus"
+   ],
+   "countries": [
+    "Taiwan"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": true,
+   "domestic_source": false,
+   "pathogen_types": [
+    "바이러스"
+   ],
+   "hosts": [],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "pathogen_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "10.1094/pdis-06-26-1131-pdn",
+   "doi": "10.1094/pdis-06-26-1131-pdn",
+   "pmid": null,
+   "title": "First report of anthracnose caused by Colletotrichum fioriniae on Machilus thunbergii in South Korea",
+   "title_html": "First report of anthracnose caused by <i>Colletotrichum fioriniae</i> on <i>Machilus thunbergii</i> in South Korea",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-22",
+   "authors": "Noh et al.",
+   "url": "https://doi.org/10.1094/pdis-06-26-1131-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Colletotrichum fioriniae"
+   ],
+   "countries": [
+    "Korea"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": true,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [
+    "Machilus thunbergii"
+   ],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "host_unrecorded",
+   "hosts_ko": [
+    "후박나무"
+   ],
+   "disease_ko": [],
+   "first_seen": "2026-12-23"
+  },
   {
    "id": "10.1094/pdis-10-26-2119-pdn",
    "doi": "10.1094/pdis-10-26-2119-pdn",
@@ -235,6 +355,42 @@
    "hosts_ko": [],
    "disease_ko": [],
    "first_seen": "2026-12-22"
+  },
+  {
+   "id": "10.1002/ndr2.70164",
+   "doi": "10.1002/ndr2.70164",
+   "pmid": null,
+   "title": "First Report of a Thecaphora Species Causing Gall Smut on Panicled Spot Flower ( Acmella paniculata ) in Indonesia",
+   "title_html": "First Report of a <i>Thecaphora</i> Species Causing Gall Smut on Panicled Spot Flower ( <i>Acmella paniculata</i> ) in Indonesia",
+   "title_alt": null,
+   "journal": "New Disease Reports",
+   "date": "2026-12-21",
+   "authors": "Khairani et al.",
+   "url": "https://doi.org/10.1002/ndr2.70164",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [],
+   "countries": [
+    "Indonesia"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [],
+   "hosts": [
+    "Acmella paniculata"
+   ],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "undetermined",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-23"
   },
   {
    "id": "10.1002/ndr2.70159",
