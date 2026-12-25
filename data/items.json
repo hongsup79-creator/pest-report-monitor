@@ -1,9 +1,203 @@
 {
- "updated": "2026-12-24T01:38:55+00:00",
- "count": 1068,
+ "updated": "2026-12-25T01:30:26+00:00",
+ "count": 1073,
  "kr_edition": "6.2판(2024)",
  "kr_fetched": "2026-12-07",
  "items": [
+  {
+   "id": "10.1094/pdis-12-25-2555-re",
+   "doi": "10.1094/pdis-12-25-2555-re",
+   "pmid": null,
+   "title": "Assessing the Effects of Chickpea-Flax Intercropping on Ascochyta Blight, Canopy Microclimate, and Fungicide Response",
+   "title_html": "Assessing the Effects of Chickpea-Flax Intercropping on Ascochyta Blight, Canopy Microclimate, and Fungicide Response",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-23",
+   "authors": "Dorval et al.",
+   "url": "https://doi.org/10.1094/pdis-12-25-2555-re",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [],
+   "countries": [],
+   "first_report": false,
+   "seed_borne": true,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [],
+   "hosts": [],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "undetermined",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "10.1094/pdis-11-26-2229-pdn",
+   "doi": "10.1094/pdis-11-26-2229-pdn",
+   "pmid": null,
+   "title": "First Report of Kosakonia cowanii Causing Bacterial Wilt Disease on Eggplant in China",
+   "title_html": "First Report of <i>Kosakonia cowanii</i> Causing Bacterial Wilt Disease on Eggplant in China",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-23",
+   "authors": "Liu et al.",
+   "url": "https://doi.org/10.1094/pdis-11-26-2229-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [],
+   "countries": [
+    "China"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": true,
+   "domestic_source": false,
+   "pathogen_types": [],
+   "hosts": [
+    "Kosakonia cowanii"
+   ],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "undetermined",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "10.1094/pdis-07-26-1427-pdn",
+   "doi": "10.1094/pdis-07-26-1427-pdn",
+   "pmid": null,
+   "title": "First report of Neofusicoccum parvum and Diplodia olivarum causing branch canker and dieback of wild olive in Spain",
+   "title_html": "First report of <i>Neofusicoccum parvum</i> and <i>Diplodia olivarum</i> causing branch canker and dieback of wild olive in Spain",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-23",
+   "authors": "Campos-Figueras et al.",
+   "url": "https://doi.org/10.1094/pdis-07-26-1427-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Neofusicoccum parvum",
+    "Diplodia olivarum"
+   ],
+   "countries": [
+    "Spain"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "recorded",
+   "hosts_ko": [],
+   "disease_ko": [
+    "줄기마름병"
+   ],
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "10.1094/pdis-06-26-1264-pdn",
+   "doi": "10.1094/pdis-06-26-1264-pdn",
+   "pmid": null,
+   "title": "First report of Fusarium graminearum as the causal agent of basal rot of onion in Serbia",
+   "title_html": "First report of <i>Fusarium graminearum</i> as the causal agent of basal rot of onion in Serbia",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-23",
+   "authors": "Gašparovski et al.",
+   "url": "https://doi.org/10.1094/pdis-06-26-1264-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Fusarium graminearum"
+   ],
+   "countries": [
+    "Serbia"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "recorded",
+   "hosts_ko": [],
+   "disease_ko": [
+    "밑썩음병",
+    "붉은곰팡이병",
+    "이삭곰팡이병",
+    "이삭썩음병",
+    "모잘록병",
+    "열매썩음병",
+    "모마름병",
+    "뿌리줄기썩음병"
+   ],
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "10.1094/pdis-05-26-1015-pdn",
+   "doi": "10.1094/pdis-05-26-1015-pdn",
+   "pmid": null,
+   "title": "First Report of Binucleate Rhizoctonia sp. AG-G causing Leaf Lesions and Crown Rot on Strawberry in Tennessee",
+   "title_html": "First Report of Binucleate <i>Rhizoctonia</i> sp. AG-G causing Leaf Lesions and Crown Rot on Strawberry in Tennessee",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2026-12-23",
+   "authors": "Ouma et al.",
+   "url": "https://doi.org/10.1094/pdis-05-26-1015-pdn",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Rhizoctonia sp."
+   ],
+   "countries": [
+    "USA"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "undetermined",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-25"
+  },
   {
    "id": "10.1094/pdis-08-26-1547-pdn",
    "doi": "10.1094/pdis-08-26-1547-pdn",

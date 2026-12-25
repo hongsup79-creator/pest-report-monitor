@@ -429,6 +429,11 @@
 "found": true,
 "accepted": null
 },
+"diplodia olivarum": {
+"type": "곰팡이",
+"found": true,
+"accepted": null
+},
 "enhalus acoroides": {
 "type": null,
 "found": true,
@@ -1092,6 +1097,11 @@
 "reholttumia hudsoniana": {
 "type": null,
 "found": true,
+"accepted": null
+},
+"rhizoctonia sp.": {
+"type": "곰팡이",
+"found": false,
 "accepted": null
 },
 "septoria anthrisci": {
