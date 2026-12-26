@@ -1,9 +1,90 @@
 {
- "updated": "2026-12-25T01:30:26+00:00",
- "count": 1073,
+ "updated": "2026-12-26T01:20:33+00:00",
+ "count": 1075,
  "kr_edition": "6.2판(2024)",
  "kr_fetched": "2026-12-07",
  "items": [
+  {
+   "id": "10.1111/jph.70453",
+   "doi": "10.1111/jph.70453",
+   "pmid": null,
+   "title": "Identification and Genetic Diversity of Grapevine Virus F ( GVF ) in Türkiye",
+   "title_html": "Identification and Genetic Diversity of Grapevine Virus F ( GVF ) in Türkiye",
+   "title_alt": null,
+   "journal": "Journal of Phytopathology",
+   "date": "2026-12-25",
+   "authors": "Buzkan et al.",
+   "url": "https://doi.org/10.1111/jph.70453",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Grapevine Virus F"
+   ],
+   "countries": [
+    "Turkey"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "바이러스"
+   ],
+   "hosts": [],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "pathogen_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "10.1111/jph.70451",
+   "doi": "10.1111/jph.70451",
+   "pmid": null,
+   "title": "Influence of Water Restrictors and Exposure Periods on the Artificial Inoculation of Macrophomina phaseolina in Soybean Seeds",
+   "title_html": "Influence of Water Restrictors and Exposure Periods on the Artificial Inoculation of <i>Macrophomina phaseolina</i> in Soybean Seeds",
+   "title_alt": null,
+   "journal": "Journal of Phytopathology",
+   "date": "2026-12-25",
+   "authors": "Cappellaro et al.",
+   "url": "https://doi.org/10.1111/jph.70451",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [
+    "콩"
+   ],
+   "pathogens": [
+    "Macrophomina phaseolina"
+   ],
+   "countries": [],
+   "first_report": false,
+   "seed_borne": true,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [],
+   "crop_group": "식량",
+   "prohibited": false,
+   "domestic_status": "recorded",
+   "hosts_ko": [],
+   "disease_ko": [
+    "검은썩음병",
+    "꼬투리썩음병",
+    "균핵마름병",
+    "잘록병"
+   ],
+   "first_seen": "2026-12-26"
+  },
   {
    "id": "10.1094/pdis-12-25-2555-re",
    "doi": "10.1094/pdis-12-25-2555-re",
