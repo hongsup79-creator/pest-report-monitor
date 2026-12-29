@@ -1,8 +1,8 @@
 {
  "fetched": {
-  "Plant Disease": 30,
+  "Plant Disease": 21,
   "New Disease Reports": 1,
-  "Plant Pathology": 2,
+  "Plant Pathology": 1,
   "Journal of Plant Pathology": 0,
   "European Journal of Plant Pathology": 0,
   "Journal of Phytopathology": 3,
@@ -11,14 +11,14 @@
   "Plant Health Progress": 0,
   "식물병연구": 0,
   "Mycobiology": 3,
-  "PubMed": 0
+  "PubMed": 1
  },
  "crossref_total": {
-  "Plant Disease (0191-2917)": 30,
-  "Plant Disease (1943-7692)": 30,
+  "Plant Disease (0191-2917)": 21,
+  "Plant Disease (1943-7692)": 21,
   "New Disease Reports (2044-0588)": 1,
-  "Plant Pathology (0032-0862)": 2,
-  "Plant Pathology (1365-3059)": 2,
+  "Plant Pathology (0032-0862)": 1,
+  "Plant Pathology (1365-3059)": 1,
   "Journal of Plant Pathology (1125-4718)": 0,
   "Journal of Plant Pathology (2239-7264)": 0,
   "European Journal of Plant Pathology (0929-1873)": 0,
@@ -35,15 +35,15 @@
   "Mycobiology (2092-9323)": 3
  },
  "errors": [],
- "updated": "2026-12-28T01:21:36+00:00",
+ "updated": "2026-12-29T03:48:54+00:00",
  "period": [
-  "2026-12-21",
-  "2026-12-28"
+  "2026-12-22",
+  "2026-12-29"
  ],
- "raw": 39,
- "relevant": 17,
- "added": 0,
- "total": 1075,
+ "raw": 30,
+ "relevant": 12,
+ "added": 1,
+ "total": 1076,
  "review_counts": {
   "missing_crop": 0,
   "missing_report_type": 1,

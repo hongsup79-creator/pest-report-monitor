@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T01:21:36+00:00",
- "count": 1075,
+ "updated": "2026-12-29T03:48:54+00:00",
+ "count": 1076,
  "kr_edition": "6.2판(2024)",
  "kr_fetched": "2026-12-07",
  "items": [
@@ -1303,6 +1303,40 @@
    "hosts_ko": [],
    "disease_ko": [],
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "10.3389/fmicb.2026.1996747",
+   "doi": "10.3389/fmicb.2026.1996747",
+   "pmid": "43247720",
+   "title": "Characterization and antagonistic potential of soybean endophytic PGPR against seed-borne pathogens.",
+   "title_html": "Characterization and antagonistic potential of soybean endophytic PGPR against seed-borne pathogens.",
+   "title_alt": null,
+   "journal": "Frontiers in microbiology",
+   "date": "2026-12-11",
+   "authors": "Prakash et al.",
+   "url": "https://doi.org/10.3389/fmicb.2026.1996747",
+   "sources": [
+    "pubmed"
+   ],
+   "watch": false,
+   "crops": [
+    "콩"
+   ],
+   "pathogens": [],
+   "countries": [],
+   "first_report": false,
+   "seed_borne": true,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [],
+   "hosts": [],
+   "crop_group": "식량",
+   "prohibited": false,
+   "domestic_status": "undetermined",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2026-12-29"
   },
   {
    "id": "10.1080/12298093.2026.2768417",

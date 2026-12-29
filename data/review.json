@@ -9,11 +9,6 @@
  ],
  "undetermined": [
   {
-   "date": "2026-12-21",
-   "journal": "Plant Disease",
-   "title": "First report of Grapevine Cabernet Sauvignon reovirus in Vitis vinifera in Belgium"
-  },
-  {
    "date": "2026-12-23",
    "journal": "Plant Disease",
    "title": "First Report of Kosakonia cowanii Causing Bacterial Wilt Disease on Eggplant in China"
@@ -32,6 +27,11 @@
    "date": "2026-12-21",
    "journal": "New Disease Reports",
    "title": "First Report of a Thecaphora Species Causing Gall Smut on Panicled Spot Flower ( Acmella paniculata ) in Indonesia"
+  },
+  {
+   "date": "2026-12-11",
+   "journal": "Frontiers in microbiology",
+   "title": "Characterization and antagonistic potential of soybean endophytic PGPR against seed-borne pathogens."
   }
  ],
  "unverified": []
