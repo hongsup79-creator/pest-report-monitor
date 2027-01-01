@@ -1084,6 +1084,11 @@
 "found": true,
 "accepted": null
 },
+"puccinia striiformis f.sp. hordei": {
+"type": "곰팡이",
+"found": false,
+"accepted": null
+},
 "pythium mastophorum": {
 "type": "난균",
 "found": true,

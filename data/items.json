@@ -1,9 +1,49 @@
 {
- "updated": "2026-12-31T01:47:55+00:00",
- "count": 1076,
+ "updated": "2027-01-01T01:56:43+00:00",
+ "count": 1077,
  "kr_edition": "6.2판(2024)",
  "kr_fetched": "2026-12-07",
  "items": [
+  {
+   "id": "10.1002/ndr2.70167",
+   "doi": "10.1002/ndr2.70167",
+   "pmid": null,
+   "title": "First Report of Puccinia striiformis f. sp. hordei Causing Stripe Rust of Barley in Uruguay",
+   "title_html": "First Report of <i>Puccinia striiformis</i> f. sp. <i>hordei</i> Causing Stripe Rust of Barley in Uruguay",
+   "title_alt": null,
+   "journal": "New Disease Reports",
+   "date": "2026-12-30",
+   "authors": "Silva et al.",
+   "url": "https://doi.org/10.1002/ndr2.70167",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [
+    "보리"
+   ],
+   "pathogens": [
+    "Puccinia striiformis f. sp. hordei"
+   ],
+   "countries": [
+    "Uruguay"
+   ],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "곰팡이"
+   ],
+   "hosts": [],
+   "crop_group": "식량",
+   "prohibited": false,
+   "domestic_status": "pathogen_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2027-01-01"
+  },
   {
    "id": "10.1111/jph.70453",
    "doi": "10.1111/jph.70453",
