@@ -1,7 +1,18 @@
 {
  "missing_crop": [],
- "missing_report_type": [],
+ "missing_report_type": [
+  {
+   "date": "2027-01-01",
+   "journal": "Plant Disease",
+   "title": "Stage-Specific Genetic Control of Fusarium Crown Rot Resistance in Wheat: Phenotypic Screening and Marker Validation in 428 Accessions"
+  }
+ ],
  "undetermined": [
+  {
+   "date": "2027-01-01",
+   "journal": "Plant Disease",
+   "title": "Pathogenicity Responses of Lentil Cultivars in Relation to Host–Pathogen Specialization: Towards Biotechnological Management Strategies"
+  },
   {
    "date": "2026-12-11",
    "journal": "Frontiers in microbiology",

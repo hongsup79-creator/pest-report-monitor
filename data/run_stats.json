@@ -1,11 +1,11 @@
 {
  "fetched": {
-  "Plant Disease": 0,
-  "New Disease Reports": 1,
-  "Plant Pathology": 6,
+  "Plant Disease": 2,
+  "New Disease Reports": 3,
+  "Plant Pathology": 5,
   "Journal of Plant Pathology": 0,
   "European Journal of Plant Pathology": 0,
-  "Journal of Phytopathology": 5,
+  "Journal of Phytopathology": 3,
   "Australasian Plant Disease Notes": 0,
   "The Plant Pathology Journal": 0,
   "Plant Health Progress": 0,
@@ -14,17 +14,17 @@
   "PubMed": 2
  },
  "crossref_total": {
-  "Plant Disease (0191-2917)": 0,
-  "Plant Disease (1943-7692)": 0,
-  "New Disease Reports (2044-0588)": 1,
-  "Plant Pathology (0032-0862)": 6,
-  "Plant Pathology (1365-3059)": 6,
+  "Plant Disease (0191-2917)": 2,
+  "Plant Disease (1943-7692)": 2,
+  "New Disease Reports (2044-0588)": 3,
+  "Plant Pathology (0032-0862)": 5,
+  "Plant Pathology (1365-3059)": 5,
   "Journal of Plant Pathology (1125-4718)": 0,
   "Journal of Plant Pathology (2239-7264)": 0,
   "European Journal of Plant Pathology (0929-1873)": 0,
   "European Journal of Plant Pathology (1573-8469)": 0,
-  "Journal of Phytopathology (0931-1785)": 5,
-  "Journal of Phytopathology (1439-0434)": 5,
+  "Journal of Phytopathology (0931-1785)": 3,
+  "Journal of Phytopathology (1439-0434)": 3,
   "Australasian Plant Disease Notes (1833-928X)": 0,
   "The Plant Pathology Journal (1598-2254)": 0,
   "The Plant Pathology Journal (2093-9280)": 0,
@@ -35,19 +35,19 @@
   "Mycobiology (2092-9323)": 0
  },
  "errors": [],
- "updated": "2027-01-01T01:56:43+00:00",
+ "updated": "2027-01-02T02:01:49+00:00",
  "period": [
-  "2026-12-25",
-  "2027-01-01"
+  "2026-12-26",
+  "2027-01-02"
  ],
- "raw": 14,
- "relevant": 4,
- "added": 1,
- "total": 1077,
+ "raw": 15,
+ "relevant": 5,
+ "added": 3,
+ "total": 1080,
  "review_counts": {
   "missing_crop": 0,
-  "missing_report_type": 0,
-  "undetermined": 1,
+  "missing_report_type": 1,
+  "undetermined": 2,
   "unverified": 0
  }
 }

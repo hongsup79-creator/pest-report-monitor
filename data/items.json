@@ -1,9 +1,116 @@
 {
- "updated": "2027-01-01T01:56:43+00:00",
- "count": 1077,
+ "updated": "2027-01-02T02:01:49+00:00",
+ "count": 1080,
  "kr_edition": "6.2판(2024)",
  "kr_fetched": "2026-12-07",
  "items": [
+  {
+   "id": "10.1094/pdis-02-26-0382-re",
+   "doi": "10.1094/pdis-02-26-0382-re",
+   "pmid": null,
+   "title": "Pathogenicity Responses of Lentil Cultivars in Relation to Host–Pathogen Specialization: Towards Biotechnological Management Strategies",
+   "title_html": "Pathogenicity Responses of Lentil Cultivars in Relation to Host–Pathogen Specialization: Towards Biotechnological Management Strategies",
+   "title_alt": null,
+   "journal": "Plant Disease",
+   "date": "2027-01-01",
+   "authors": "Demirel et al.",
+   "url": "https://doi.org/10.1094/pdis-02-26-0382-re",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [],
+   "countries": [],
+   "first_report": false,
+   "seed_borne": true,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [],
+   "hosts": [],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "undetermined",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "10.1002/ndr2.70169",
+   "doi": "10.1002/ndr2.70169",
+   "pmid": null,
+   "title": "First Report of Cotton Leaf Curl Gezira Virus in the Ornamentals Malva × clementii and Malva subovata in the Netherlands",
+   "title_html": "First Report of Cotton Leaf Curl Gezira Virus in the Ornamentals <i>Malva</i> × <i>clementii</i> and <i>Malva subovata</i> in the Netherlands",
+   "title_alt": null,
+   "journal": "New Disease Reports",
+   "date": "2026-12-31",
+   "authors": "de Koning et al.",
+   "url": "https://doi.org/10.1002/ndr2.70169",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Cotton Leaf Curl Gezira Virus"
+   ],
+   "countries": [],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "바이러스"
+   ],
+   "hosts": [
+    "Malva subovata"
+   ],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "pathogen_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "10.1002/ndr2.70165",
+   "doi": "10.1002/ndr2.70165",
+   "pmid": null,
+   "title": "First Report of Okra Yellow Crinkle Virus and Cotton Leaf Curl Gezira Virus Associated With Okra Leaf Curl Disease in Benin",
+   "title_html": "First Report of Okra Yellow Crinkle Virus and Cotton Leaf Curl Gezira Virus Associated With Okra Leaf Curl Disease in Benin",
+   "title_alt": null,
+   "journal": "New Disease Reports",
+   "date": "2026-12-31",
+   "authors": "Ayenan et al.",
+   "url": "https://doi.org/10.1002/ndr2.70165",
+   "sources": [
+    "crossref"
+   ],
+   "watch": false,
+   "crops": [],
+   "pathogens": [
+    "Okra Yellow Crinkle Virus",
+    "Cotton Leaf Curl Gezira Virus"
+   ],
+   "countries": [],
+   "first_report": true,
+   "seed_borne": false,
+   "korea": false,
+   "neighbor": false,
+   "domestic_source": false,
+   "pathogen_types": [
+    "바이러스"
+   ],
+   "hosts": [],
+   "crop_group": "기타",
+   "prohibited": false,
+   "domestic_status": "pathogen_unrecorded",
+   "hosts_ko": [],
+   "disease_ko": [],
+   "first_seen": "2027-01-02"
+  },
   {
    "id": "10.1002/ndr2.70167",
    "doi": "10.1002/ndr2.70167",
